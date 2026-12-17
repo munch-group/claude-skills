@@ -1,0 +1,27 @@
+# Build output
+dist/
+
+# Copyrighted full texts never go in the repo: only the user's own
+# structured summaries do. Keep PDFs and full texts outside the repo, or in
+# a folder named fulltext/, fulltexts/ or private/ (ignored anywhere).
+*.pdf
+*.PDF
+*.epub
+*.djvu
+*.mobi
+fulltext/
+fulltexts/
+full-texts/
+full_texts/
+private/
+*.fulltext.*
+*_fulltext.*
+
+# Python / editors / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.swp
+.idea/
+.vscode/

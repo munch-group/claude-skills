@@ -1,0 +1,97 @@
+# Claude skills for population and evolutionary genomics
+
+A set of Claude skills for research in population and evolutionary genomics.
+Each skill is packaged as a ZIP for upload to a Claude account and can be
+symlinked into `~/.claude/skills/` for use in Claude Code.
+
+The skills hold what a strong general model is likely to lack or get wrong
+(the user's notation, current tool versions and pitfalls, benchmark
+results, the user's own methods), not textbook material.
+
+## Skills
+
+| Skill | Scope |
+|---|---|
+| `coalescent-theory` | WF/Moran, coalescent, structured coalescent, ARGs, SMC/SMC', ILS, fixation probabilities. Derivations and notation, not software. |
+| `phase-type-coalescent` | Subintensity matrices, moments, Laplace transforms, SVGD inference, Phasic conventions. |
+| `arg-inference` | Relate, tsinfer/tsdate, SINGER, ARGweaver, Threads, tskit, accuracy benchmarks. |
+| `demographic-inference` | PSMC/MSMC2, SMC++, moments/dadi, fastsimcoal2. |
+| `admixture-introgression` | f-statistics/qpAdm, local ancestry (incl. the tree-sequence LAI method), archaic segments, sex-biased introgression from X vs autosomes. |
+| `simulation` | msprime, SLiM, stdpopsim. |
+| `sex-chromosome-conflict` | Meiotic drive, X/Y conflict, spermatogenesis genes, X-linked sweeps. |
+| `baboon-expert` | Literature base on wild baboons (Papio): overview, glossary, one structured summary per paper. |
+
+The `description` in each `SKILL.md` decides when Claude loads the skill.
+Each ends with "Not for X (use other-skill)" lines where skills border on
+each other.
+
+## Layout
+
+```
+skills/<name>/
+    SKILL.md                 frontmatter (name, description) + body
+    references/              longer material, loaded only when needed
+        conventions.md       symlink to shared/conventions.md
+    summaries/               baboon-expert only: one file per paper (see TEMPLATE.md)
+shared/conventions.md        notation and terminology used across skills
+evals/<name>/questions.md    test questions with known answers
+scripts/
+    validate.py              check all or selected skills
+    package.sh               build dist/<name>.zip
+    install-local.sh         symlink skills into ~/.claude/skills/
+dist/                        build output (git-ignored)
+```
+
+### Shared conventions
+
+A skill only sees files inside its own folder, both in the ZIP and when
+installed. So `shared/conventions.md` is linked into every skill as
+`references/conventions.md` with a relative symlink. Edit the file in
+`shared/`; `package.sh` follows the symlink and stores the real file in each
+ZIP, and the local symlink install sees it directly. For a new skill:
+
+```
+mkdir -p skills/NAME/references
+ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
+```
+
+## Workflow
+
+1. Edit `skills/<name>/SKILL.md` and add files under `references/`. Link
+   every reference file from `SKILL.md` with a relative path and say when to
+   read it.
+2. Validate: `scripts/validate.py [name ...]`
+3. Try it locally: `scripts/install-local.sh [name ...]`, then start a new
+   Claude Code session. Edits show up without reinstalling, since the
+   install is a symlink. Remove with `scripts/install-local.sh --uninstall`.
+4. Check it with the questions in `evals/<name>/questions.md`, with and
+   without the skill, and check the boundary questions load the right skill.
+5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
+   the skill folder as the root inside the ZIP. Use `--strict` to refuse
+   skills that still have warnings, such as TODO markers.
+6. Upload the ZIP in Claude (Settings → Capabilities → Skills). Uploading
+   a new version replaces the old one.
+
+### What validate.py checks
+
+- `name`: lowercase letters, digits and hyphens; at most 64 characters; no
+  "claude" or "anthropic"; same as the folder name.
+- `description`: 1–1024 characters, no XML tags.
+- Frontmatter holds only `name` and `description`.
+- Files referenced from `SKILL.md` (markdown links, and backtick-quoted
+  paths such as `references/x.md`) exist inside the skill folder. A missing
+  file on a line marked TODO is a warning; otherwise an error.
+- The folder is under 30 MB uncompressed (symlinks followed).
+- No PDFs, e-books or `fulltext/`/`private/` folders inside a skill.
+- Warning: the body still has TODO markers.
+
+It uses PyYAML if installed and otherwise a small built-in parser, so it
+runs on plain Python 3.9+.
+
+## Copyright
+
+Full texts of papers never go in the repo: no PDFs, no pasted article text.
+Only the user's own structured summaries do. `.gitignore` excludes PDFs,
+e-books and any folder named `fulltext/`, `fulltexts/` or `private/`, and
+`validate.py` refuses to package a skill that contains them (`.gitignore`
+alone would not stop them from going into a ZIP).

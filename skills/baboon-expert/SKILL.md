@@ -1,0 +1,37 @@
+---
+name: baboon-expert
+description: |-
+  Literature knowledge base on wild baboons (genus Papio), starting with genomics: the six commonly recognised species (hamadryas, anubis/olive, yellow, chacma, Guinea, Kinda) and their populations and study sites (e.g. Amboseli), hybrid zones and documented admixture history, phylogeny and divergence times, reference genomes and population-genomic datasets, and structured summaries of individual papers (species, population, data, methods, main findings, DOI). Use when the user asks what is known about baboons, which study or dataset to cite, what a specific baboon paper found, or how baboon taxon and population names map onto each other.
+  Not for how to run or interpret a method in general, even on baboon data (use the method skill: admixture-introgression, demographic-inference, arg-inference or simulation).
+  Not for sex-chromosome conflict theory (use sex-chromosome-conflict).
+---
+
+# Baboon expert
+
+> Status: scaffold. Sections below are planned; content is TODO.
+
+Shared notation for all skills: [references/conventions.md](references/conventions.md).
+
+Scope rule: this is a curated literature base. State what a paper found
+from its summary, cite it with its DOI, and say when no summary covers a
+question rather than filling in from memory.
+
+## Planned sections
+
+- TODO **Overview.** Genus-level picture: species, distribution, phylogeny,
+  hybrid zones, major genomic studies.
+- TODO **How to use the summaries.** Find the paper summary in summaries/,
+  cite by DOI, never paraphrase beyond what the summary says.
+- TODO **Glossary.** Species, subspecies, populations, study sites and
+  synonyms (references/glossary.md).
+
+## Paper summaries
+
+One structured summary per paper in `summaries/`, named
+first-author-year-keyword.md, following `summaries/TEMPLATE.md`. Only the
+user's own structured summaries go here, never full texts.
+
+## Planned reference files
+
+- TODO references/overview.md: genus overview.
+- TODO references/glossary.md: species and population glossary.

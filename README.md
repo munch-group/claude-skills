@@ -45,6 +45,7 @@ scripts/
     validate.py              check all or selected skills
     package.sh               build dist/<name>.zip
     install-local.sh         symlink skills into ~/.claude/skills/
+    run-boundary-evals.py    run the routing tests through claude -p
 dist/                        build output (git-ignored)
 ```
 
@@ -74,6 +75,12 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
    without the skill. After changing any description, rerun the routing
    tests in `evals/BOUNDARIES.md`: each prompt lists which skills must,
    may and must not load. Tests marked ⚠ cover boundaries not yet decided.
+   Run them with `scripts/run-boundary-evals.py` (all, or e.g. `B03 B24`,
+   `--pair sperm-chromatin`, `--repeat 3`, `--model sonnet`, `--list`).
+   Each prompt is a fresh `claude -p` session that sees all skills in
+   `skills/` and may use only the Skill tool; the runner records which
+   skills loaded and judges them. Results go to `evals/results/`
+   (git-ignored). A full run costs about $15–20 on Opus.
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.

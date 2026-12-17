@@ -25,3 +25,6 @@ __pycache__/
 *.swp
 .idea/
 .vscode/
+
+# Routing-test results (scripts/run-boundary-evals.py)
+evals/results/

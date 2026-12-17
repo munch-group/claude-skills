@@ -4,6 +4,7 @@
 - **DOI:** 10.1016/j.jhevol.2014.05.004
 - **Species:** P. anubis, P. cynocephalus and their hybrids (captive).
 - **Population / site:** SNPRC pedigreed colony, San Antonio. Skulls were collected at necropsy and are curated at Loyola University Chicago (985 skulls in the closed collection). Many founders were trapped in the Darajani region of southern Kenya, near an olive–yellow hybrid zone.
+- **Sites:** `KE-darajani`, `US-snprc`
 - **Data:** 570 skulls with known pedigree: 278 purebreds (almost all olive; only 3 yellow females) and 292 hybrids (F1, F2, B1, B2, B3 and other recombinants). This extends the 169 animals of Ackermann et al. 2006 (ackermann-2006-morphology).
 - **Methods:** Non-metric cranial and dental traits were scored: supernumerary teeth, extra zygomaxillary sutures, crowding, remnant metopic suture, ossicles and others. Hybrids were compared with purebreds by chi-square, separately by sex. Narrow-sense heritability was estimated in SOLAR. Summed molar-row lengths were compared by MANOVA to test whether distomolars arise from tooth-germ splitting or from dental-lamina hyperactivity.
 - **Main findings:**

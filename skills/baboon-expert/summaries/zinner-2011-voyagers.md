@@ -8,6 +8,7 @@
   - Museum tissue: Lake Rukwa yellow (1902), Namibian chacma, Somali "ruhei" yellow.
   - A northern Cameroon sample and two Abidjan zoo "olive" baboons.
   - Total: 147 samples from 83 sites + 2 zoo animals, plus 20 GenBank sequences (Newman et al. 2004; wildman-2004-hamadryas).
+- **Sites:** range-wide, 93 localities in 22 countries (Angola, Botswana, Cameroon, Côte d'Ivoire, DR Congo, Eritrea, Ethiopia, Guinea, Kenya, Malawi, Mozambique, Namibia, Nigeria, Saudi Arabia, Senegal, Somalia, South Africa, Tanzania, Uganda, Yemen, Zambia, Zimbabwe) — `scripts/geo.py paper zinner-2011-voyagers`
 - **Data:** mtDNA Brown region. 149 new sequences give 73 haplotypes; with GenBank, 86 distinct haplotypes (212 variable sites).
 - **Methods:** Bayesian and ML trees; descriptive phylogeography; taxonomic and conservation discussion; a conceptual dispersal/introgression scenario (Fig. 7.8).
 - **Main findings:**

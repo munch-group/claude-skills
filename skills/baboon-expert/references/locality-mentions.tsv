@@ -1,0 +1,715 @@
+paper	code	name	country	lat	lon	precision	source	taxon	n	locality	km_from_locality	note
+ackermann-2014-phenotype		Darajani region, southern Kenya				none	text			KE-darajani		where many colony founders were trapped
+ackermann-2014-phenotype		SNPRC pedigreed colony, San Antonio				none	text			US-snprc		skulls from colony necropsies
+batra-2020-assembly		SNPRC pedigreed colony				none	text			US-snprc		
+boissinot-2014-nuclear		SNPRC colony				none	text			US-snprc		35 of 45 animals
+boissinot-2014-nuclear		Cape region, South Africa				none	text			ZA-cape-peninsula		"10 wild chacma; paper says ""Cape region"" without exact sites"
+caldon-2025-mozambique		Catapù Forest Reserve				none	text			MZ-catapu		~150 km north of Gorongosa NP
+caldon-2025-mozambique		Gorongosa National Park				none	text			MZ-gorongosa		
+chiou-2018-fecal-enrichment		SNPRC				none	text			US-snprc		6 animals with paired blood and faeces
+chiou-2018-fecal-enrichment		Choma				none	text			ZM-choma		
+chiou-2018-fecal-enrichment		Kafue NP				none	text			ZM-kafue		
+chiou-2018-fecal-enrichment		Lower Zambezi NP				none	text			ZM-lower-zambezi		
+chiou-2018-fecal-enrichment		Luangwa Valley				none	text			ZM-luangwa		
+chiou-2021-kafue		Choma	Zambia	-16.6383	27.0308	point	Table 1	phenotype: Chacma	3	ZM-choma.choma	0.0	years 2007
+chiou-2021-kafue		Chunga	Zambia	-15.0446	25.9994	point	Table 1	phenotype: Kinda	71	ZM-kafue.chunga	0.0	years 2011
+chiou-2021-kafue		Dendro Park	Zambia	-16.1518	26.0599	point	Table 1	phenotype: Mostly chacma	4	ZM-kafue.dendro-park	0.0	years 2012
+chiou-2021-kafue		Malala Camp	Zambia	-15.7661	25.8626	point	Table 1	phenotype: Mixed	3	ZM-kafue.malala-camp	0.0	years 2014
+chiou-2021-kafue		Musa Bridge	Zambia	-15.9081	25.7414	point	Table 1	phenotype: Mixed	4	ZM-kafue.musa-bridge	0.0	years 2007, 2015
+chiou-2021-kafue		Mwengwa Rapids	Zambia	-15.3115	25.9449	point	Table 1	phenotype: Mostly Kinda	5	ZM-kafue.mwengwa-rapids	0.0	years 2014
+chiou-2021-kafue		Nanzhila Plains	Zambia	-16.2337	25.9612	point	Table 1	phenotype: Mostly chacma	5	ZM-kafue.nanzhila-plains	0.0	years 2007
+chiou-2021-kafue		Ngoma Airstrip	Zambia	-15.9695	25.9376	point	Table 1	phenotype: Mixed	12	ZM-kafue.ngoma-airstrip	0.0	years 2012
+chiou-2021-kafue		North Nkala Road	Zambia	-15.9029	25.8895	point	Table 1	phenotype: Mixed	6	ZM-kafue.north-nkala-road	0.0	years 2007
+chiou-2021-kafue		Top Musa	Zambia	-15.9013	25.8133	point	Table 1	phenotype: Mixed	5	ZM-kafue.top-musa	0.0	years 2014
+chiou-2021-kafue		Lower Zambezi National Park	Zambia	-15.9234	28.9466	point	Table 1	phenotype: Chacma	5	ZM-lower-zambezi.lower-zambezi	0.0	years 2006
+eichel-2016-nasal		SNPRC colony skull collection				none	text			US-snprc		
+ferreira-da-silva-2018-guinea		Boé Natural Park	Guinea-Bissau	12.016327	-13.934427	approx	text (Methods)	P. papio		GW-boe	0.0	midpoint of study-area limits N 12.206995,-14.005278 / S 11.825659,-13.863576
+ferreira-da-silva-2018-guinea		Cantanhez Woodlands National Park	Guinea-Bissau	11.200111	-15.02234	approx	text (Methods)	P. papio		GW-cantanhez	7.2	midpoint of study-area limits N 11.389835,-14.810265 / S 11.010386,-15.234415
+ferreira-da-silva-2018-guinea		Cufada Lagoons Natural Park	Guinea-Bissau	11.690603	-15.044428	approx	text (Methods)	P. papio		GW-cufada	0.0	midpoint of study-area limits N 11.753801,-15.185281 / S 11.627405,-14.903575
+ferreira-da-silva-2018-guinea		Niokolo-Koba National Park (study area)	Senegal	12.986828	-13.268679	approx	text (Methods)	P. papio		SN-niokolo-koba	60.0	midpoint of study-area limits N 13.32949,-13.442568 / S 12.644166,-13.09479
+ferreira-da-silva-2018-guinea		Camp Lion				none	text			SN-niokolo-koba.camp-du-lion		
+ferreira-da-silva-2018-guinea		Gue Damantan				none	text			SN-niokolo-koba.gue-damantan		
+ferreira-da-silva-2018-guinea		Lingue Kountou				none	text			SN-niokolo-koba.lingue-kountou		
+ferreira-da-silva-2018-guinea		Niokolo				none	text			SN-niokolo-koba.niokolo-koba-nk		
+ferreira-da-silva-2018-guinea		Simenti				none	text			SN-niokolo-koba.simenti		
+fischer-2019-review		Okavango (Moremi)				none	text			BW-moremi		
+fischer-2019-review		Amboseli				none	text			KE-amboseli		
+fischer-2019-review		Niokolo-Koba				none	text			SN-niokolo-koba		
+fischer-2019-review		SNPRC colony				none	text			US-snprc		
+fischer-2019-review		Kafue				none	text			ZM-kafue		
+fogel-2021-affiliation		Amboseli basin				none	text			KE-amboseli		
+fogel-2023-fetalloss		Amboseli				none	text			KE-amboseli		
+galezo-2022-inbreeding		Amboseli				none	text			KE-amboseli		
+grathwol-2023-mummies		Gabbanat el-Qurud, Thebes				none	text			EG-thebes		mummy assemblage
+jolly-1997-intergeneric		Bihere Tsige Park, Addis Ababa				none	text			ET-addis		captive group
+jolly-2003-testis		Awash National Park region				none	text			ET-awash		
+jolly-2011-kafue		Choma				none	text			ZM-choma		
+jolly-2011-kafue		Kafue NP (Ngoma, Musa River, Lake Itezhi-Tezhi)				none	text			ZM-kafue		
+keller-2010-southern	25	Lubango	Angola	-15.141667	13.241667	point	Table 1	P. ursinus	1	AO-lubango.serra-leba-lubango	0.0	code is Keller's locality number
+keller-2010-southern	64	Moremi	Botswana	-19.183486	23.0	point	Table 1	P. ursinus	1	BW-moremi.moremi-wildlife-res	0.0	code is Keller's locality number
+keller-2010-southern	67	Near Pandamatenga	Botswana	-18.640056	25.624734	point	Table 1	P. ursinus	1	BW.near-pandamatenga	0.0	code is Keller's locality number
+keller-2010-southern		Awash Station	Ethiopia	8.992683	40.17775	point	Table 1	P. hamadryas	1	ET-awash.awash-station	0.0	reference sequence from zinner-2009-phylogeography
+keller-2010-southern		Bakaria, Haute Niger	Guinea	10.542667	-10.315417	point	Table 1	P. papio	1	GN-haute-niger.bakaria-haute-niger	0.0	reference sequence from zinner-2009-phylogeography
+keller-2010-southern	84	Mulanje Mt. 2	Malawi	-15.95	35.516667	point	Table 1	P. cynocephalus	1	MW-mulanje.mulanje-mt	0.0	code is Keller's locality number
+keller-2010-southern	66	Gorongosa NP	Mozambique	-18.978333	34.361111	point	Table 1	P. ursinus	1	MZ-gorongosa.gorongosa	0.0	code is Keller's locality number
+keller-2010-southern	13	Hakos Guestfarm	Namibia	-23.23708	16.36463	point	Table 1	P. ursinus	1	NA-hakos.hakos-guestfarm	0.0	code is Keller's locality number
+keller-2010-southern	14	Spreetshoogte NR	Namibia	-23.64758	16.20555	point	Table 1	P. ursinus	1	NA-spreetshoogte.spreetshoogte	0.0	code is Keller's locality number
+keller-2010-southern	11	Tsaobis (Davids Posten)	Namibia	-22.39272	15.80887	point	Table 1	P. ursinus	1	NA-tsaobis.tsaobis-davids-posten	0.0	code is Keller's locality number
+keller-2010-southern	3	Tsaobis (FritzStark)	Namibia	-22.38037	15.76302	point	Table 1	P. ursinus	2	NA-tsaobis.tsaobis-fritzstark	0.0	code is Keller's locality number
+keller-2010-southern	53	Tsaobis (White Stripe)	Namibia	-22.4094	15.70419	point	Table 1	P. ursinus	1	NA-tsaobis.tsaobis-white-stripe	0.0	code is Keller's locality number
+keller-2010-southern	61	Waterberg	Namibia	-20.5045	17.24221	point	Table 1	P. ursinus	1	NA-waterberg.waterberg-plateau	0.0	code is Keller's locality number
+keller-2010-southern	68	Waterberg Wildeness	Namibia	-20.4744	17.29867	point	Table 1	P. ursinus	1	NA-waterberg.waterberg-wildeness	0.0	code is Keller's locality number
+keller-2010-southern	27	15-km north of Mariental	Namibia	-24.4794	17.91864	point	Table 1	P. ursinus	1	NA.15-km-north-of-mariental	0.0	code is Keller's locality number
+keller-2010-southern	4	18-km west of Omaruru	Namibia	-21.36006	15.76885	point	Table 1	P. ursinus	1	NA.18-km-west-of-omaruru	0.0	code is Keller's locality number
+keller-2010-southern	21	27-km west of Outjo	Namibia	-20.19244	15.90717	point	Table 1	P. ursinus	1	NA.27-km-west-of-outjo	0.0	code is Keller's locality number
+keller-2010-southern	51	47-km east of Karibib	Namibia	-21.91508	16.27782	point	Table 1	P. ursinus	1	NA.47-km-east-of-karibib	0.0	code is Keller's locality number
+keller-2010-southern	7	5-km south of Xaragu	Namibia	-20.42239	14.34072	point	Table 1	P. ursinus	1	NA.5-km-south-of-xaragu	0.0	code is Keller's locality number
+keller-2010-southern	18	C 28 (Bosua Pass)	Namibia	-22.70512	15.97137	point	Table 1	P. ursinus	1	NA.c-28-bosua-pass	0.0	code is Keller's locality number
+keller-2010-southern	20	C 28 Karibib District	Namibia	-22.89346	15.66692	point	Table 1	P. ursinus	1	NA.c-28-karibib-district	0.0	code is Keller's locality number
+keller-2010-southern	45	C28;west of Windhoek	Namibia	-22.81764	16.0	point	Table 1	P. ursinus	1	NA.c28-west-of-windhoek	0.0	code is Keller's locality number
+keller-2010-southern	52	C28; west of Windhoek	Namibia	-22.71641	16.08695	point	Table 1	P. ursinus	1	NA.c28-west-of-windhoek-2	0.0	code is Keller's locality number
+keller-2010-southern	60	Divundu	Namibia	-18.255	21.72982	point	Table 1	P. ursinus	1	NA.divundu	0.0	code is Keller's locality number
+keller-2010-southern	70	Frank	Namibia	-22.68329	18.16118	point	Table 1	P. ursinus	1	NA.frank	0.0	code is Keller's locality number
+keller-2010-southern	50	Karibib	Namibia	-21.56244	15.51093	point	Table 1	P. ursinus	1	NA.karibib	0.0	code is Keller's locality number
+keller-2010-southern	54	Klippberg	Namibia	-21.56244	15.51093	point	Table 1	P. ursinus	1	NA.karibib	0.0	code is Keller's locality number
+keller-2010-southern	48	Kombat	Namibia	-19.72034	17.74939	point	Table 1	P. ursinus	1	NA.kombat	0.0	code is Keller's locality number
+keller-2010-southern	12	Kuisebthal, Walﬁshbay	Namibia	-23.2061	14.784483	point	Table 1	P. ursinus	1	NA.kuisebthal	0.0	code is Keller's locality number
+keller-2010-southern	2	North of Okahandja	Namibia	-20.52175	16.69332	point	Table 1	P. ursinus	1	NA.north-of-okahandja	0.0	code is Keller's locality number
+keller-2010-southern	49	Otjiwarongo	Namibia	-20.52175	16.69332	point	Table 1	P. ursinus	1	NA.north-of-okahandja	0.0	code is Keller's locality number
+keller-2010-southern	19	North of Omaruru	Namibia	-20.9963	16.11422	point	Table 1	P. ursinus	1	NA.north-of-omaruru	0.0	code is Keller's locality number
+keller-2010-southern	55	North of Omaruru	Namibia	-20.40971	16.18771	point	Table 1	P. ursinus	1	NA.north-of-omaruru-2	0.0	code is Keller's locality number
+keller-2010-southern	5	North of Omaruru (U36)	Namibia	-20.22809	16.15098	point	Table 1	P. ursinus	1	NA.north-of-omaruru-u36	0.0	code is Keller's locality number
+keller-2010-southern	15	North of Windhoek	Namibia	-22.34656	17.05225	point	Table 1	P. ursinus	1	NA.north-of-windhoek	0.0	code is Keller's locality number
+keller-2010-southern	59	Okasewa Ranch	Namibia	-22.412033	18.3491	point	Table 1	P. ursinus	1	NA.okasewa-ranch	0.0	code is Keller's locality number
+keller-2010-southern	26	Otjiwarongo	Namibia	-20.6815	16.78245	point	Table 1	P. ursinus	1	NA.otjiwarongo	0.0	code is Keller's locality number
+keller-2010-southern	16	Sesriem	Namibia	-24.4817	15.5349	point	Table 1	P. ursinus	2	NA.sesriem	0.0	code is Keller's locality number
+keller-2010-southern	8	South of Twyfelfontein	Namibia	-20.54249	14.45635	point	Table 1	P. ursinus	1	NA.south-of-twyfelfontein	0.0	code is Keller's locality number
+keller-2010-southern	10	SRT-Camp (Ugab)	Namibia	-20.9634	14.13133	point	Table 1	P. ursinus	1	NA.srt-camp-ugab	0.0	code is Keller's locality number
+keller-2010-southern	9	White Lady (Ugab)	Namibia	-21.01772	14.64817	point	Table 1	P. ursinus	1	NA.white-lady-ugab	0.0	code is Keller's locality number
+keller-2010-southern	17	Windhoek Airport	Namibia	-22.52633	17.33271	point	Table 1	P. ursinus	1	NA.windhoek-airport	0.0	code is Keller's locality number
+keller-2010-southern	6	Xaragu Camp	Namibia	-20.4078	14.33455	point	Table 1	P. ursinus	1	NA.xaragu-camp	0.0	code is Keller's locality number
+keller-2010-southern	82	Lake Rukwa	Tanzania	-7.582967	32.155167	point	Table 1	P. cynocephalus	1	TZ-rukwa.lake-rukwa	0.0	code is Keller's locality number
+keller-2010-southern	28	Augrabies NP	South Africa	-28.59249	20.33492	point	Table 1	P. ursinus	1	ZA-augrabies.augrabies	0.0	code is Keller's locality number
+keller-2010-southern	76	Blyde River, swadini	South Africa	-24.68	30.79	approx	Table 1	P. ursinus	2	ZA-blyde	13.0	code is Keller's locality number
+keller-2010-southern	78	Blyde River, blydepoort	South Africa	-24.66667	30.78049	point	Table 1	P. ursinus	2	ZA-blyde.blyde-river-blydepoort	0.0	code is Keller's locality number
+keller-2010-southern	40	Cape Nature Reserve	South Africa	-34.26214	18.46647	point	Table 1	P. ursinus	1	ZA-cape-peninsula.cape	0.0	code is Keller's locality number
+keller-2010-southern	1	DeHoop	South Africa	-34.45621	20.40658	point	Table 1	P. ursinus	1	ZA-dehoop.dehoop	0.0	code is Keller's locality number
+keller-2010-southern	22	Giant’s Castle GR	South Africa	-29.333333	29.483333	point	Table 1	P. ursinus	1	ZA-giants-castle.giants-castle	0.0	code is Keller's locality number
+keller-2010-southern	23	Goegap Nature Reserve	South Africa	-29.699444	18.032222	point	Table 1	P. ursinus	1	ZA-goegap.goegap-nature-res	0.0	code is Keller's locality number
+keller-2010-southern	81	Imfolozi Game Reserve	South Africa	-28.25039	31.99415	point	Table 1	P. ursinus	1	ZA-imfolozi.imfolozi	0.0	code is Keller's locality number
+keller-2010-southern	74	Ithala	South Africa	-27.533333	31.266667	point	Table 1	P. ursinus	1	ZA-ithala.ithala-game-res	0.0	code is Keller's locality number
+keller-2010-southern	79	Krueger NP south	South Africa	-25.0	31.7	approx	Table 1	P. ursinus	1	ZA-kruger	112.1	code is Keller's locality number
+keller-2010-southern	77	Krueger NP, Shingwedzi	South Africa	-23.10558	31.43626	point	Table 1	P. ursinus	1	ZA-kruger.krueger-shingwedzi	0.0	code is Keller's locality number
+keller-2010-southern	24	Loskop	South Africa	-25.42147	29.28162	point	Table 1	P. ursinus	2	ZA-loskop.loskop-nature-res	0.0	code is Keller's locality number
+keller-2010-southern	36	Mountain Zebra NP	South Africa	-32.21977	25.46962	point	Table 1	P. ursinus	1	ZA-mountain-zebra.mountain-zebra	0.0	code is Keller's locality number
+keller-2010-southern	37	Mountain Zebra NP	South Africa	-32.2235	25.47893	point	Table 1	P. ursinus	1	ZA-mountain-zebra.mountain-zebra	1.0	code is Keller's locality number
+keller-2010-southern	47	Pilanesberg	South Africa	-25.11111	26.87805	point	Table 1	P. ursinus	1	ZA-pilanesberg.pilanesberg-game-res	0.0	code is Keller's locality number
+keller-2010-southern	73	10-km south of Alldays	South Africa	-22.74352	29.18808	point	Table 1	P. ursinus	1	ZA.10-km-south-of-alldays	0.0	code is Keller's locality number
+keller-2010-southern	71	4.7-km east of Zeerust	South Africa	-25.54228	26.11856	point	Table 1	P. ursinus	1	ZA.4-7-km-east-of-zeerust	0.0	code is Keller's locality number
+keller-2010-southern	33	Beaufort West	South Africa	-32.28424	22.56587	point	Table 1	P. ursinus	1	ZA.beaufort-west	0.0	code is Keller's locality number
+keller-2010-southern	29	Kapteinskraal	South Africa	-33.11087	22.53848	point	Table 1	P. ursinus	1	ZA.kapteinskraal	0.0	code is Keller's locality number
+keller-2010-southern	32	Little Drakensberg	South Africa	-27.77379	29.76228	point	Table 1	P. ursinus	1	ZA.little-drakensberg	0.0	code is Keller's locality number
+keller-2010-southern	75	Melmoth	South Africa	-28.47526	31.34871	point	Table 1	P. ursinus	1	ZA.melmoth	0.0	code is Keller's locality number
+keller-2010-southern	80	More west of Barberton	South Africa	-25.76748	30.80918	point	Table 1	P. ursinus	1	ZA.more-west-of-barberton	0.0	code is Keller's locality number
+keller-2010-southern	41	Mt. Currie	South Africa	-30.47138	29.37773	point	Table 1	P. ursinus	1	ZA.mt-currie	0.0	code is Keller's locality number
+keller-2010-southern	38	N10, River Fouche	South Africa	-31.8103	24.87745	point	Table 1	P. ursinus	1	ZA.n10-river-fouche	0.0	code is Keller's locality number
+keller-2010-southern	43	N14, east of Upington	South Africa	-28.02294	22.66512	point	Table 1	P. ursinus	1	ZA.n14-east-of-upington	0.0	code is Keller's locality number
+keller-2010-southern	42	Naudeberg Pass	South Africa	-31.97382	24.71126	point	Table 1	P. ursinus	1	ZA.naudeberg-pass	0.0	code is Keller's locality number
+keller-2010-southern	30	North of Grahamstown	South Africa	-33.2117	26.62208	point	Table 1	P. ursinus	1	ZA.north-of-grahamstown	0.0	code is Keller's locality number
+keller-2010-southern	31	Olifantskop	South Africa	-33.31455	25.95953	point	Table 1	P. ursinus	1	ZA.olifantskop	0.0	code is Keller's locality number
+keller-2010-southern	35	Opmetings drif	South Africa	-33.35354	22.5432	point	Table 1	P. ursinus	1	ZA.opmetings-drif	0.0	code is Keller's locality number
+keller-2010-southern	34	River Droekloof 5	South Africa	-33.27427	22.49936	point	Table 1	P. ursinus	1	ZA.river-droekloof-5	0.0	code is Keller's locality number
+keller-2010-southern	72	South of Madikwe	South Africa	-25.01363	26.15111	point	Table 1	P. ursinus	1	ZA.south-of-madikwe	0.0	code is Keller's locality number
+keller-2010-southern	39	Soutrivier, R102	South Africa	-33.9356	23.4993	point	Table 1	P. ursinus	1	ZA.soutrivier-r102	0.0	code is Keller's locality number
+keller-2010-southern	46	New Kalala	Zambia	-15.7736	26.01077	point	Table 1	P. ursinus	1	ZM-kafue.kafue-middle-new-kalala	0.0	code is Keller's locality number
+keller-2010-southern	96	North Kafue (Tar road)	Zambia	-14.96779	26.53577	point	Table 1	P. kindae	1	ZM-kafue.kafue-north	0.0	code is Keller's locality number
+keller-2010-southern	99	Kaingu, New Kalala	Zambia	-15.30998	25.99285	point	Table 1	P. kindae	1	ZM-kafue.kaingu-new-kalala	0.0	code is Keller's locality number
+keller-2010-southern	94	Mokambi Lodge	Zambia	-14.98034	25.9948	point	Table 1	P. kindae	1	ZM-kafue.mokambi-lodge	0.0	code is Keller's locality number
+keller-2010-southern	95	North Kafue (Tar road)	Zambia	-14.95338	25.95236	point	Table 1	P. kindae	1	ZM-kafue.north-kafue-tar-road	0.0	code is Keller's locality number
+keller-2010-southern	97	North Kafue (Tar road)	Zambia	-14.95601	26.06321	point	Table 1	P. kindae	1	ZM-kafue.north-kafue-tar-road-2	0.0	code is Keller's locality number
+keller-2010-southern	98	North Kafue (Tar road)	Zambia	-14.97154	26.44522	point	Table 1	P. kindae	1	ZM-kafue.north-kafue-tar-road-3	0.0	code is Keller's locality number
+keller-2010-southern	92	Kasanka NP	Zambia	-12.59059	30.25202	point	Table 1	P. kindae	1	ZM-kasanka.kasanka	0.0	code is Keller's locality number
+keller-2010-southern	93	Kasanka NP	Zambia	-12.5786	30.24556	point	Table 1	P. kindae	2	ZM-kasanka.kasanka-2	0.0	code is Keller's locality number
+keller-2010-southern	44	Lochinvar National Park	Zambia	-15.99982	27.2293	point	Table 1	P. ursinus	2	ZM-lochinvar.lochinvar	0.0	code is Keller's locality number
+keller-2010-southern	87	between Luambe, Mfuwe	Zambia	-12.75	32.09203	point	Table 1	P. cynocephalus	1	ZM-luangwa.between-luambe-mfuwe	0.0	code is Keller's locality number
+keller-2010-southern	88	between Luambe, Mfuwe	Zambia	-12.66336	32.1249	point	Table 1	P. cynocephalus	1	ZM-luangwa.between-luambe-mfuwe-2	0.0	code is Keller's locality number
+keller-2010-southern	89	between Luambe, Mfuwe	Zambia	-12.88562	32.01766	point	Table 1	P. cynocephalus	1	ZM-luangwa.between-luambe-mfuwe-3	0.0	code is Keller's locality number
+keller-2010-southern	83	Chifunde	Zambia	-11.86058	32.43356	point	Table 1	P. cynocephalus	1	ZM-luangwa.chifunde	0.0	code is Keller's locality number
+keller-2010-southern	86	Luambe NP	Zambia	-12.4578	32.1455	point	Table 1	P. cynocephalus	2	ZM-luangwa.luambe	0.0	code is Keller's locality number
+keller-2010-southern	90	Mfuwe (Flatdogs)	Zambia	-13.10128	31.77836	point	Table 1	P. cynocephalus	1	ZM-luangwa.mfuwe-flatdogs	0.0	code is Keller's locality number
+keller-2010-southern	85	South Luangwa NP	Zambia	-13.2684	31.637933	point	Table 1	P. cynocephalus	2	ZM-luangwa.south-luangwa	0.0	code is Keller's locality number
+keller-2010-southern	69	Mosi-oa-Tunya	Zambia	-17.883958	25.839302	point	Table 1	P. ursinus	1	ZM-mosi-oa-tunya.mosi-oa-tunya	0.0	code is Keller's locality number
+keller-2010-southern	91	Shiwa N` gandu	Zambia	-11.19677	31.73892	point	Table 1	P. kindae	2	ZM-shiwa.shiwa-n-gandu	0.0	code is Keller's locality number
+keller-2010-southern	56	Bridge Camp	Zambia	-15.0053	30.21516	point	Table 1	P. ursinus	1	ZM.bridge-camp	0.0	code is Keller's locality number
+keller-2010-southern	57	Great East	Zambia	-14.96487	30.0614	point	Table 1	P. ursinus	1	ZM.great-east	0.0	code is Keller's locality number
+keller-2010-southern	58	Great East	Zambia	-15.06252	29.73634	point	Table 1	P. ursinus	1	ZM.great-east-2	0.0	code is Keller's locality number
+keller-2010-southern	63	Bindura	Zimbabwe	-17.211722	31.398916	point	Table 1	P. ursinus	1	ZW-bindura.bindura	0.0	code is Keller's locality number
+keller-2010-southern	65	Nyanga	Zimbabwe	-19.057805	32.812833	point	Table 1	P. ursinus	1	ZW.nyanga	0.0	code is Keller's locality number
+keller-2010-southern	62	Vumba	Zimbabwe	-18.527694	32.661333	point	Table 1	P. ursinus	1	ZW.vumba	0.0	code is Keller's locality number
+kendall-2024-colony-ancestry		SNPRC				none	text			US-snprc		
+kopp-2014-outofafrica	Hay	Haykota	Eritrea	15.15695	37.066	point	Table 1	P. anubis	17	ER-gash-barka.haycota	0.0	
+kopp-2014-outofafrica	Sha	R. Shackat	Eritrea	14.9831	37.49935	point	Table 1	P. anubis x hamadryas	4	ER-gash-barka.r-shackat	0.0	
+kopp-2014-outofafrica	Gri	R. Griset	Eritrea	14.88322	36.76018	point	Table 1	P. anubis	8	ER-gash-barka.ruba-griset	0.0	
+kopp-2014-outofafrica	Had	R. Hadejemi	Eritrea	14.35827	36.9071	point	Table 1	P. anubis	6	ER-gash-barka.ruba-hadejemi	0.0	
+kopp-2014-outofafrica	Tes	Tesseney	Eritrea	15.1451	36.70142	point	Table 1	P. anubis	9	ER-gash-barka.tesseney	0.0	
+kopp-2014-outofafrica	Abd	Abdur	Eritrea	15.12857	39.84585	point	Table 1	P. hamadryas	11	ER.abdur	0.0	
+kopp-2014-outofafrica	Him	Af Himbol	Eritrea	15.94505	37.3971	point	Table 1	P. hamadryas	9	ER.af-himbol	0.0	
+kopp-2014-outofafrica	Afb	Afabet	Eritrea	16.120166	38.749583	point	Table 1	P. hamadryas	3	ER.afabet	0.0	
+kopp-2014-outofafrica	Bbr	Barka Bridge	Eritrea	15.55512	38.02038	point	Table 1	P. hamadryas	7	ER.barka-bridge	0.0	
+kopp-2014-outofafrica	Dad	Dada (Bolo)	Eritrea	13.12963	42.508889	point	Table 1	P. hamadryas	13	ER.dada-bolo	0.0	
+kopp-2014-outofafrica	Deb	Debresina	Eritrea	15.70535	38.82593	point	Table 1	P. hamadryas	3	ER.debresina	0.0	
+kopp-2014-outofafrica	Dog	Dogali	Eritrea	15.57908	39.28473	point	Table 1	P. hamadryas	6	ER.dogali	0.0	
+kopp-2014-outofafrica	Dur	Durfo	Eritrea	15.3737	38.96458	point	Table 1	P. hamadryas	7	ER.durfo	0.0	
+kopp-2014-outofafrica	Fil	Filﬁl Bridge	Eritrea	15.61442	38.94445	point	Table 1	P. hamadryas	6	ER.filfil	0.0	
+kopp-2014-outofafrica	Fur	Furrus	Eritrea	15.01148	38.97115	point	Table 1	P. hamadryas	9	ER.furrus	0.0	
+kopp-2014-outofafrica	Gel	Geleb	Eritrea	15.82143	38.82407	point	Table 1	P. hamadryas	7	ER.geleb	0.0	
+kopp-2014-outofafrica	Hal	Halhal	Eritrea	15.94137	38.31433	point	Table 1	P. hamadryas	7	ER.halhal	0.0	
+kopp-2014-outofafrica	Kub	Kubkub	Eritrea	16.34482	38.63217	point	Table 1	P. hamadryas	11	ER.kubkub	0.0	
+kopp-2014-outofafrica	Men	Mensura	Eritrea	15.44598	38.35123	point	Table 1	P. hamadryas	5	ER.mensura	0.0	
+kopp-2014-outofafrica	Mol	Molki	Eritrea	14.90908	38.2217	point	Table 1	P. hamadryas	7	ER.molki	0.0	
+kopp-2014-outofafrica	Aba	Mt. Abagamsei	Eritrea	15.3491	39.01862	point	Table 1	P. hamadryas	14	ER.mt-abagamsei	0.0	
+kopp-2014-outofafrica	Bea	R. Baeat	Eritrea	15.67157	38.09427	point	Table 1	P. hamadryas	2	ER.r-baeat	0.0	
+kopp-2014-outofafrica	AFa	Awash Falls	Ethiopia	8.842683	40.019167	point	Table 1	P. anubis x hamadryas	5	ET-awash.awash-falls	0.0	
+kopp-2014-outofafrica	ASt	Awash Station	Ethiopia	8.992683	40.17775	point	Table 1	P. hamadryas	5	ET-awash.awash-station	0.0	
+kopp-2014-outofafrica	Ger	Gerba Luku	Ethiopia	9.5874	41.534	point	Table 1	P. hamadryas	10	ET-erer-gota.gerba-luku	0.0	
+kopp-2014-outofafrica	Man	Managasha 2	Ethiopia	8.968383	38.57125	point	Table 1	P. anubis	6	ET-managasha.managasha	0.0	
+kopp-2014-outofafrica	Mng	Managasha 1	Ethiopia	9.083333	38.583333	point	Table 1	P. anubis	1	ET-managasha.managasha-2	0.0	
+kopp-2014-outofafrica	Ada	Adami Tulu	Ethiopia	7.825583	38.714933	point	Table 1	P. anubis	4	ET.adami-tulu	0.0	
+kopp-2014-outofafrica	Ala	Alambada	Ethiopia	7.504633	38.747683	point	Table 1	P. anubis	3	ET.alambada	0.0	
+kopp-2014-outofafrica	Mie	Mieso	Ethiopia	9.203533	40.764083	point	Table 1	P. hamadryas	7	ET.mieso	0.0	
+kopp-2014-outofafrica	Wen	Wendo Genet	Ethiopia	7.071267	38.64965	point	Table 1	P. anubis	1	ET.wendo-genet	0.0	
+kopp-2014-outofafrica	Wol	Wolenkiti	Ethiopia	8.694583	39.487883	point	Table 1	P. anubis x hamadryas	5	ET.wolenkiti	0.0	
+kopp-2014-outofafrica	Abh	Abha	Saudi Arabia	18.216389	42.505228	point	Table 1	P. hamadryas	25	SA-abha.abha	0.0	
+kopp-2014-outofafrica	Akl	Al Akhal	Saudi Arabia	23.315556	39.859444	point	Table 1	P. hamadryas	6	SA-al-akhal.al-akhal	0.0	
+kopp-2014-outofafrica	Bah	Baha	Saudi Arabia	20.016667	41.466667	point	Table 1	P. hamadryas	15	SA-baha.baha	0.0	
+kopp-2014-outofafrica	Tif	Taif	Saudi Arabia	21.270278	40.415833	point	Table 1	P. hamadryas	15	SA-taif.taif	0.0	
+kopp-2014-outofafrica	Dhi	Dhilafa Escp.	Saudi Arabia	17.933333	42.466667	point	Table 1	P. hamadryas	4	SA.dhilafa-escp	0.0	
+kopp-2014-outofafrica	Web	Webi Shebelli	Somalia	2.420833	45.433333	point	Table 1	P. cynocephalus	1	SO-webi-shebelli.webi-shebelli	0.0	
+kopp-2014-outofafrica	BuH	Bura'a Forest A	Yemen	14.866667	43.416667	point	Table 1	P. hamadryas	4	YE-buraa.bura-a-forest-hodaidah	0.0	
+kopp-2014-outofafrica	BuL	Bura'a Forest B	Yemen	14.867222	43.866944	point	Table 1	P. hamadryas	5	YE-buraa.buraa-forest-hodaidah	0.0	
+kopp-2014-outofafrica	Ira	Jebel Iraf	Yemen	13.116667	44.25	point	Table 1	P. hamadryas	1	YE.jabal-iraf	0.0	
+kopp-2014-outofafrica	Ray	Jebel Raymah	Yemen	14.666667	43.433333	point	Table 1	P. hamadryas	1	YE.jabal-raymah	0.0	
+kopp-2014-outofafrica	Sab	Jebel Sabir	Yemen	13.583333	44.2	point	Table 1	P. hamadryas	1	YE.jebel-sabir	0.0	
+kopp-2014-social-mtdna	Lub	Sera Leba, Lubango	Angola	-15.14167	13.24167	point	Table S1	P. ursinus	1	AO-lubango.serra-leba-lubango	0.0	AMOVA region Pu14
+kopp-2014-social-mtdna	Mor	Moremi Wildlife Reserve	Botswana	-19.18349	23.0	point	Table S1	P. ursinus	5	BW-moremi.moremi-wildlife-res	0.0	AMOVA region Pu5
+kopp-2014-social-mtdna	sBu	South Bukavu	DR Congo	-2.68258	28.91092	point	Table S1	P. anubis	2	CD-bukavu.south-bukavu	0.0	AMOVA region Pa12
+kopp-2014-social-mtdna	KoN	Komoe North	Côte d'Ivoire	8.8	-3.79	approx	Table S1	P. anubis	6	CI-comoe	40.5	AMOVA region Pa15
+kopp-2014-social-mtdna	KoS	Komoe south	Côte d'Ivoire	8.7475	-3.82	point	Table S1	P. anubis	4	CI-comoe.komoe-south	0.0	AMOVA region Pa15
+kopp-2014-social-mtdna	Hay	Haykota, Ruba Gash	Eritrea	15.15695	37.066	point	Table S1	P. anubis	17	ER-gash-barka.haycota	0.0	AMOVA region Pa1
+kopp-2014-social-mtdna	Sha	Shakata, Ruba	Eritrea	14.9831	37.49935	point	Table S1	P. anubis	4	ER-gash-barka.r-shackat	0.0	AMOVA region Pa2
+kopp-2014-social-mtdna	Gri	Griset, Ruba	Eritrea	14.88322	36.76018	point	Table S1	P. anubis	8	ER-gash-barka.ruba-griset	0.0	AMOVA region Pa1
+kopp-2014-social-mtdna	Had	Hadejemi, Ruba Setit	Eritrea	14.35827	36.9071	point	Table S1	P. anubis	6	ER-gash-barka.ruba-hadejemi	0.0	AMOVA region Pa3
+kopp-2014-social-mtdna	Tes	Tesseney, Ruba Gash	Eritrea	15.1451	36.70142	point	Table S1	P. anubis	9	ER-gash-barka.tesseney	0.0	AMOVA region Pa1
+kopp-2014-social-mtdna	Abd	Abdur	Eritrea	15.12857	39.84585	point	Table S1	P. hamadryas	11	ER.abdur	0.0	AMOVA region Ph2
+kopp-2014-social-mtdna	Him	Af Himbol	Eritrea	15.94505	37.3971	point	Table S1	P. hamadryas	9	ER.af-himbol	0.0	AMOVA region Ph4
+kopp-2014-social-mtdna	Afb	Afabet	Eritrea	16.12012	38.74958	point	Table S1	P. hamadryas	3	ER.afabet	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Bbr	Barka Bridge	Eritrea	15.55512	38.02038	point	Table S1	P. hamadryas	7	ER.barka-bridge	0.0	AMOVA region Ph3
+kopp-2014-social-mtdna	Dad	Dada	Eritrea	13.11402	42.3512	point	Table S1	P. hamadryas	11	ER.dada	0.0	AMOVA region Ph6
+kopp-2014-social-mtdna	Deb	Debresina	Eritrea	15.70535	38.82593	point	Table S1	P. hamadryas	3	ER.debresina	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Dog	Dogali	Eritrea	15.57908	39.28473	point	Table S1	P. hamadryas	6	ER.dogali	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Dur	Durfo	Eritrea	15.3737	38.96458	point	Table S1	P. hamadryas	7	ER.durfo	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Fil	Filfil	Eritrea	15.61442	38.94445	point	Table S1	P. hamadryas	6	ER.filfil	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Fur	Furrus	Eritrea	15.01148	38.97115	point	Table S1	P. hamadryas	9	ER.furrus	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Gel	Geleb	Eritrea	15.82143	38.82407	point	Table S1	P. hamadryas	7	ER.geleb	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Hal	Halhal	Eritrea	15.94137	38.31433	point	Table S1	P. hamadryas	7	ER.halhal	0.0	AMOVA region Ph3
+kopp-2014-social-mtdna	Kub	Kubkub	Eritrea	16.34482	38.63217	point	Table S1	P. hamadryas	11	ER.kubkub	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Men	Mensura	Eritrea	15.44598	38.35123	point	Table S1	P. hamadryas	5	ER.mensura	0.0	AMOVA region Ph3
+kopp-2014-social-mtdna	Mol	Molki	Eritrea	14.90908	38.2217	point	Table S1	P. hamadryas	7	ER.molki	0.0	AMOVA region Ph5
+kopp-2014-social-mtdna	Aba	Arborobo	Eritrea	15.3491	39.01862	point	Table S1	P. hamadryas	14	ER.mt-abagamsei	0.0	AMOVA region Ph1
+kopp-2014-social-mtdna	Bea	Baeat	Eritrea	15.67157	38.09427	point	Table S1	P. hamadryas	2	ER.r-baeat	0.0	AMOVA region Ph3
+kopp-2014-social-mtdna	ASt	Awash Station	Ethiopia	8.99269	40.17775	point	Table S1	P. hamadryas	5	ET-awash.awash-station	0.0	AMOVA region Ph7
+kopp-2014-social-mtdna	Har	Harenna 2	Ethiopia	6.61577	39.73718	point	Table S1	P. anubis	1	ET-bale.harenna-2	0.0	AMOVA region Pa7
+kopp-2014-social-mtdna	Ger	Gerba Luku/Erer Gota	Ethiopia	9.5874	41.534	point	Table S1	P. hamadryas	10	ET-erer-gota.gerba-luku	0.0	AMOVA region Ph9
+kopp-2014-social-mtdna	Man	Managasha National Park	Ethiopia	8.96838	38.57125	point	Table S1	P. anubis	6	ET-managasha.managasha	0.0	AMOVA region Pa4
+kopp-2014-social-mtdna	Mng	Managascha	Ethiopia	9.08333	38.58333	point	Table S1	P. anubis	1	ET-managasha.managasha-2	0.0	AMOVA region Pa4
+kopp-2014-social-mtdna	Ada	Adami Tulu	Ethiopia	7.82558	38.71493	point	Table S1	P. anubis	5	ET.adami-tulu	0.0	AMOVA region Pa5
+kopp-2014-social-mtdna	Ala	Alambada	Ethiopia	7.50463	38.74768	point	Table S1	P. anubis	3	ET.alambada	0.0	AMOVA region Pa5
+kopp-2014-social-mtdna	Mie	Mieso	Ethiopia	9.20353	40.76408	point	Table S1	P. hamadryas	7	ET.mieso	0.0	AMOVA region Ph8
+kopp-2014-social-mtdna	Wen	Wendo Genet	Ethiopia	7.07127	38.64965	point	Table S1	P. anubis	4	ET.wendo-genet	0.0	AMOVA region Pa6
+kopp-2014-social-mtdna	Bak	Bakaria	Guinea	10.54267	-10.31542	point	Table S1	P. papio	16	GN-haute-niger.bakaria-haute-niger	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	Kou	Kouroukorodgi	Guinea	10.43605	-10.07305	point	Table S1	P. papio	8	GN-haute-niger.haute-niger-kouroukorodgi	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	Mar	Mare	Guinea	10.50143	-10.33702	point	Table S1	P. papio	10	GN-haute-niger.haute-niger-mare	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	Tam	Tambo	Guinea	10.54283	-10.29207	point	Table S1	P. papio	10	GN-haute-niger.haute-niger-tambo	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	Woy	Woyumba	Guinea	10.50847	-10.41442	point	Table S1	P. papio	6	GN-haute-niger.woyumba-haute-niger	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	DB	Diara Baka	Guinea	11.05829	-14.11705	point	Table S1	P. papio	1	GN.diara-baka	0.0	AMOVA region Pp14
+kopp-2014-social-mtdna	LN	Lenjele	Guinea	10.40548	-11.83477	point	Table S1	P. papio	3	GN.lenjele	0.0	AMOVA region Pp10
+kopp-2014-social-mtdna	LY	Leysere	Guinea	10.20729	-11.26792	point	Table S1	P. papio	4	GN.leysere	0.0	AMOVA region Pp10
+kopp-2014-social-mtdna	NT	Nienta	Guinea	12.10501	-9.63293	point	Table S1	P. papio	3	GN.nienta	0.0	AMOVA region Pp9
+kopp-2014-social-mtdna	SO	Soyah	Guinea	10.27998	-11.96087	point	Table S1	P. papio	2	GN.soyah	0.0	AMOVA region Pp10
+kopp-2014-social-mtdna	WS	Wasaba	Guinea	10.00156	-9.98602	point	Table S1	P. papio	1	GN.wasaba	0.0	AMOVA region Pp11
+kopp-2014-social-mtdna	AI	Boé Aicum	Guinea-Bissau	11.88762	-13.93178	point	Table S1	P. papio	11	GW-boe.boe-aicum	0.0	AMOVA region Pp6
+kopp-2014-social-mtdna	AM	Boé Aicum Montanha	Guinea-Bissau	11.94172	-13.87702	point	Table S1	P. papio	6	GW-boe.boe-aicum-montanha	0.0	AMOVA region Pp6
+kopp-2014-social-mtdna	BBL	Boé Béli	Guinea-Bissau	11.83922	-13.95713	point	Table S1	P. papio	6	GW-boe.boe-beli	0.0	AMOVA region Pp6
+kopp-2014-social-mtdna	AC	Amindara Catobo	Guinea-Bissau	11.28059	-14.97698	point	Table S1	P. papio	8	GW.amindara-catobo	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CK	Bakar Conte	Guinea-Bissau	11.69654	-14.86451	point	Table S1	P. papio	11	GW.bakar-conte	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	BC	Botchê Cule	Guinea-Bissau	11.35542	-15.00971	point	Table S1	P. papio	10	GW.botche-cule	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	BU	Bubatchingue	Guinea-Bissau	11.7501	-15.09168	point	Table S1	P. papio	20	GW.bubatchingue	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CB	Cabedu	Guinea-Bissau	11.11149	-15.12815	point	Table S1	P. papio	10	GW.cabedu	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CQ	Caiquene	Guinea-Bissau	11.22527	-15.10157	point	Table S1	P. papio	4	GW.caiquene	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CM	Cambeque	Guinea-Bissau	11.17161	-15.02566	point	Table S1	P. papio	10	GW.cambeque	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CA	Canamina	Guinea-Bissau	11.15442	-15.08817	point	Table S1	P. papio	11	GW.canamina	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	CT	Catomboi	Guinea-Bissau	11.17154	-15.05494	point	Table S1	P. papio	11	GW.catomboi	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	GB	Guembombol	Guinea-Bissau	11.81303	-15.0951	point	Table S1	P. papio	5	GW.guembombol	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	PG	Port Gandamael	Guinea-Bissau	11.24092	-14.9013	point	Table S1	P. papio	18	GW.port-gandamael	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	QS	Quebo Sutuba	Guinea-Bissau	11.30911	-14.91079	point	Table S1	P. papio	4	GW.quebo-sutuba	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	SS	Sr Soares	Guinea-Bissau	11.58412	-15.05308	point	Table S1	P. papio	19	GW.sr-soares	0.0	AMOVA region Pp7
+kopp-2014-social-mtdna	Amb	Amboseli	Kenya	-2.29	37.39	approx	Table S1	P. cynocephalus	1	KE-amboseli	42.9	AMOVA region Pc7
+kopp-2014-social-mtdna	ArP	Archers Post	Kenya	0.62466	37.67356	point	Table S1	P. anubis	1	KE-archers-post.archers-post	0.0	AMOVA region Pa8
+kopp-2014-social-mtdna	Dia	Diani Beach	Kenya	-4.32	39.55	approx	Table S1	P. cynocephalus	1	KE-diani	2.8	AMOVA region Pc6
+kopp-2014-social-mtdna	BR	Berber	Mali	14.10676	-8.82611	point	Table S1	P. papio	4	ML.berber	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	BE	Berdo	Mali	13.96921	-9.19301	point	Table S1	P. papio	1	ML.berdo	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	DD	Dorodounga	Mali	13.61725	-9.69587	point	Table S1	P. papio	3	ML.dorodounga	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	KT	Kotifara	Mali	13.39143	-8.64568	point	Table S1	P. papio	1	ML.kotifara	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	MB	Mare Bendougou	Mali	13.83853	-8.79814	point	Table S1	P. papio	3	ML.mare-bendougou	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	TT	Traverse de Tiko	Mali	13.33944	-8.50145	point	Table S1	P. papio	1	ML.traverse-de-tiko	0.0	AMOVA region Pp8
+kopp-2014-social-mtdna	AF	Ain Farfara	Mauritania	17.04272	-12.16086	point	Table S1	P. papio	2	MR.ain-farfara	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	AN	Aouînet Nanâga	Mauritania	17.15248	-12.19912	point	Table S1	P. papio	2	MR.aouinet-nanaga	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	GA	Guelta Galoûal	Mauritania	16.3388	-11.97107	point	Table S1	P. papio	3	MR.guelta-galoual	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	GU	Guelta Goumbel	Mauritania	15.95708	-12.00986	point	Table S1	P. papio	3	MR.guelta-goumbel	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	MY	Guelta Meyla	Mauritania	16.00255	-11.87175	point	Table S1	P. papio	1	MR.guelta-meyla	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	LA	Laout	Mauritania	17.24083	-12.10167	point	Table S1	P. papio	2	MR.laout	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	MU	Moudéri	Mauritania	15.05263	-12.56762	point	Table S1	P. papio	7	MR.mouderi	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	OI	Oumm Icheglâne	Mauritania	17.0703	-12.20785	point	Table S1	P. papio	2	MR.oumm-icheglane	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	TS	Trig Seiouaddé	Mauritania	16.82082	-11.95168	point	Table S1	P. papio	2	MR.trig-seiouadde	0.0	AMOVA region Pp1
+kopp-2014-social-mtdna	LCr	JB, Liwonde National Park	Malawi	-14.86667	35.33333	point	Table S1	P. cynocephalus	2	MW-liwonde.jb-liwonde	0.0	AMOVA region Pc3
+kopp-2014-social-mtdna	LNb	Liwonde National Park	Malawi	-14.96667	35.3	point	Table S1	P. cynocephalus	5	MW-liwonde.liwonde	0.0	AMOVA region Pc3
+kopp-2014-social-mtdna	LCh	Liwonde National Park	Malawi	-15.03333	35.25	point	Table S1	P. cynocephalus	5	MW-liwonde.liwonde-2	0.0	AMOVA region Pc3
+kopp-2014-social-mtdna	Mic	Michiru MountainsCons. Area 1	Malawi	-15.75	34.91667	point	Table S1	P. cynocephalus	2	MW-michiru.michiru-mts-cons-area	0.0	AMOVA region Pc1
+kopp-2014-social-mtdna	Mu2	Mulanje Mt. 2	Malawi	-15.95	35.51667	point	Table S1	P. cynocephalus	1	MW-mulanje.mulanje-mt	0.0	AMOVA region Pc2
+kopp-2014-social-mtdna	Mu1	Mulanje Mt. 1	Malawi	-15.96667	35.5	point	Table S1	P. cynocephalus	1	MW-mulanje.mulanje-mt-1	0.0	AMOVA region Pc2
+kopp-2014-social-mtdna	Gor	Gorongosa National Park	Mozambique	-18.97833	34.36111	point	Table S1	P. ursinus	1	MZ-gorongosa.gorongosa	0.0	AMOVA region Pu11
+kopp-2014-social-mtdna	Hak	Hakos Gästefarm	Namibia	-23.23708	16.36463	point	Table S1	P. ursinus	2	NA-hakos.hakos-guestfarm	0.0	AMOVA region Pu9
+kopp-2014-social-mtdna	Sp1	Namib Spreetshoogte 1	Namibia	-23.73322	16.2016	point	Table S1	P. ursinus	1	NA-spreetshoogte.namib-spreetshoogte	0.0	AMOVA region Pu9
+kopp-2014-social-mtdna	Sp2	Namib Spreetshoogte 1	Namibia	-23.64758	16.20555	point	Table S1	P. ursinus	2	NA-spreetshoogte.spreetshoogte	0.0	AMOVA region Pu9
+kopp-2014-social-mtdna	Wat	Waterburg Plateau	Namibia	-20.5045	17.24221	point	Table S1	P. ursinus	4	NA-waterberg.waterberg-plateau	0.0	AMOVA region Pu10
+kopp-2014-social-mtdna	Oka	Okasewa Ranch	Namibia	-22.41203	18.3491	point	Table S1	P. ursinus	1	NA.okasewa-ranch	0.0	AMOVA region Pu6
+kopp-2014-social-mtdna	Gas	Gashaka Crop Raiding Group	Nigeria	7.35	11.5	approx	Table S1	P. anubis	10	NG-gashaka	24.9	AMOVA region Pa13
+kopp-2014-social-mtdna	Kwa	Kwano	Nigeria	7.31667	11.58333	point	Table S1	P. anubis	5	NG-gashaka.gashaka-gumpti-kwano	0.0	AMOVA region Pa13
+kopp-2014-social-mtdna	Kur	Kura (Plateau State) NB	Nigeria	9.91667	9.26667	point	Table S1	P. anubis	1	NG.kura-plateau-state	0.0	AMOVA region Pa14
+kopp-2014-social-mtdna	Abh	Abha	Saudi Arabia	18.21639	42.50523	point	Table S1	P. hamadryas	25	SA-abha.abha	0.0	AMOVA region Ph10
+kopp-2014-social-mtdna	Akl	Al Akhal	Saudi Arabia	23.31556	39.85944	point	Table S1	P. hamadryas	6	SA-al-akhal.al-akhal	0.0	AMOVA region Ph11
+kopp-2014-social-mtdna	Bah	Baha	Saudi Arabia	20.01667	41.46667	point	Table S1	P. hamadryas	15	SA-baha.baha	0.0	AMOVA region Ph12
+kopp-2014-social-mtdna	Tif	Taif	Saudi Arabia	21.27028	40.41583	point	Table S1	P. hamadryas	15	SA-taif.taif	0.0	AMOVA region Ph13
+kopp-2014-social-mtdna	Dhi	Dhilafa Escp.	Saudi Arabia	17.93333	42.46667	point	Table S1	P. hamadryas	4	SA.dhilafa-escp	0.0	AMOVA region Ph10
+kopp-2014-social-mtdna	Ked	Kedougou	Senegal	12.57556	-12.12472	point	Table S1	P. papio	5	SN-kedougou.kedougou	0.0	AMOVA region Pp4
+kopp-2014-social-mtdna	BD	Badi	Senegal	13.14267	-13.22282	point	Table S1	P. papio	1	SN-niokolo-koba.badi	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	CL	Camp du Lion	Senegal	13.0282	-13.23463	point	Table S1	P. papio	17	SN-niokolo-koba.camp-du-lion	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	DL	Dalaba	Senegal	12.75181	-13.26691	point	Table S1	P. papio	1	SN-niokolo-koba.dalaba	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	DN	Dienoundiala	Senegal	13.17205	-13.0162	point	Table S1	P. papio	2	SN-niokolo-koba.dienoundiala	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	GM	Gamon	Senegal	13.35923	-12.86736	point	Table S1	P. papio	5	SN-niokolo-koba.gamon	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	GD/GGD	Gue Damantan	Senegal	13.04499	-13.31968	point	Table S1	P. papio	10	SN-niokolo-koba.gue-damantan	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	LK	Lingue Kountou	Senegal	13.03378	-13.08025	point	Table S1	P. papio	10	SN-niokolo-koba.lingue-kountou	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	Ass	Mont Assirik	Senegal	12.88333	-12.76667	point	Table S1	P. papio	2	SN-niokolo-koba.mt-assirik-nk	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	NK	Niokolo	Senegal	13.07348	-12.72078	point	Table S1	P. papio	9	SN-niokolo-koba.niokolo-koba-nk	0.1	AMOVA region Pp3
+kopp-2014-social-mtdna	NS	Niokolo Sud	Senegal	13.03531	-12.63451	point	Table S1	P. papio	2	SN-niokolo-koba.niokolo-sud	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	SI	Simenti	Senegal	13.02626	-13.29485	point	Table S1	P. papio	22	SN-niokolo-koba.simenti	0.0	AMOVA region Pp3
+kopp-2014-social-mtdna	KY	Kayanga	Senegal	12.84416	-14.06561	point	Table S1	P. papio	7	SN.kayanga	0.0	AMOVA region Pp5
+kopp-2014-social-mtdna	KF	Kayanga Forêt classée	Senegal	12.8899	-13.94963	point	Table S1	P. papio	5	SN.kayanga-foret-classee	0.0	AMOVA region Pp5
+kopp-2014-social-mtdna	KN	Kidira Nord	Senegal	14.63811	-12.32751	point	Table S1	P. papio	3	SN.kidira-nord	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	KB	Koussan Barrage	Senegal	14.11863	-12.42742	point	Table S1	P. papio	2	SN.koussan-barrage	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	NJ	Nafadji	Senegal	12.65923	-11.55947	point	Table S1	P. papio	4	SN.nafadji	0.0	AMOVA region Pp4
+kopp-2014-social-mtdna	SY	Samba Yaye	Senegal	14.00541	-12.20762	point	Table S1	P. papio	1	SN.samba-yaye	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	SF	Sinthiou Fissa	Senegal	14.38698	-12.34977	point	Table S1	P. papio	1	SN.sinthiou-fissa	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	TF	Tacoutala Faleme	Senegal	14.13581	-12.19996	point	Table S1	P. papio	2	SN.tacoutala-faleme	0.0	AMOVA region Pp2
+kopp-2014-social-mtdna	Web	Webi Shebelli	Somalia	2.42083	45.43333	point	Table S1	P. cynocephalus	1	SO-webi-shebelli.webi-shebelli	0.0	AMOVA region Pc8
+kopp-2014-social-mtdna	Ngo	Ngorongoro	Tanzania	-3.28206	35.59039	point	Table S1	P. anubis	5	TZ-ngorongoro.ngorongoro	0.0	AMOVA region Pa11
+kopp-2014-social-mtdna	Ruk	Lake Rukwa	Tanzania	-7.582967	32.15517	point	Table S1	P. cynocephalus	1	TZ-rukwa.lake-rukwa	0.0	AMOVA region Pc5
+kopp-2014-social-mtdna	Sr1	Serengeti 1	Tanzania	-2.431	34.85236	point	Table S1	P. anubis	3	TZ-serengeti.serengeti	0.0	AMOVA region Pa10
+kopp-2014-social-mtdna	Sr2	Serengeti 2	Tanzania	-2.42614	34.85567	point	Table S1	P. anubis	3	TZ-serengeti.serengeti	0.7	AMOVA region Pa10
+kopp-2014-social-mtdna	Nr1	Serengeti Nir	Tanzania	-2.42233	34.79355	point	Table S1	P. anubis	1	TZ-serengeti.serengeti-2	1.0	AMOVA region Pa10
+kopp-2014-social-mtdna	Nr2	Seronera River	Tanzania	-2.42647	34.80128	point	Table S1	P. anubis	1	TZ-serengeti.serengeti-2	0.0	AMOVA region Pa10
+kopp-2014-social-mtdna	Kb2	Kibale Forest 2	Uganda	0.48333	30.4	point	Table S1	P. anubis	3	UG-kibale.kibale-forest	0.0	AMOVA region Pa9
+kopp-2014-social-mtdna	Kb1	Kibale Forest 1	Uganda	0.51667	30.43333	point	Table S1	P. anubis	3	UG-kibale.kibale-forest-1	0.0	AMOVA region Pa9
+kopp-2014-social-mtdna	BuH	Bura’a Forest, Hodaidah A	Yemen	14.86667	43.41667	point	Table S1	P. hamadryas	4	YE-buraa.bura-a-forest-hodaidah	0.0	AMOVA region Ph14
+kopp-2014-social-mtdna	BuL	Bura’a Forest, Hodaidah B	Yemen	14.86722	43.86694	point	Table S1	P. hamadryas	5	YE-buraa.buraa-forest-hodaidah	0.0	AMOVA region Ph15
+kopp-2014-social-mtdna	Swa	Blyde River, Swadini	South Africa	-24.68	30.79	approx	Table S1	P. ursinus	4	ZA-blyde	13.0	AMOVA region Pu3
+kopp-2014-social-mtdna	Bly	Blyde River, Blydepoort	South Africa	-24.66667	30.78049	point	Table S1	P. ursinus	5	ZA-blyde.blyde-river-blydepoort	0.0	AMOVA region Pu3
+kopp-2014-social-mtdna	Hop	DeHoop Nature Reserve	South Africa	-34.45621	20.40658	point	Table S1	P. ursinus	5	ZA-dehoop.dehoop	0.0	AMOVA region Pu12
+kopp-2014-social-mtdna	Kru	Krüger National Park	South Africa	-25.0	31.7	approx	Table S1	P. ursinus	2	ZA-kruger	112.1	AMOVA region Pu4
+kopp-2014-social-mtdna	Los	Loskop Nature Reserve	South Africa	-25.42147	29.28162	point	Table S1	P. ursinus	4	ZA-loskop.loskop-nature-res	0.0	AMOVA region Pu2
+kopp-2014-social-mtdna	Pil	Pilanesberg Game Reserve	South Africa	-25.11111	26.87805	point	Table S1	P. ursinus	4	ZA-pilanesberg.pilanesberg-game-res	0.0	AMOVA region Pu1
+kopp-2014-social-mtdna	LuS	South Luangwa National Park	Zambia	-13.2684	31.637933	point	Table S1	P. cynocephalus	4	ZM-luangwa.south-luangwa	0.0	AMOVA region Pc4
+kopp-2014-social-mtdna	Bin	Bindura	Zimbabwe	-13.2684	31.63793	error	Table S1	P. ursinus	1	ZW-bindura		AMOVA region Pu13; coordinates not used: Table S1 gives Bindura (Zimbabwe) the coordinates of South Luangwa NP, Zambia (31.63793, -13.26840); keller-2010 and zinner-2011 give -17.21172, 31.39892.
+kopp-2014-social-mtdna	Nya	Nyanga	Zimbabwe	-19.05781	32.81283	point	Table S1	P. ursinus	1	ZW.nyanga	0.0	AMOVA region Pu7
+kopp-2014-social-mtdna	Vum	Vumba	Zimbabwe	-18.52769	32.66133	point	Table S1	P. ursinus	1	ZW.vumba	0.0	AMOVA region Pu8
+kopp-2015-guinea-dispersal		Niokolo-Koba National Park				none	text			SN-niokolo-koba		
+kopp-2015-guinea-dispersal		Simenti (CRP Simenti), Niokolo-Koba NP	Senegal	13.03	-13.29	approx	text			SN-niokolo-koba	61.7	
+kopp-2015-guinea-dispersal		Camp du Lion				none	text			SN-niokolo-koba.camp-du-lion		6 km from Simenti
+kopp-2015-guinea-dispersal		Gué Damantan				none	text			SN-niokolo-koba.gue-damantan		3 km from Simenti
+kopp-2015-guinea-dispersal		Lingue Kountou				none	text			SN-niokolo-koba.lingue-kountou		23 km from Simenti
+kopp-2015-guinea-dispersal		Niokolo				none	text			SN-niokolo-koba.niokolo-koba-nk		62 km from Simenti
+kopp-2015-guinea-dispersal		Simenti				none	text			SN-niokolo-koba.simenti		CRP Simenti study community
+kos-2021-seizure		SNPRC				none	text			US-snprc		
+mathieson-2020-ancient		Ha Makotoko rock shelter				none	text			LS-ha-makotoko		
+mercuri-2025-colony-ancestry		SNPRC (formerly SFRE/SFBR)				none	text			US-snprc		
+mutti-2023-ystr		Amboseli and nearby				none	text			KE-amboseli		225 low-coverage males
+mutti-2023-ystr		SNPRC				none	text			US-snprc		
+phillips-conroy-1986-awash		Awash National Park (troops A–K; group A at Lake Basaka)				none	text			ET-awash		
+roberts-2010-kipunji	UAM 103004-103010	Ndundulu Forest Reserve	Tanzania	-7.7973	36.51195	point	Table 1	Rungwecebus kipunji	6	TZ-ndundulu.ndundulu-forest-reserve	0.0	
+roberts-2010-kipunji	SHCP 2458	Livingstone Forest, ~2.5 km E of Kiguru village	Tanzania	-9.20483	33.89046	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.livingstone-forest-2-5-km-e-of-kiguru-vi	0.0	
+roberts-2010-kipunji	FMNH 187122	Mt Rungwe	Tanzania	-9.16412	33.632	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.mt-rungwe	0.0	
+roberts-2010-kipunji	WTS 9308	Mt Rungwe, Syukula village	Tanzania	-9.16651	33.63304	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.mt-rungwe	0.3	
+robinson-2019-colony		SNPRC				none	text			US-snprc		
+rogers-2019-genomes		Aberdare region				none	text			KE-aberdares		two P. anubis
+rogers-2019-genomes		SNPRC (reference animal 1X1155)				none	text			US-snprc		
+roos-2018-gombe		Gombe National Park	Tanzania	-4.666667	29.616667	minute	text			TZ-gombe.gombe	0.0	
+roos-2021-mitolineages		Kivu, DR Congo				none	text			CD-bukavu		two olive museum specimens; province-level locality
+roos-2021-mitolineages		Aïr Massif, Niger				none	text			NE-air		two olive museum specimens
+roos-2021-mitolineages		Tibesti Mountains, Chad				none	text			TD-tibesti		holotype of Papio doguera tibestianus
+roos-2021-mitolineages		Mahale Mountains NP				none	text			TZ-mahale		
+roos-2021-mitolineages		Udzungwa Mountains NP				none	text			TZ-udzungwa		
+santander-2022-gorongosa		Gorongosa National Park				none	text			MZ-gorongosa		
+santander-2022-gorongosa		~8 km N of Chitengo, Gorongosa NP	Mozambique	-18.905164	34.376074	point	text			MZ-gorongosa.8-km-n-of-chitengo-gorongosa	0.0	sample GNP
+santander-2022-gorongosa		Chitengo Safari Camp, Gorongosa NP	Mozambique	-18.97727	34.3514	point	text			MZ-gorongosa.chitengo-safari-camp-gorongosa	0.0	infanticide sample site
+sithaldeen-2015-aridification	29	Moremi Game Reserve	Botswana	-19.4648	23.1035	point	S2 Table	P. ursinus griseipes	10	BW-moremi.moremi	0.0	vegetation: Savannah Wetland Mosaic
+sithaldeen-2015-aridification	4	Kheetmanshoop	Namibia	-26.5762	18.1466	point	S2 Table	P. ursinus ursinus	1	NA.kheetmanshoop	0.0	vegetation: Nama-Karoo
+sithaldeen-2015-aridification	2	Okahandja	Namibia	-21.9833	16.9166	point	S2 Table	P. ursinus ursinus	2	NA.okahandja	0.0	vegetation: Thornbush Savannah
+sithaldeen-2015-aridification	1	Rundu	Namibia	-18.1525	21.6043	point	S2 Table	P. ursinus griseipes	7	NA.rundu	0.0	vegetation: Riparian Woodland
+sithaldeen-2015-aridification	3	Swakopmund	Namibia	-22.6833	14.5333	point	S2 Table	P. ursinus ursinus	1	NA.swakopmund	0.0	vegetation: Desert
+sithaldeen-2015-aridification	6	Augrabies National Park	South Africa	-28.547	20.3201	point	S2 Table	P. ursinus ursinus/ griseipes	7	ZA-augrabies.augrabies-2	0.0	vegetation: Nama-Karoo
+sithaldeen-2015-aridification	21	Blyde River Canyon	South Africa	-24.8612	30.8465	point	S2 Table	P. ursinus griseipes	11	ZA-blyde.blyde-river-canyon	0.0	vegetation: Grassland
+sithaldeen-2015-aridification	10	Table Mountain National Park	South Africa	-34.1576	18.4071	point	S2 Table	P. ursinus ursinus	5	ZA-cape-peninsula.table-mountain	0.0	vegetation: Fynbos
+sithaldeen-2015-aridification	18	Hluhluwe-Imfolozi National Park	South Africa	-28.0087	32.2694	point	S2 Table	P. ursinus ursinus/ griseipes	6	ZA-imfolozi.hluhluwe-imfolozi	0.0	vegetation: Grassland
+sithaldeen-2015-aridification	20	Kruger National Park	South Africa	-24.4861	31.6383	point	S2 Table	P. ursinus griseipes	5	ZA-kruger.kruger	0.0	vegetation: Savannah
+sithaldeen-2015-aridification	11	Calitzdorp	South Africa	-34.0243	21.4706	point	S2 Table	P. ursinus ursinus	7	ZA.calitzdorp	0.0	vegetation: Fynbos
+sithaldeen-2015-aridification	12	Die Hel	South Africa	-33.3439	21.7157	point	S2 Table	P. ursinus ursinus	3	ZA.die-hel	0.0	vegetation: Succulent Karoo
+sithaldeen-2015-aridification	8	Dwarsrivier	South Africa	-23.45	29.75	approx	S2 Table	P. ursinus ursinus	2	ZA.dwarsrivier	0.0	vegetation: Mountain Fynbos
+sithaldeen-2015-aridification	9	Elandsbaai	South Africa	-32.8005	19.4509	point	S2 Table	P. ursinus ursinus	2	ZA.elandsbaai	0.0	vegetation: Coastal Fynbos
+sithaldeen-2015-aridification	16	Golden Gate National Park	South Africa	-28.5385	28.9619	point	S2 Table	P. ursinus ursinus/ griseipes	6	ZA.golden-gate	0.0	vegetation: Grassland
+sithaldeen-2015-aridification	17	Royal Natal Park	South Africa	-28.5385	28.9619	point	S2 Table	P. ursinus griseipes	3	ZA.golden-gate	0.0	vegetation: Grassland
+sithaldeen-2015-aridification	15	Kimberley & Barkly West	South Africa	-28.7333	24.7666	point	S2 Table	P. ursinus ursinus/ griseipes	11	ZA.kimberley-barkly-west	0.0	vegetation: Savannah
+sithaldeen-2015-aridification	19	Kosi Bay	South Africa	-26.9062	32.8673	point	S2 Table	P. ursinus griseipes	1	ZA.kosi-bay	0.0	vegetation: Grassland
+sithaldeen-2015-aridification	5	Kuboes	South Africa	-28.4411	16.9967	point	S2 Table	P. ursinus ursinus	6	ZA.kuboes	0.0	vegetation: Nama-Karoo
+sithaldeen-2015-aridification	24	Lapalala Nature Reserve	South Africa	-23.8424	28.2594	point	S2 Table	P. ursinus griseipes	11	ZA.lapalala	0.0	vegetation: Savannah
+sithaldeen-2015-aridification	22	Loskop Dam Nature Reserve	South Africa	-24.4351	28.2108	point	S2 Table	P. ursinus ursinus/ griseipes	7	ZA.loskop-dam	0.0	vegetation: Savannah; S2 Table coordinates (-24.4351, 28.2108) lie ~150 km NW of Loskop Dam Nature Reserve.
+sithaldeen-2015-aridification	25	Musina	South Africa	-22.3495	30.0398	point	S2 Table	P. ursinus griseipes	5	ZA.musina	0.0	vegetation: Savannah
+sithaldeen-2015-aridification	13	Nature’s Valley	South Africa	-33.9493	23.6196	point	S2 Table	P. ursinus ursinus	10	ZA.natures-valley	0.0	vegetation: Forest
+sithaldeen-2015-aridification	14	Nieu Bethesda	South Africa	-31.8664	24.5548	point	S2 Table	P. ursinus ursinus	9	ZA.nieu-bethesda	0.0	vegetation: Nama-Karoo
+sithaldeen-2015-aridification	23	Rustenburg	South Africa	-24.9472	27.3173	point	S2 Table	P. ursinus griseipes	2	ZA.rustenburg	0.0	vegetation: Savannah
+sithaldeen-2015-aridification	7	Vanrhynsdorp	South Africa	-31.6004	18.7541	point	S2 Table	P. ursinus ursinus	1	ZA.vanrhynsdorp	0.0	vegetation: Nama-Karoo
+sithaldeen-2015-aridification	28	Choma	Zambia	-17.8535	25.8553	point	S2 Table	P. ursinus griseipes	3	ZM.choma	0.0	vegetation: Miombo Woodland; S2 Table coordinates (-17.8535, 25.8553) lie ~150 km SW of Choma town (near Livingstone), not at Choma.
+sithaldeen-2015-aridification	27	Chizarira	Zimbabwe	-17.7833	27.8833	point	S2 Table	P. ursinus griseipes	1	ZW.chizarira	0.0	vegetation: Semi-arid Savannah
+sithaldeen-2015-aridification	26	Matobo Hills	Zimbabwe	-20.4088	28.4778	point	S2 Table	P. ursinus griseipes	1	ZW.matobo-hills	0.0	vegetation: Savannah Mosaic
+snyder-mackler-2016-noninvasive		Amboseli Baboon Research Project				none	text			KE-amboseli		
+sorensen-2023-coancestry		Filoha				none	text			ET-filoha		hamadryas
+sorensen-2023-coancestry		Gog				none	text			ET-gog		olive
+sorensen-2023-coancestry		Aberdare				none	text			KE-aberdares		olive
+sorensen-2023-coancestry		Niokolo Koba				none	text			SN-niokolo-koba		Guinea
+sorensen-2023-coancestry		Arusha				none	text			TZ-arusha		olive
+sorensen-2023-coancestry		Gombe				none	text			TZ-gombe		olive
+sorensen-2023-coancestry		Issa Valley				none	text			TZ-issa		yellow (western)
+sorensen-2023-coancestry		Katavi				none	text			TZ-katavi		yellow (western)
+sorensen-2023-coancestry		Mahale				none	text			TZ-mahale		yellow (western)
+sorensen-2023-coancestry		Lake Manyara				none	text			TZ-manyara		olive
+sorensen-2023-coancestry		Mikumi				none	text			TZ-mikumi		yellow (eastern)
+sorensen-2023-coancestry		Ngorongoro				none	text			TZ-ngorongoro		olive
+sorensen-2023-coancestry		Ruaha				none	text			TZ-ruaha		yellow (eastern)
+sorensen-2023-coancestry		Selous				none	text			TZ-selous		yellow (eastern)
+sorensen-2023-coancestry		Serengeti				none	text			TZ-serengeti		olive
+sorensen-2023-coancestry		Tarangire				none	text			TZ-tarangire		olive
+sorensen-2023-coancestry		Udzungwa				none	text			TZ-udzungwa		yellow (eastern)
+sorensen-2023-coancestry		Kinda, Zambia				none	text			ZM-kafue		Kinda samples; locality inferred from the Kafue sampling of the same consortium
+steely-2017-alu-structure		Amboseli National Park (SNPRC founder origin)	Kenya	-2.6	37.0	approx	text			KE-amboseli	28.3	SNPRC yellow founders captured nearby
+steely-2017-alu-structure		Mikumi National Park	Tanzania	-7.3	37.0	approx	text			TZ-mikumi	17.5	
+steely-2017-alu-structure		SFBR/SNPRC colony				none	text			US-snprc		"12 ""yellow"" animals"
+steely-2017-alu-structure		Chunga, Kafue National Park HQ	Zambia	-15.05	26.0	approx	text			ZM-kafue	41.1	
+tung-2008-amboseli		Amboseli Baboon Research Project				none	text			KE-amboseli		
+tung-2008-amboseli		Masai Mara				none	text			KE-masai-mara		10 anubis reference animals
+tung-2012-mating		Amboseli Baboon Research Project				none	text			KE-amboseli		
+vilgalys-2022-selection		Aberdares				none	text			KE-aberdares		anubis reference
+vilgalys-2022-selection		Amboseli				none	text			KE-amboseli		
+vilgalys-2022-selection		Maasai Mara				none	text			KE-masai-mara		anubis reference
+vilgalys-2022-selection		Mikumi				none	text			TZ-mikumi		yellow reference
+vilgalys-2022-selection		SNPRC				none	text			US-snprc		33 animals (31 founders)
+vilgalys-2022-selection		WNPRC				none	text			US-wanprc		6 animals
+walker-2017-alu-species		Awash (hamadryas males)				none	text			ET-awash		
+walker-2017-alu-species		Mikumi				none	text			TZ-mikumi		30 yellow
+walker-2017-alu-species		SFBR/SNPRC				none	text			US-snprc		"12 ""yellow"" colony animals"
+walker-2017-alu-species		Chunga, Zambia				none	text			ZM-kafue		15 Kinda
+wall-2016-amboseli		Amboseli				none	text			KE-amboseli		
+wall-2016-amboseli		Darajani/Kibwezi (WaNPRC founder origin)				none	text			KE-darajani		probable founder origin
+wall-2016-amboseli		Maasai Mara				none	text			KE-masai-mara		7 anubis references
+wall-2016-amboseli		Mikumi				none	text			TZ-mikumi		9 yellow references
+wall-2016-amboseli		SNPRC				none	text			US-snprc		SWY and SWA genomes
+wall-2016-amboseli		WaNPRC				none	text			US-wanprc		6 captive anubis
+wall-2022-recombination		SNPRC				none	text			US-snprc		
+wildman-2004-hamadryas		Awash	Ethiopia	9.0	40.0	degree	Table 1	P. hamadryas	3	ET-awash	0.0	
+wildman-2004-hamadryas		Awash	Ethiopia	8.9	39.916667	minute	Table 1	P. anubis; P. hamadryas	12	ET-awash.awash	0.0	
+wildman-2004-hamadryas		Gilgil	Kenya	-0.583333	36.35	minute	Table 1	P. anubis	3	KE-gilgil.gilgil	0.0	
+wildman-2004-hamadryas		Masai Mara	Kenya	-1.816667	35.666667	minute	Table 1	P. anubis	1	KE-masai-mara.masai-mara	0.0	longitude printed with hemisphere 'S' (typo for E)
+wildman-2004-hamadryas		Abha	Saudi Arabia	18.0	42.0	degree	Table 1	P. hamadryas	2	SA-abha	58.1	
+wildman-2004-hamadryas		Baha	Saudi Arabia	20.0	42.0	degree	Table 1	P. hamadryas	2	SA-baha	55.6	
+wildman-2004-hamadryas		Taif	Saudi Arabia	21.0	40.0	degree	Table 1	P. hamadryas	2	SA-taif	52.4	
+wildman-2004-hamadryas		Mikumi	Tanzania	-7.0	36.0	degree	Table 1	P. cynocephalus	3	TZ-mikumi	132.7	
+wildman-2004-hamadryas		Jabal Iraf	Yemen	13.116667	44.25	minute	Table 1	P. hamadryas	1	YE.jabal-iraf	0.0	
+wildman-2004-hamadryas		Jabal Raymah	Yemen	14.666667	43.433333	minute	Table 1	P. hamadryas	1	YE.jabal-raymah	0.0	
+wildman-2004-hamadryas		Sana'a	Yemen	17.0	44.0	degree	Table 1	P. hamadryas	1	YE.sana-a	0.0	
+wildman-2004-hamadryas		Sana'a	Yemen	15.383333	44.25	minute	Table 1	P. hamadryas	1	YE.sana-a	0.0	
+wildman-2004-hamadryas		Taiz	Yemen	13.583333	44.033333	minute	Table 1	P. hamadryas	3	YE.taiz	0.0	
+wildman-2004-hamadryas		Wadi Mur	Yemen	15.733333	43.416667	minute	Table 1	P. hamadryas	2	YE.wadi-mur	0.0	
+wildman-2004-hamadryas	H677	South Africa (no locality name)	South Africa	-22.2	29.383333	minute	Table 1	P. ursinus	1	ZA.limpopo	0.0	same coordinates as Limpopo (Lim) in zinner-2011-voyagers
+winney-2004-redsea		Abha				none	text			SA-abha		n = 72
+winney-2004-redsea		Al-Akhal				none	text			SA-al-akhal		n = 6
+winney-2004-redsea		Baha				none	text			SA-baha		n = 14
+winney-2004-redsea		Taif				none	text			SA-taif		n = 15
+wu-2020-mutation		SNPRC				none	text			US-snprc		
+zinner-2009-phylogeography	Lub	Serra Leba, Lubango	Angola	-15.14167	13.24167	point	Additional file 1	P. ursinus	1	AO-lubango.serra-leba-lubango	0.0	
+zinner-2009-phylogeography	Mor	Moremi Wildlife Res	Botswana	-19.18349	23.0	point	Additional file 1	P. ursinus	1	BW-moremi.moremi-wildlife-res	0.0	
+zinner-2009-phylogeography	sBu	south Bukavu	DR Congo	-2.68258	28.91092	point	Additional file 1	P. anubis	1	CD-bukavu.south-bukavu	0.0	
+zinner-2009-phylogeography	KoN	Comoe NP	Côte d'Ivoire	8.8	-3.79	approx	Additional file 1	P. anubis	1	CI-comoe	40.5	
+zinner-2009-phylogeography	Lib	Primate Rescue Center Limbe	Cameroon	10.56667	13.93333	point	Additional file 1	P. anubis	1	CM.primate-rescue-center-limbe	0.0	
+zinner-2009-phylogeography	Gri	Ruba Griset	Eritrea	14.88322	36.76018	point	Additional file 1	P. anubis	1	ER-gash-barka.ruba-griset	0.0	
+zinner-2009-phylogeography	Had	Ruba Hadejemi	Eritrea	14.35827	36.9071	point	Additional file 1	P. anubis	1	ER-gash-barka.ruba-hadejemi	0.0	
+zinner-2009-phylogeography	Abd	Abdur	Eritrea	15.12857	39.84585	point	Additional file 1	P. hamadryas	1	ER.abdur	0.0	
+zinner-2009-phylogeography	Afb	Afabet	Eritrea	16.12017	38.74958	point	Additional file 1	P. hamadryas	1	ER.afabet	0.0	
+zinner-2009-phylogeography	Kub	Kubkub	Eritrea	16.34482	38.63217	point	Additional file 1	P. hamadryas	1	ER.kubkub	0.0	
+zinner-2009-phylogeography	ASt	Awash Station	Ethiopia	8.99268	40.17775	point	Additional file 1	P. hamadryas	1	ET-awash.awash-station	0.0	
+zinner-2009-phylogeography	Ger	Gerba Luku	Ethiopia	9.5874	41.534	point	Additional file 1	P. hamadryas	1	ET-erer-gota.gerba-luku	0.0	
+zinner-2009-phylogeography	Man	Managasha NP	Ethiopia	8.96838	38.57125	point	Additional file 1	P. anubis	1	ET-managasha.managasha	0.0	
+zinner-2009-phylogeography	Bak	Bakaria, Haute Niger NP	Guinea	10.54267	-10.31542	point	Additional file 1	P. papio	1	GN-haute-niger.bakaria-haute-niger	0.0	
+zinner-2009-phylogeography	Amb	Amboseli NP	Kenya	-2.29	37.39	approx	Additional file 1	P. cynocephalus	1	KE-amboseli	42.9	
+zinner-2009-phylogeography	Dia	Diani Beach	Kenya	-4.32	39.55	approx	Additional file 1	P. cynocephalus	2	KE-diani	2.8	
+zinner-2009-phylogeography	Seg	Segera Ranch	Kenya	0.25338	36.01581	point	Additional file 1	P. anubis	2	KE-laikipia.segera-ranch	0.0	
+zinner-2009-phylogeography	Mic	Michiru Mts. Cons. Area	Malawi	-15.75	34.91667	point	Additional file 1	P. cynocephalus	1	MW-michiru.michiru-mts-cons-area	0.0	
+zinner-2009-phylogeography	Mu2	Mulanje Mt.	Malawi	-15.95	35.51667	point	Additional file 1	P. cynocephalus	1	MW-mulanje.mulanje-mt	0.0	
+zinner-2009-phylogeography	Gor	Gorongosa NP	Mozambique	-18.97833	34.36111	point	Additional file 1	P. ursinus	2	MZ-gorongosa.gorongosa	0.0	
+zinner-2009-phylogeography	Hak	Hakos Guestfarm	Namibia	-23.23708	16.36463	point	Additional file 1	P. ursinus	1	NA-hakos.hakos-guestfarm	0.0	
+zinner-2009-phylogeography	Spr	Spreetshoogte NR	Namibia	-23.64758	16.20555	point	Additional file 1	P. ursinus	1	NA-spreetshoogte.spreetshoogte	0.0	
+zinner-2009-phylogeography	Wat	Waterberg Plateau	Namibia	-20.5045	17.24221	point	Additional file 1	P. ursinus	1	NA-waterberg.waterberg-plateau	0.0	
+zinner-2009-phylogeography	Oka	Okasewa Ranch	Namibia	-22.41203	18.3491	point	Additional file 1	P. ursinus	1	NA.okasewa-ranch	0.0	
+zinner-2009-phylogeography	Kwa	Gashaka Gumpti NP, Kwano	Nigeria	7.31667	11.58333	point	Additional file 1	P. anubis	2	NG-gashaka.gashaka-gumpti-kwano	0.0	
+zinner-2009-phylogeography	Bwa	Bwari, Abuja	Nigeria	8.8114	7.2203	point	Additional file 1	P. anubis	1	NG.bwari-abuja	0.0	
+zinner-2009-phylogeography	Chi	Chigwa, Kaduna State	Nigeria	9.35	7.8167	point	Additional file 1	P. anubis	2	NG.chigwa-kaduna-state	0.0	
+zinner-2009-phylogeography	Kem	Kemainja, Kwara State	Nigeria	9.7167	3.9167	point	Additional file 1	P. anubis	1	NG.kemainja-kwara-state	0.0	
+zinner-2009-phylogeography	Kur	Kura, Plateau State	Nigeria	9.91667	9.26667	point	Additional file 1	P. anubis	1	NG.kura-plateau-state	0.0	
+zinner-2009-phylogeography	Lum	Lumma, Niger State	Nigeria	10.3181	4.2642	point	Additional file 1	P. anubis	2	NG.lumma-niger-state	0.0	
+zinner-2009-phylogeography	Sep	Sepeteri, Oyo State	Nigeria	8.6333	3.65	point	Additional file 1	P. anubis	1	NG.sepeteri-oyo-state	0.0	
+zinner-2009-phylogeography	Ked	Kedougou	Senegal	12.57556	-12.12472	point	Additional file 1	P. papio	2	SN-kedougou.kedougou	0.0	
+zinner-2009-phylogeography	Ass	Mt. Assirik, NK NP	Senegal	12.88333	-12.76667	point	Additional file 1	P. papio	1	SN-niokolo-koba.mt-assirik-nk	0.0	
+zinner-2009-phylogeography	Nio	Niokolo Koba, NK NP	Senegal	13.07467	-12.7209	point	Additional file 1	P. papio	1	SN-niokolo-koba.niokolo-koba-nk	0.0	
+zinner-2009-phylogeography	Web	Webi Shebelli	Somalia	2.42083	45.43333	point	Additional file 1	P. cynocephalus	1	SO-webi-shebelli.webi-shebelli	0.0	
+zinner-2009-phylogeography	Ruk	Lake Rukwa	Tanzania	-7.58297	32.15517	point	Additional file 1	P. cynocephalus	1	TZ-rukwa.lake-rukwa	0.0	
+zinner-2009-phylogeography	Swr	Serengeti NP	Tanzania	-2.431	34.85236	point	Additional file 1	P. anubis	1	TZ-serengeti.serengeti	0.0	
+zinner-2009-phylogeography	Kib	Kibale Forest	Uganda	0.48333	30.4	point	Additional file 1	P. anubis	1	UG-kibale.kibale-forest	0.0	
+zinner-2009-phylogeography	BuH	Bura'a Forest, Hodaidah	Yemen	14.86667	43.41667	point	Additional file 1	P. hamadryas	1	YE-buraa.bura-a-forest-hodaidah	0.0	
+zinner-2009-phylogeography	Bly	Blyde River, Blydepoort	South Africa	-24.66667	30.78049	point	Additional file 1	P. ursinus	1	ZA-blyde.blyde-river-blydepoort	0.0	
+zinner-2009-phylogeography	Hop	DeHoop Nature Res	South Africa	-34.45621	20.40658	point	Additional file 1	P. ursinus	1	ZA-dehoop.dehoop	0.0	
+zinner-2009-phylogeography	Dra	Giant's Castle Game Res	South Africa	-29.33333	29.48333	point	Additional file 1	P. ursinus	3	ZA-giants-castle.giants-castle	0.0	
+zinner-2009-phylogeography	Goe	Goegap Nature Res	South Africa	-29.69944	18.03222	point	Additional file 1	P. ursinus	1	ZA-goegap.goegap-nature-res	0.0	
+zinner-2009-phylogeography	Ita	Ithala Game Res	South Africa	-27.53333	31.26667	point	Additional file 1	P. ursinus	2	ZA-ithala.ithala-game-res	0.0	
+zinner-2009-phylogeography	Los	Loskop Nature Res	South Africa	-25.42147	29.28162	point	Additional file 1	P. ursinus	2	ZA-loskop.loskop-nature-res	0.0	
+zinner-2009-phylogeography	Pil	Pilanesberg Game Res	South Africa	-25.11111	26.87805	point	Additional file 1	P. ursinus	2	ZA-pilanesberg.pilanesberg-game-res	0.0	
+zinner-2009-phylogeography	KfM	Kafue NP, Middle	Zambia	-15.79781	25.99809	point	Additional file 1	P. ursinus	1	ZM-kafue.kafue-middle	0.0	
+zinner-2009-phylogeography	Nka	Kafue NP, Middle New Kalala	Zambia	-15.7736	26.01077	point	Additional file 1	P. ursinus	1	ZM-kafue.kafue-middle-new-kalala	0.0	
+zinner-2009-phylogeography	KfN	Kafue NP, North	Zambia	-14.96779	26.53577	point	Additional file 1	P. cynocephalus	1	ZM-kafue.kafue-north	0.0	
+zinner-2009-phylogeography	Kas	Kasanka NP	Zambia	-12.59059	30.25202	point	Additional file 1	P. cynocephalus	1	ZM-kasanka.kasanka	0.0	
+zinner-2009-phylogeography	Lua	Luambe NP	Zambia	-12.4578	32.1455	point	Additional file 1	P. cynocephalus	1	ZM-luangwa.luambe	0.0	
+zinner-2009-phylogeography	LuS	South Luangwa NP	Zambia	-13.2684	31.63793	point	Additional file 1	P. cynocephalus	2	ZM-luangwa.south-luangwa	0.0	
+zinner-2009-phylogeography	Shi	Shiwa N`gandu	Zambia	-11.19677	31.73892	point	Additional file 1	P. cynocephalus	1	ZM-shiwa.shiwa-n-gandu	0.0	
+zinner-2009-phylogeography	Nya	Nyanga	Zimbabwe	-19.05781	32.81283	point	Additional file 1	P. ursinus	1	ZW.nyanga	0.0	The Nyanga (Nya) coordinates (-19.05781, 32.81283) lie 7 km from the Vumba Mountains and ~95 km south of Nyanga NP, while the Vumba (Vum) coordinates lie between Vumba and Nyanga; the two labels may be swapped. Same values in keller-2010, kopp-2014, zinner-2011.
+zinner-2011-voyagers	CD1	?	Côte d'Ivoire			none	Table 7.1	P. anubis	1			GenBank sequence; no locality given
+zinner-2011-voyagers	CD2	?	Côte d'Ivoire			none	Table 7.1	P. anubis	1			GenBank sequence; no locality given
+zinner-2011-voyagers	SEN	?	Senegal			none	Table 7.1	P. papio	1			GenBank sequence; no locality given
+zinner-2011-voyagers	SIR	?	Sierra Leone			none	Table 7.1	P. papio	1			GenBank sequence; no locality given
+zinner-2011-voyagers	Lub	Serra Leba, Lubango	Angola	-15.14167	13.24167	point	Table 7.1	P. ursinus	1	AO-lubango.serra-leba-lubango	0.0	
+zinner-2011-voyagers	Mor	Moremi WR	Botswana	-19.18349	23.0	point	Table 7.1	P. ursinus	7	BW-moremi.moremi-wildlife-res	0.0	
+zinner-2011-voyagers	sBu	Bukavu south	DR Congo	-2.68258	28.91092	point	Table 7.1	P. anubis	3	CD-bukavu.south-bukavu	0.0	
+zinner-2011-voyagers	KoN	Komoé NP, north	Côte d'Ivoire	8.8	-3.79	approx	Table 7.1	P. anubis	5	CI-comoe	40.5	
+zinner-2011-voyagers	KoS	Komoé NP, south	Côte d'Ivoire	8.7475	-3.82	point	Table 7.1	P. anubis	1	CI-comoe.komoe-south	0.0	
+zinner-2011-voyagers	CMR	Primate Rescue Center Limbe	Cameroon	10.56667	13.93333	point	Table 7.1	P. anubis	1	CM.primate-rescue-center-limbe	0.0	
+zinner-2011-voyagers	Hay	Haycota	Eritrea	15.15695	37.066	point	Table 7.1	P. anubis	2	ER-gash-barka.haycota	0.0	
+zinner-2011-voyagers	Gri	Ruba Griset	Eritrea	14.88322	36.76018	point	Table 7.1	P. anubis	2	ER-gash-barka.ruba-griset	0.0	
+zinner-2011-voyagers	Had	Ruba Hadejemi	Eritrea	14.35827	36.9071	point	Table 7.1	P. anubis	1	ER-gash-barka.ruba-hadejemi	0.0	
+zinner-2011-voyagers	Tes	Tesseney	Eritrea	15.1451	36.70142	point	Table 7.1	P. anubis	1	ER-gash-barka.tesseney	0.0	
+zinner-2011-voyagers	Abd	Abdur	Eritrea	15.12857	39.84585	point	Table 7.1	P. hamadryas	1	ER.abdur	0.0	
+zinner-2011-voyagers	Afb	Afabet	Eritrea	16.12017	38.74958	point	Table 7.1	P. hamadryas	1	ER.afabet	0.0	
+zinner-2011-voyagers	Dur	Durfo	Eritrea	15.3737	38.96458	point	Table 7.1	P. hamadryas	1	ER.durfo	0.0	
+zinner-2011-voyagers	Fil	Filfil	Eritrea	15.61442	38.94445	point	Table 7.1	P. hamadryas	2	ER.filfil	0.0	
+zinner-2011-voyagers	Kub	Kubkub	Eritrea	16.34482	38.63217	point	Table 7.1	P. hamadryas	1	ER.kubkub	0.0	
+zinner-2011-voyagers	ASt	Awash Station	Ethiopia	8.99268	40.17775	point	Table 7.1	P. hamadryas	2	ET-awash.awash-station	0.0	
+zinner-2011-voyagers	Ger	Gerba Luku	Ethiopia	9.5874	41.534	point	Table 7.1	P. hamadryas	2	ET-erer-gota.gerba-luku	0.0	
+zinner-2011-voyagers	Man	Managasha NP	Ethiopia	9.08333	38.58333	point	Table 7.1	P. anubis	1	ET-managasha.managasha-2	0.0	
+zinner-2011-voyagers	Ada	Adami Tulu	Ethiopia	7.82558	38.71493	point	Table 7.1	P. anubis	1	ET.adami-tulu	0.0	
+zinner-2011-voyagers	Ala	Alambada	Ethiopia	7.50463	38.74768	point	Table 7.1	P. anubis	1	ET.alambada	0.0	
+zinner-2011-voyagers	Mie	Mieso	Ethiopia	9.20353	40.76408	point	Table 7.1	P. hamadryas	1	ET.mieso	0.0	
+zinner-2011-voyagers	Wen	Wendo Genet	Ethiopia	7.07127	38.64965	point	Table 7.1	P. anubis	1	ET.wendo-genet	0.0	
+zinner-2011-voyagers	Bak	Haute Niger NP, Bakaria	Guinea	10.54267	-10.31542	point	Table 7.1	P. papio	2	GN-haute-niger.bakaria-haute-niger	0.0	
+zinner-2011-voyagers	Kou	Haute Niger NP, Kouroukorodgi	Guinea	10.43605	-10.07305	point	Table 7.1	P. papio	1	GN-haute-niger.haute-niger-kouroukorodgi	0.0	
+zinner-2011-voyagers	Mar	Haute Niger NP, Mare	Guinea	10.50143	-10.33702	point	Table 7.1	P. papio	2	GN-haute-niger.haute-niger-mare	0.0	
+zinner-2011-voyagers	Tam	Haute Niger NP. Tambo	Guinea	10.54283	-10.29207	point	Table 7.1	P. papio	1	GN-haute-niger.haute-niger-tambo	0.0	
+zinner-2011-voyagers	Woy	Woyumba, Haute Niger NP	Guinea	10.50847	-10.41442	point	Table 7.1	P. papio	1	GN-haute-niger.woyumba-haute-niger	0.0	
+zinner-2011-voyagers	Amb	Amboseli NP	Kenya	-2.29	37.39	approx	Table 7.1	P. cynocephalus	2	KE-amboseli	42.9	
+zinner-2011-voyagers	Dia	Diani Beach	Kenya	-4.32	39.55	approx	Table 7.1	P. cynocephalus	2	KE-diani	2.8	
+zinner-2011-voyagers	Gil	Gilgil	Kenya	-0.58333	36.35	point	Table 7.1	P. anubis	3	KE-gilgil.gilgil	0.0	
+zinner-2011-voyagers	Cho	Chololo Ranch	Kenya	0.91	37.06	approx	Table 7.1	P. anubis	1	KE-laikipia	101.8	
+zinner-2011-voyagers	SegT	Segera Ranch	Kenya	0.25338	36.01581	point	Table 7.1	P. anubis	2	KE-laikipia.segera-ranch	0.0	
+zinner-2011-voyagers	SegK	Segera Ranch	Kenya	0.23566	36.75836	point	Table 7.1	P. anubis	3	KE-laikipia.segera-ranch-2	0.0	
+zinner-2011-voyagers	Mas	Masai Mara NP	Kenya	-1.81667	35.66667	point	Table 7.1	P. anubis	1	KE-masai-mara.masai-mara	0.0	
+zinner-2011-voyagers	LNb	Liwonde NP	Malawi	-14.96667	35.3	point	Table 7.1	P. cynocephalus	1	MW-liwonde.liwonde	0.0	
+zinner-2011-voyagers	Mic	Michiru Mts. CA	Malawi	-15.7	34.56667	error	Table 7.1	P. cynocephalus	1	MW-michiru		coordinates not used: Table 7.1 longitude 34.56667 differs from zinner-2009 and kopp-2014 (34.91667) by 38 km and lies west of the Michiru Mountains; probably a typo.
+zinner-2011-voyagers	Mu2	Mulanje Mt.	Malawi	-15.95	35.51667	point	Table 7.1	P. cynocephalus	1	MW-mulanje.mulanje-mt	0.0	
+zinner-2011-voyagers	Gor	Gorongosa NP	Mozambique	-18.97833	34.36111	point	Table 7.1	P. ursinus	2	MZ-gorongosa.gorongosa	0.0	
+zinner-2011-voyagers	Hak	Hakos Guestfarm	Namibia	-23.23708	16.36463	point	Table 7.1	P. ursinus	3	NA-hakos.hakos-guestfarm	0.0	
+zinner-2011-voyagers	Spr1	Namib Spreetshoogte NR	Namibia	-23.73322	16.2016	point	Table 7.1	P. ursinus	2	NA-spreetshoogte.namib-spreetshoogte	0.0	
+zinner-2011-voyagers	Spr2	Namib Spreetshoogte NR	Namibia	-23.64758	16.20555	point	Table 7.1	P. ursinus	3	NA-spreetshoogte.spreetshoogte	0.0	
+zinner-2011-voyagers	Wat	Waterberg Plateau	Namibia	-20.5045	17.24221	point	Table 7.1	P. ursinus	4	NA-waterberg.waterberg-plateau	0.0	
+zinner-2011-voyagers	Kui	Kuisebthal	Namibia	-23.2061	14.78448	point	Table 7.1	P. ursinus	1	NA.kuisebthal	0.0	
+zinner-2011-voyagers	Oka	Okasewa Ranch	Namibia	-22.41203	18.3491	point	Table 7.1	P. ursinus	2	NA.okasewa-ranch	0.0	
+zinner-2011-voyagers	Gas	Gashaka Gumti NP, Gashaka	Nigeria	7.35	11.5	approx	Table 7.1	P. anubis	4	NG-gashaka	24.9	
+zinner-2011-voyagers	Kwa	Gashaka Gumti NP, Kwano	Nigeria	7.31667	11.58333	point	Table 7.1	P. anubis	2	NG-gashaka.gashaka-gumpti-kwano	0.0	
+zinner-2011-voyagers	Bwa	Bwari (Abuja)	Nigeria	8.8114	7.2203	point	Table 7.1	P. anubis	1	NG.bwari-abuja	0.0	
+zinner-2011-voyagers	Chi	Chigwa (Kaduna State)	Nigeria	9.35	7.8167	point	Table 7.1	P. anubis	2	NG.chigwa-kaduna-state	0.0	
+zinner-2011-voyagers	Kem	Kemainja (Kwara State)	Nigeria	9.7167	3.9167	point	Table 7.1	P. anubis	2	NG.kemainja-kwara-state	0.0	
+zinner-2011-voyagers	Kur	Kura (Plateau State)	Nigeria	9.91667	9.26667	point	Table 7.1	P. anubis	1	NG.kura-plateau-state	0.0	
+zinner-2011-voyagers	Lum	Lumma (Niger State)	Nigeria	10.3181	4.2642	point	Table 7.1	P. anubis	2	NG.lumma-niger-state	0.0	
+zinner-2011-voyagers	Sep	Sepeteri (Oyo State)	Nigeria	8.6333	3.65	point	Table 7.1	P. anubis	1	NG.sepeteri-oyo-state	0.0	
+zinner-2011-voyagers	Abh	Abha	Saudi Arabia	18.21639	42.50523	point	Table 7.1	P. hamadryas	1	SA-abha.abha	0.0	
+zinner-2011-voyagers	Bah	Baha	Saudi Arabia	20.01667	41.46667	point	Table 7.1	P. hamadryas	1	SA-baha.baha	0.0	
+zinner-2011-voyagers	Tif	Taif	Saudi Arabia	21.27028	40.41583	point	Table 7.1	P. hamadryas	1	SA-taif.taif	0.0	
+zinner-2011-voyagers	Ked	Kedougou	Senegal	12.57556	-12.12472	point	Table 7.1	P. papio	6	SN-kedougou.kedougou	0.0	
+zinner-2011-voyagers	Ass	Mt. Assirik, NK NP	Senegal	12.88333	-12.76667	point	Table 7.1	P. papio	2	SN-niokolo-koba.mt-assirik-nk	0.0	
+zinner-2011-voyagers	Nio	Niokolo Koba, NK NP	Senegal	13.07467	-12.7209	point	Table 7.1	P. papio	1	SN-niokolo-koba.niokolo-koba-nk	0.0	
+zinner-2011-voyagers	Web	Webi Shebelli	Somalia	2.42083	45.43333	point	Table 7.1	P. cynocephalus	1	SO-webi-shebelli.webi-shebelli	0.0	
+zinner-2011-voyagers	Mik	Mikumi NP	Tanzania	-7.0	36.0	approx	Table 7.1	P. cynocephalus	3	TZ-mikumi	132.7	
+zinner-2011-voyagers	Ngo	Ngorongoro CA	Tanzania	-3.28206	35.59039	point	Table 7.1	P. anubis	1	TZ-ngorongoro.ngorongoro	0.0	
+zinner-2011-voyagers	Ruk	Lake Rukwa	Tanzania	-7.58297	32.15517	point	Table 7.1	P. cynocephalus	1	TZ-rukwa.lake-rukwa	0.0	
+zinner-2011-voyagers	Swr	Serengeti NP	Tanzania	-2.431	34.85236	point	Table 7.1	P. anubis	1	TZ-serengeti.serengeti	0.0	
+zinner-2011-voyagers	Nir	Serengeti NP	Tanzania	-2.42647	34.80128	point	Table 7.1	P. anubis	1	TZ-serengeti.serengeti-2	0.0	
+zinner-2011-voyagers	Kib1	Kibale Forest	Uganda	0.48333	30.4	point	Table 7.1	P. anubis	1	UG-kibale.kibale-forest	0.0	
+zinner-2011-voyagers	Kib2	Kibale Forest	Uganda	0.51667	30.43333	point	Table 7.1	P. anubis	1	UG-kibale.kibale-forest-1	0.0	
+zinner-2011-voyagers	BuH	Bura’a Forest, Hodaidah	Yemen	14.86667	43.41667	point	Table 7.1	P. hamadryas	3	YE-buraa.bura-a-forest-hodaidah	0.0	
+zinner-2011-voyagers	BuL	Bura’a Forest, Hodaidah	Yemen	14.86722	43.86694	point	Table 7.1	P. hamadryas	1	YE-buraa.buraa-forest-hodaidah	0.0	
+zinner-2011-voyagers	Ira	Jabal Iraf	Yemen	13.11667	44.25	point	Table 7.1	P. hamadryas	1	YE.jabal-iraf	0.0	
+zinner-2011-voyagers	Ray	Jabal Raymah	Yemen	14.66667	43.43333	point	Table 7.1	P. hamadryas	1	YE.jabal-raymah	0.0	
+zinner-2011-voyagers	Mur	Wadi Mur	Yemen	15.73333	43.41667	point	Table 7.1	P. hamadryas	2	YE.wadi-mur	0.0	
+zinner-2011-voyagers	Swa	Blyde River, Swadini	South Africa	-24.68	30.79	approx	Table 7.1	P. ursinus	2	ZA-blyde	13.0	
+zinner-2011-voyagers	Bly	Blyde River, Blydepoort	South Africa	-24.66667	30.78049	point	Table 7.1	P. ursinus	2	ZA-blyde.blyde-river-blydepoort	0.0	
+zinner-2011-voyagers	Cap	Cape	South Africa			none	Table 7.1	P. ursinus	3	ZA-cape-peninsula		
+zinner-2011-voyagers	Hop	DeHoop NR	South Africa	-34.45621	20.40658	point	Table 7.1	P. ursinus	2	ZA-dehoop.dehoop	0.0	
+zinner-2011-voyagers	Dra	Giant’s Castle GR	South Africa	-29.33333	29.48333	point	Table 7.1	P. ursinus	2	ZA-giants-castle.giants-castle	0.0	
+zinner-2011-voyagers	Goe	Goegap NR	South Africa	-29.69944	18.03222	point	Table 7.1	P. ursinus	1	ZA-goegap.goegap-nature-res	0.0	
+zinner-2011-voyagers	Ita	Ithala GR	South Africa	-27.53333	31.26667	point	Table 7.1	P. ursinus	2	ZA-ithala.ithala-game-res	0.0	
+zinner-2011-voyagers	Kru	Kruger NP	South Africa	-25.0	31.7	approx	Table 7.1	P. ursinus	2	ZA-kruger	112.1	
+zinner-2011-voyagers	Los	Loskop NR	South Africa	-25.42147	29.28162	point	Table 7.1	P. ursinus	4	ZA-loskop.loskop-nature-res	0.0	
+zinner-2011-voyagers	Pil	Pilanesberg GR	South Africa	-25.11111	26.87805	point	Table 7.1	P. ursinus	5	ZA-pilanesberg.pilanesberg-game-res	0.0	
+zinner-2011-voyagers	Lim	Limpopo	South Africa	-22.2	29.38333	point	Table 7.1	P. ursinus	1	ZA.limpopo	0.0	
+zinner-2011-voyagers	KM1	middle Kafue NP 1	Zambia	-15.79871	25.99809	point	Table 7.1	P. ursinus	1	ZM-kafue.kafue-middle	0.1	
+zinner-2011-voyagers	Nka	middle Kafue NP, New Kalala	Zambia	-15.7736	26.01077	point	Table 7.1	P. ursinus	1	ZM-kafue.kafue-middle-new-kalala	0.0	
+zinner-2011-voyagers	KfN	Kafue NP, north	Zambia	-14.96779	26.53577	point	Table 7.1	P. kindae	1	ZM-kafue.kafue-north	0.0	
+zinner-2011-voyagers	KM2	middle Kafue NP 2	Zambia	-15.87178	25.97031	point	Table 7.1	P. ursinus	1	ZM-kafue.middle-kafue-2	0.0	
+zinner-2011-voyagers	Ka1	Kasanka NP 1	Zambia	-12.59059	30.25202	point	Table 7.1	P. kindae	1	ZM-kasanka.kasanka	0.0	
+zinner-2011-voyagers	Lua	Luambe NP	Zambia	-12.4578	32.1455	point	Table 7.1	P. cynocephalus	1	ZM-luangwa.luambe	0.0	
+zinner-2011-voyagers	LuS	South Luangwa NP	Zambia	-13.2684	31.63793	point	Table 7.1	P. cynocephalus	3	ZM-luangwa.south-luangwa	0.0	
+zinner-2011-voyagers	Shi	Shiwa N`gandu	Zambia	-11.19677	31.73892	point	Table 7.1	P. kindae	1	ZM-shiwa.shiwa-n-gandu	0.0	
+zinner-2011-voyagers	Bin	Bindura	Zimbabwe	-17.21172	31.39892	point	Table 7.1	P. ursinus	1	ZW-bindura.bindura	0.0	
+zinner-2011-voyagers	Nya	Nyanga	Zimbabwe	-19.05781	32.81283	point	Table 7.1	P. ursinus	1	ZW.nyanga	0.0	
+zinner-2011-voyagers	Vum	Vumba	Zimbabwe	-18.52769	32.66133	point	Table 7.1	P. ursinus	1	ZW.vumba	0.0	See Nyanga (Nya): Vumba (Vum) coordinates (-18.52769, 32.66133) lie 62 km north of the Vumba Mountains; labels Nya/Vum may be swapped.
+zinner-2015-eastafrica	sBu	south Bukavu	DR Congo	-2.68258	28.91092	point	Appendix 2	P. anubis	3	CD-bukavu.south-bukavu	0.0	
+zinner-2015-eastafrica	Hay	Haykota, R. Gash	Eritrea	15.15695	37.066	point	Appendix 2	P. anubis	1	ER-gash-barka.haycota	0.0	
+zinner-2015-eastafrica	Gri	Griset, R.	Eritrea	14.88322	36.76018	point	Appendix 2	P. anubis	1	ER-gash-barka.ruba-griset	0.0	
+zinner-2015-eastafrica	Tes	Tesseney, R. Gash	Eritrea	15.1451	36.70142	point	Appendix 2	P. anubis	1	ER-gash-barka.tesseney	0.0	
+zinner-2015-eastafrica	Dad	Dada (Bolo) Assab Area	Eritrea	13.15556	42.40194	point	Appendix 2	P. hamadryas	1	ER.dada-bolo-assab-area	0.0	
+zinner-2015-eastafrica	Dur	Durfo, SC1	Eritrea	15.3737	38.96458	point	Appendix 2	P. hamadryas	1	ER.durfo	0.0	
+zinner-2015-eastafrica	ASt	Awash Station	Ethiopia	8.99268	40.17775	point	Appendix 2	P. hamadryas	1	ET-awash.awash-station	0.0	
+zinner-2015-eastafrica	Din	Dinsho, Bale Mts. Nat. Park	Ethiopia	7.12239	39.73464	point	Appendix 2	P. anubis	7	ET-bale.dinsho-bale-mts	0.0	
+zinner-2015-eastafrica	Har	Harenna 2	Ethiopia	6.61577	39.73718	point	Appendix 2	P. anubis	1	ET-bale.harenna-2	0.0	
+zinner-2015-eastafrica	BA1	Bonga, Bamboo Forest1	Ethiopia	7.26829	36.45549	point	Appendix 2	P. anubis	1	ET-bonga.bonga-bamboo-forest1	0.0	
+zinner-2015-eastafrica	BA2	Bonga, Bamboo Forest2	Ethiopia	7.24365	36.45636	point	Appendix 2	P. anubis	5	ET-bonga.bonga-bamboo-forest2	0.0	
+zinner-2015-eastafrica	AW1	Bonga, Sheaka Forest, Awurada Valley 1	Ethiopia	7.09305	36.22529	point	Appendix 2	P. anubis	3	ET-bonga.bonga-sheaka-forest-awurada-valley-1	0.0	
+zinner-2015-eastafrica	AW2	Bonga, Sheaka Forest, Awurada Valley 2	Ethiopia	7.08558	36.2073	point	Appendix 2	P. anubis	1	ET-bonga.bonga-sheaka-forest-awurada-valley-2	0.0	
+zinner-2015-eastafrica	Ger	Gerba Luku/ Erer Gota	Ethiopia	9.5874	41.534	point	Appendix 2	P. hamadryas	1	ET-erer-gota.gerba-luku	0.0	
+zinner-2015-eastafrica	Mn2	Managasha Nat. Park	Ethiopia	8.96838	38.57125	point	Appendix 2	P. anubis	1	ET-managasha.managasha	0.0	
+zinner-2015-eastafrica	Mgh	3,3 km NW of Menghi, Tigray	Ethiopia	13.70865	38.86666	point	Appendix 2	P. hamadryas	1	ET.3-3-km-nw-of-menghi-tigray	0.0	
+zinner-2015-eastafrica	Ada	Adami Tulu	Ethiopia	7.82558	38.71493	point	Appendix 2	P. anubis	4	ET.adami-tulu	0.0	
+zinner-2015-eastafrica	Ala	Alambada	Ethiopia	7.50463	38.74768	point	Appendix 2	P. anubis	1	ET.alambada	0.0	
+zinner-2015-eastafrica	BO2	Boginda Forest	Ethiopia	7.50829	36.06189	point	Appendix 2	P. anubis	2	ET.boginda-forest	0.0	
+zinner-2015-eastafrica	CFr	Chilimo Forest	Ethiopia	9.07167	38.16333	point	Appendix 2	P. anubis	1	ET.chilimo-forest	0.0	
+zinner-2015-eastafrica	Jib	Jibat Forest	Ethiopia	8.77871	37.46302	point	Appendix 2	P. anubis	2	ET.jibat-forest	0.0	
+zinner-2015-eastafrica	Kam	Kama1	Ethiopia	7.31731	36.07014	point	Appendix 2	P. anubis	1	ET.kama1	0.0	
+zinner-2015-eastafrica	Kay	Kayakela3	Ethiopia	7.32184	36.22385	point	Appendix 2	P. anubis	1	ET.kayakela3	0.0	
+zinner-2015-eastafrica	Odo	Odobulu Forest	Ethiopia	6.86631	40.28572	point	Appendix 2	P. anubis	1	ET.odobulu-forest	0.0	
+zinner-2015-eastafrica	GO1	Saja Forest, Gojeb wetland	Ethiopia	7.55529	36.06092	point	Appendix 2	P. anubis	1	ET.saja-forest-gojeb-wetland	0.0	
+zinner-2015-eastafrica	Tep	Tepi	Ethiopia	7.25132	35.40529	point	Appendix 2	P. anubis	1	ET.tepi	0.0	
+zinner-2015-eastafrica	Wen	Wendo Genet	Ethiopia	7.07127	38.64965	point	Appendix 2	P. anubis	3	ET.wendo-genet	0.0	
+zinner-2015-eastafrica	Bak	Bakaria, Haute Niger	Guinea	10.54267	-10.31542	point	Appendix 2	P. papio	1	GN-haute-niger.bakaria-haute-niger	0.0	
+zinner-2015-eastafrica	Amb	Amboseli	Kenya	-2.29	37.39	approx	Appendix 2	P. cynocephalus	1	KE-amboseli	42.9	
+zinner-2015-eastafrica	Dia	opp. TwoFishes Hotel, Diani Beach	Kenya	-4.32	39.55	approx	Appendix 2	P. cynocephalus	2	KE-diani	2.8	
+zinner-2015-eastafrica	Cho	Chololo Ranch	Kenya	0.91	37.06	approx	Appendix 2	P. anubis	1	KE-laikipia	101.8	
+zinner-2015-eastafrica	Lo3	Lolldaiga Hills Ranch	Kenya	0.26432	37.1234	point	Appendix 2	P. anubis	1	KE-laikipia.lolldaiga-hills-ranch	0.0	
+zinner-2015-eastafrica	Lo2	Lolldaiga Hills Ranch cental	Kenya	0.21279	37.13736	point	Appendix 2	P. anubis	1	KE-laikipia.lolldaiga-hills-ranch-cental	0.0	
+zinner-2015-eastafrica	Lo1	Lolldaiga Hills Ranch north	Kenya	0.33667	37.09806	point	Appendix 2	P. anubis	2	KE-laikipia.lolldaiga-hills-ranch-north	0.0	
+zinner-2015-eastafrica	LC1	JB, Liwonde Nat. Park	Malawi	-14.85281	35.30171	point	Appendix 2	P. cynocephalus	1	MW-liwonde.jb-liwonde-2	0.0	
+zinner-2015-eastafrica	Lb1	Liwonde Nat. Park	Malawi	-15.03905	35.25392	point	Appendix 2	P. cynocephalus	1	MW-liwonde.liwonde-2	0.8	
+zinner-2015-eastafrica	Lb2	Liwonde Nat. Park	Malawi	-15.04134	35.25343	point	Appendix 2	P. cynocephalus	1	MW-liwonde.liwonde-2	1.0	
+zinner-2015-eastafrica	LCh	Liwonde Nat. Park	Malawi	-15.01481	35.26033	point	Appendix 2	P. cynocephalus	1	MW-liwonde.liwonde-3	0.0	
+zinner-2015-eastafrica	Mc2	Michiru Mountains Cons. Area 2	Malawi	-15.72307	34.98668	point	Appendix 2	P. cynocephalus	1	MW-michiru.michiru-mountains-cons-area-2	0.0	
+zinner-2015-eastafrica	Mu1	Mulanje Mt. 1	Malawi	-15.94492	35.52112	point	Appendix 2	P. cynocephalus	1	MW-mulanje.mulanje-mt	0.7	
+zinner-2015-eastafrica	Mu2	Mulanje Mt. 2	Malawi	-15.93561	35.51849	point	Appendix 2	P. cynocephalus	1	MW-mulanje.mulanje-mt-2	0.0	
+zinner-2015-eastafrica	Bu2	Bua River, SE Nkhotakota GR	Malawi	-12.8315	34.15217	point	Appendix 2	P. cynocephalus	2	MW-nkhotakota.bua-river-se-nkhotakota	0.0	
+zinner-2015-eastafrica	Nkh	Western Nkhotakota	Malawi	-13.00967	34.10867	point	Appendix 2	P. cynocephalus	2	MW-nkhotakota.western-nkhotakota	0.0	
+zinner-2015-eastafrica	Sf2	Senga Hills Forest Reserve	Malawi	-13.70677	34.61853	point	Appendix 2	P. cynocephalus	1	MW-senga.senga-hills-forest-reserve	0.0	
+zinner-2015-eastafrica	Sf1	Senga Hills Forest Reserve	Malawi	-13.70967	34.62217	point	Appendix 2	P. cynocephalus	3	MW-senga.senga-hills-forest-reserve	0.5	
+zinner-2015-eastafrica	Hak	Hakos Gästefarm	Namibia	-23.23708	16.36463	point	Appendix 2	P. ursinus	1	NA-hakos.hakos-guestfarm	0.0	
+zinner-2015-eastafrica	Abh	Abha	Saudi Arabia	18.21639	42.50523	point	Appendix 2	P. hamadryas	1	SA-abha.abha	0.0	
+zinner-2015-eastafrica	Ked	Kedougou	Senegal	12.57556	-12.12472	point	Appendix 2	P. papio	1	SN-kedougou.kedougou	0.0	
+zinner-2015-eastafrica	Web	Webi Shebelli	Somalia	2.42083	45.43333	point	Appendix 2	P. cynocephalus	1	SO-webi-shebelli.webi-shebelli	0.0	
+zinner-2015-eastafrica	Mhl	Kasiha, Mahale Mts Nat. Park	Tanzania	-6.11688	29.72477	point	Appendix 2	P. cynocephalus	5	TZ-mahale.kasiha-mahale-mts	0.0	
+zinner-2015-eastafrica	Lmy	Lake Manyara National Park	Tanzania	-3.49483	35.78283	point	Appendix 2	P. anubis	3	TZ-manyara.lake-manyara	0.0	
+zinner-2015-eastafrica	Mk0	Mikumi Nat. Park	Tanzania	-7.2348	37.20976	point	Appendix 2	P. cynocephalus	1	TZ-mikumi.mikumi	0.0	
+zinner-2015-eastafrica	Mk1	Mikumi Nat. Park	Tanzania	-7.26596	37.18905	point	Appendix 2	P. cynocephalus	1	TZ-mikumi.mikumi-2	0.0	
+zinner-2015-eastafrica	Mk4	Mikumi Nat. Park	Tanzania	-7.34651	37.16463	point	Appendix 2	P. cynocephalus	1	TZ-mikumi.mikumi-3	0.0	
+zinner-2015-eastafrica	Mk2	Mikumi Nat. Park	Tanzania	-7.35522	37.06127	point	Appendix 2	P. cynocephalus	1	TZ-mikumi.mikumi-4	0.0	
+zinner-2015-eastafrica	Ngo	Ngorongoro	Tanzania	-3.28206	35.59039	point	Appendix 2	P. anubis	1	TZ-ngorongoro.ngorongoro	0.0	
+zinner-2015-eastafrica	Ruk	Tanzania, NO Ufer Lake Rukwa	Tanzania	-7.58297	32.15517	point	Appendix 2	P. cynocephalus	1	TZ-rukwa.lake-rukwa	0.0	
+zinner-2015-eastafrica	Sw1	Serengeti National Park 1	Tanzania	-2.431	34.85236	point	Appendix 2	P. anubis	1	TZ-serengeti.serengeti	0.0	
+zinner-2015-eastafrica	Ni2	Serengeti National Park 2	Tanzania	-2.42233	34.79356	point	Appendix 2	P. anubis	1	TZ-serengeti.serengeti-2	1.0	
+zinner-2015-eastafrica	Son	100 km north of Songea	Tanzania	-9.90943	35.50796	point	Appendix 2	P. cynocephalus	1	TZ.100-km-north-of-songea	0.0	
+zinner-2015-eastafrica	nNa	15 km north of Nangurukuru	Tanzania	-8.95165	39.3191	point	Appendix 2	P. cynocephalus	1	TZ.15-km-north-of-nangurukuru	0.0	
+zinner-2015-eastafrica	Dod	30 km west of Dodoma	Tanzania	-6.05992	35.57563	point	Appendix 2	P. cynocephalus	1	TZ.30-km-west-of-dodoma	0.0	
+zinner-2015-eastafrica	sTu	Amani (south of Tunduru)	Tanzania	-11.26054	37.51363	point	Appendix 2	P. cynocephalus	2	TZ.amani-south-of-tunduru	0.0	
+zinner-2015-eastafrica	Ami	Amboni River	Tanzania	-5.05471	39.02847	point	Appendix 2	P. cynocephalus	1	TZ.amboni-river	0.0	
+zinner-2015-eastafrica	Che	Chem-Chem (south of Tunduru)	Tanzania	-11.08541	37.43273	point	Appendix 2	P. cynocephalus	1	TZ.chem-chem-south-of-tunduru	0.0	
+zinner-2015-eastafrica	Chw	Chiwata	Tanzania	-10.5947	38.98838	point	Appendix 2	P. cynocephalus	1	TZ.chiwata	0.0	
+zinner-2015-eastafrica	Dih	Dihimbo	Tanzania	-10.41007	39.97846	point	Appendix 2	P. cynocephalus	2	TZ.dihimbo	0.0	
+zinner-2015-eastafrica	sDm	Dodoma->Iringa	Tanzania	-7.13016	35.98829	point	Appendix 2	P. cynocephalus	1	TZ.dodoma-iringa	0.0	
+zinner-2015-eastafrica	nIg	Dodoma->Iringa	Tanzania	-7.33854	35.73175	point	Appendix 2	P. cynocephalus	1	TZ.dodoma-iringa-2	0.0	
+zinner-2015-eastafrica	nIn	Dodoma->Iringa	Tanzania	-7.37304	35.74325	point	Appendix 2	P. cynocephalus	2	TZ.dodoma-iringa-3	0.0	
+zinner-2015-eastafrica	eMw	east of Mwindu	Tanzania	-6.63574	38.13203	point	Appendix 2	P. cynocephalus	1	TZ.east-of-mwindu	0.0	
+zinner-2015-eastafrica	Sin	east of Sinza	Tanzania	-8.63751	39.30755	point	Appendix 2	P. cynocephalus	1	TZ.east-of-sinza	0.0	
+zinner-2015-eastafrica	Kma	Kamani	Tanzania	-8.90926	34.19086	point	Appendix 2	P. cynocephalus	1	TZ.kamani	0.0	
+zinner-2015-eastafrica		Malagarasi River mouth, Lake Tanganyika	Tanzania	-5.25	29.81	approx	text (Discussion)	P. cynocephalus		TZ.malagarasi-river-mouth-lake-tanganyika	0.0	western limit of yellow baboons
+zinner-2015-eastafrica	Min	Mingoyo	Tanzania	-10.10855	39.65751	point	Appendix 2	P. cynocephalus	1	TZ.mingoyo	0.0	
+zinner-2015-eastafrica	Nan	Nanguruwe	Tanzania	-10.49506	39.99297	point	Appendix 2	P. cynocephalus	1	TZ.nanguruwe	0.0	
+zinner-2015-eastafrica	Ngy	Nguye	Tanzania	-5.22556	30.42222	point	Appendix 2	P. cynocephalus	2	TZ.nguye	0.0	
+zinner-2015-eastafrica	Kit	north of Kitaya	Tanzania	-10.59522	40.13528	point	Appendix 2	P. cynocephalus	1	TZ.north-of-kitaya	0.0	
+zinner-2015-eastafrica	Mrg	north of Morogoro	Tanzania	-6.62653	37.58342	point	Appendix 2	P. cynocephalus	2	TZ.north-of-morogoro	0.0	
+zinner-2015-eastafrica	nSo	north of Songea	Tanzania	-9.98347	35.6278	point	Appendix 2	P. cynocephalus	2	TZ.north-of-songea	0.0	
+zinner-2015-eastafrica	Sgr	Segera	Tanzania	-5.38707	38.65102	point	Appendix 2	P. cynocephalus	1	TZ.segera	0.0	
+zinner-2015-eastafrica	Tuv	Tubila	Tanzania	-5.01438	30.09739	point	Appendix 2	P. anubis	2	TZ.tubila	0.0	
+zinner-2015-eastafrica	Wam	Wami River	Tanzania	-6.24847	38.38786	point	Appendix 2	P. cynocephalus	2	TZ.wami-river	0.0	
+zinner-2015-eastafrica	wMs	west of Masasi	Tanzania	-10.86915	38.60093	point	Appendix 2	P. cynocephalus	1	TZ.west-of-masasi	0.0	
+zinner-2015-eastafrica	wMi	west of Mwindu	Tanzania	-6.63987	38.06753	point	Appendix 2	P. cynocephalus	1	TZ.west-of-mwindu	0.0	
+zinner-2015-eastafrica	wSo	west of Songea	Tanzania	-10.71346	35.26643	point	Appendix 2	P. cynocephalus	1	TZ.west-of-songea	0.0	
+zinner-2015-eastafrica	Kb2	Kibale Forest 2	Uganda	0.48333	30.4	point	Appendix 2	P. anubis	1	UG-kibale.kibale-forest	0.0	
+zinner-2015-eastafrica	Kb1	Kibale Forest 1	Uganda	0.51667	30.43333	point	Appendix 2	P. anubis	1	UG-kibale.kibale-forest-1	0.0	
+zinner-2015-eastafrica	Hop	DeHoop Nature Reserve	South Africa	-34.45621	20.40658	point	Appendix 2	P. ursinus	1	ZA-dehoop.dehoop	0.0	
+zinner-2015-eastafrica	Nka	Kafue Middle, New Kalala	Zambia	-15.7736	26.01077	point	Appendix 2	P. ursinus griseipes	1	ZM-kafue.kafue-middle-new-kalala	0.0	
+zinner-2015-eastafrica	KfN	North Kafue	Zambia	-14.96779	26.53577	point	Appendix 2	P. kindae	1	ZM-kafue.kafue-north	0.0	
+zinner-2015-eastafrica	Kai	between Kaingu & New Kalala	Zambia	-15.30998	25.99285	point	Appendix 2	P. kindae	1	ZM-kafue.kaingu-new-kalala	0.0	
+zinner-2015-eastafrica	Mok	North Kafue (Mokambi Lodge)	Zambia	-14.98034	25.9948	point	Appendix 2	P. kindae	1	ZM-kafue.mokambi-lodge	0.0	
+zinner-2015-eastafrica	KN1	North Kafue (Tar road)	Zambia	-14.95338	25.95237	point	Appendix 2	P. kindae	1	ZM-kafue.north-kafue-tar-road	0.0	
+zinner-2015-eastafrica	KN2	North Kafue (Tar road)	Zambia	-14.95601	26.06321	point	Appendix 2	P. kindae	1	ZM-kafue.north-kafue-tar-road-2	0.0	
+zinner-2015-eastafrica	KN3	North Kafue (Tar road)	Zambia	-14.97154	26.44522	point	Appendix 2	P. kindae	1	ZM-kafue.north-kafue-tar-road-3	0.0	
+zinner-2015-eastafrica	Ka1	Kasanka Nat Park 1	Zambia	-12.59059	30.25202	point	Appendix 2	P. kindae	1	ZM-kasanka.kasanka	0.0	
+zinner-2015-eastafrica	Ka2	Kasanka Nat Park 2	Zambia	-12.5786	30.24556	point	Appendix 2	P. kindae	2	ZM-kasanka.kasanka-2	0.0	
+zinner-2015-eastafrica	LS2	between Luambe & Mfuwe	Zambia	-12.75	32.09203	point	Appendix 2	P. cynocephalus	1	ZM-luangwa.between-luambe-mfuwe	0.0	
+zinner-2015-eastafrica	LS1	between Luambe & Mfuwe	Zambia	-12.66336	32.1249	point	Appendix 2	P. cynocephalus	2	ZM-luangwa.between-luambe-mfuwe-2	0.0	
+zinner-2015-eastafrica	LS3	between Luambe & Mfuwe	Zambia	-12.88562	32.01766	point	Appendix 2	P. cynocephalus	1	ZM-luangwa.between-luambe-mfuwe-3	0.0	
+zinner-2015-eastafrica	Chf	Chifunde (North Luangwa)	Zambia	-11.86058	32.43357	point	Appendix 2	P. cynocephalus	1	ZM-luangwa.chifunde	0.0	
+zinner-2015-eastafrica	Lua	Luambe Nat. Park	Zambia	-12.4578	32.1455	point	Appendix 2	P. cynocephalus	2	ZM-luangwa.luambe	0.0	
+zinner-2015-eastafrica	Mfu	Mfuwe (Flatdogs)	Zambia	-13.10128	31.77836	point	Appendix 2	P. cynocephalus	1	ZM-luangwa.mfuwe-flatdogs	0.0	
+zinner-2015-eastafrica	LuS	South Luangwa Nat. Park	Zambia	-13.2684	31.63793	point	Appendix 2	P. cynocephalus	2	ZM-luangwa.south-luangwa	0.0	
+zinner-2015-eastafrica	Shi	Shiwa N`gandu	Zambia	-11.19677	31.73892	point	Appendix 2	P. kindae	2	ZM-shiwa.shiwa-n-gandu	0.0	
+zinner-2015-eastafrica	Bri	Lower Zambezi (Bridge Camp)	Zambia	-15.0053	30.21516	point	Appendix 2	P. ursinus griseipes	1	ZM.bridge-camp	0.0	
+zinner-2015-eastafrica	Tgy	Kalambo Falls, south Lake Tanganyika	Zambia	-8.59283	31.2365	point	Appendix 2	P. kindae	3	ZM.kalambo-falls-south-lake-tanganyika	0.0	
+zinner-2018-kipunji		Udzungwa Mountains National Park				none	text			TZ-udzungwa		17 yellow baboons

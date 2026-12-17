@@ -7,6 +7,7 @@
   - 147 faecal samples from 103 East African locations, focused on Tanzania, Malawi and Zambia, plus Eritrea, Ethiopia, Kenya, Uganda, E DRC and NW Tanzania.
   - One Saudi Arabian hamadryas tissue and one Somali museum sample.
   - 45 of the 149 sequences come from earlier studies.
+- **Sites:** range-wide, 106 localities in 14 countries (DR Congo, Eritrea, Ethiopia, Guinea, Kenya, Malawi, Namibia, Saudi Arabia, Senegal, Somalia, South Africa, Tanzania, Uganda, Zambia) — `scripts/geo.py paper zinner-2015-eastafrica`
 - **Data:** Complete cytochrome b (1,140 bp); 69 unique East African/Arabian haplotypes. Includes adult male photographs from 21 sites (appendix) to link clades with morphotypes.
 - **Methods:** RAxML and MrBayes trees; median-joining haplotype network (POPART). No dating.
 - **Main findings:**

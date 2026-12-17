@@ -4,6 +4,7 @@
 - **DOI:** 10.1186/s13100-018-0115-6
 - **Species:** P. anubis reference genome. PCR panel across Papio species, with gelada, human and other outgroups.
 - **Population / site:** Not population-based; reference genome (Panu_2.0) plus a small DNA panel.
+- **Sites:** none (no field locality)
 - **Data:**
   - 28,114 full-length, baboon-specific AluY insertions: present in Panu_2.0 and absent at the orthologous rhesus (rheMac8) and human (hg19) sites.
   - 233 young insertions (<2% diverged from consensus) were PCR-genotyped on the panel.

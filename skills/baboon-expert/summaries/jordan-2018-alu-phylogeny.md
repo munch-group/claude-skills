@@ -4,6 +4,7 @@
 - **DOI:** 10.1186/s13100-018-0118-3
 - **Species:** All six Papio species, two individuals each. Outgroup: rhesus macaque (the Mmul8.0.1 reference animal).
 - **Population / site:** Baboon Genome Analysis Consortium WGS panel (the same animals as rogers-2019-genomes), downloaded from SRA.
+- **Sites:** none (no field locality)
 - **Data:** 187,379 Alu insertions present in Papio but absent from the rhesus reference.
 - **Methods:**
   - A new split-read pipeline detects non-reference Alu insertions. Reads were mapped to rhesus so that no Papio species is favoured as the reference.

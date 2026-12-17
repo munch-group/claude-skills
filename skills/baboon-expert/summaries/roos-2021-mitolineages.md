@@ -12,6 +12,7 @@
     - DR Congo, Kivu: two olive.
     - Somaliland: one hamadryas.
     - Chad, Tibesti Mountains: the holotype of *Papio doguera tibestianus*, from a possibly extinct Saharan relict population.
+- **Sites:** `CD-bukavu`, `NE-air`, `TD-tibesti`, `TZ-mahale`, `TZ-udzungwa`
 - **Data:**
   - 10 new mitogenomes (GenBank MT279060–69): 2 by PCR/Sanger and 8 by shotgun sequencing of degraded museum DNA (11–39× mito depth).
   - Combined with the 10 mitogenomes of zinner-2013-mitogenomes and the Gombe mitogenome (roos-2018-gombe): 21 Papio mitogenomes, plus non-Papio outgroups.

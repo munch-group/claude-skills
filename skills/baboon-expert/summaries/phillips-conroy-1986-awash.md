@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.1330710309
 - **Species:** P. anubis, P. hamadryas and their hybrids.
 - **Population / site:** Awash National Park, Ethiopia (~1,000 m). The site lies on a gradient from moist plateau (anubis) to arid lowland (hamadryas), with the ecological step at the Awash Falls and the canyon below them. 11 troops (A–K) were trapped in 1973; group A is at Lake Basaka.
+- **Sites:** `ET-awash`
 - **Data:**
   - Photographs of trapped adult males from 1973: 126 scored (99 on all seven characters). Dental age from tooth casts.
   - Comparison with Nagel's 1968 survey and the Kyoto expeditions of 1975–76 and 1979.

@@ -7,6 +7,7 @@
   - Amboseli, Kenya: 23 animals. Ten were putatively unadmixed yellow, nine known hybrids and three unknown (all low coverage); plus HAP at high coverage, also putatively unadmixed.
   - Reference: 13 unadmixed anubis (6 WaNPRC captive, probably from Darajani/Kibwezi founders; 7 Maasai Mara) and 9 Mikumi yellow (Tanzania).
   - SNPRC yellow (SWY) and anubis (SWA) high-coverage genomes.
+- **Sites:** `KE-amboseli`, `KE-darajani`, `KE-masai-mara`, `TZ-mikumi`, `US-snprc`, `US-wanprc`
 - **Data:**
   - New yellow baboon assembly **Pcyn1.0** from SNPRC animal SWY: SOAPdenovo, ~47× coverage, 3.09 Gb. Scaffold N50 887 kb (vs 529 kb for Panu2.0); contig N50 28.9 kb.
   - HAP at ~19.6×; ~2× for the other 44 animals.

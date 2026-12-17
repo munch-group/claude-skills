@@ -4,6 +4,7 @@
 - **DOI:** 10.1098/rsbl.2017.0729
 - **Species:** P. cynocephalus (Udzungwa Mountains, Tanzania); Rungwecebus kipunji (GenBank: Mount Rungwe and Udzungwa/Ndundulu populations); other Papio lineages and papionin outgroups.
 - **Population / site:** 17 yellow baboons from Udzungwa Mountains National Park. Tissue samples were collected during a Treponema pallidum screening; no animals were captured for this study.
+- **Sites:** `TZ-udzungwa`
 - **Data:** mtDNA Brown region, aligned with GenBank baboon and kipunji sequences. New haplotypes MG569923–MG569944.
 - **Methods:** ML and Bayesian trees; Bayesian divergence dating (details in the electronic supplementary material).
 - **Main findings:**

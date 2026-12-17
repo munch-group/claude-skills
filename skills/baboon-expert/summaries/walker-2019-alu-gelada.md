@@ -4,6 +4,7 @@
 - **DOI:** 10.1186/s13100-019-0187-y
 - **Species:** T. gelada; all six Papio species (2 individuals each, from the Baboon Genome Analysis Consortium genomes).
 - **Population / site:** Not population-based: one high-coverage gelada genome and 12 Papio genomes (mean 32.4×). PCR panel with a zoo gelada (San Diego) and Papio DNA.
+- **Sites:** none (no field locality)
 - **Data:**
   - Alu insertions called by split-read "poly-Detect" in the gelada genome, filtered to those absent from rhesus (Mmul8.0.1).
   - Cross-referenced with the Papio species-indicative Alu set from jordan-2018-alu-phylogeny.

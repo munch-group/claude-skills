@@ -4,6 +4,7 @@
 - **DOI:** 10.3390/genes14030614
 - **Species:** All six Papio species, plus the kipunji (Rungwecebus) for intergeneric introgression.
 - **Population / site:** Pan-African. Compiles georeferenced mtDNA, Y, Alu and whole-genome data.
+- **Sites:** none (no field locality)
 - **Data:** Review and synthesis. Maps of mtDNA clades A–K and R; a combined mtDNA/nuclear phylogeographic scenario (Fig. 3).
 - **Methods:** Narrative review with compiled maps.
 - **Main findings:**

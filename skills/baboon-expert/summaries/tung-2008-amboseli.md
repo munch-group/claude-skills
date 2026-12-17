@@ -4,6 +4,7 @@
 - **DOI:** 10.1111/j.1365-294X.2008.03723.x
 - **Species:** P. cynocephalus × P. anubis.
 - **Population / site:** Amboseli Baboon Research Project, Kenya: 450 animals born 1968–2004. Anubis reference: 13 animals (3 anubis immigrant males into Amboseli, 10 from Masai Mara).
+- **Sites:** `KE-amboseli`, `KE-masai-mara`
 - **Data:** 14 microsatellites, partly genotyped from faeces (2.48% missing).
 - **Methods:**
   - STRUCTURE 2.0 (K = 2) "genetic hybrid score" = proportion of anubis ancestry, with 90% credible intervals.

@@ -4,6 +4,7 @@
 - **DOI:** 10.1007/s10764-013-9725-5
 - **Species:** P. papio, P. hamadryas, P. anubis, P. cynocephalus, P. ursinus.
 - **Population / site:** Range-wide georeferenced samples. The sampling location ("deme") is used as a proxy for social group.
+- **Sites:** range-wide, 140 localities in 24 countries (Angola, Botswana, Côte d'Ivoire, DR Congo, Eritrea, Ethiopia, Guinea, Guinea-Bissau, Kenya, Malawi, Mali, Mauritania, Mozambique, Namibia, Nigeria, Saudi Arabia, Senegal, Somalia, South Africa, Tanzania, Uganda, Yemen, Zambia, Zimbabwe) — `scripts/geo.py paper kopp-2014-social-mtdna`
 - **Data:** mtDNA HVRI from 777 samples, mostly faecal and collected 1995–2012, plus GenBank sequences:
   - 376 Guinea (62 locations)
   - 221 hamadryas (27)

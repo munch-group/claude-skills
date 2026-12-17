@@ -1,0 +1,431 @@
+id	kind	name	parent	country	lat	lon	precision	coord_source	aliases	taxa	papers	note
+KE-amboseli	area	Amboseli basin (Amboseli National Park)		Kenya	-2.65	37.25	area	Wikidata Q458423 (Amboseli National Park)	Amboseli Baboon Research Project; ABRP; Amboseli NP		fischer-2019-review; fogel-2021-affiliation; fogel-2023-fetalloss; galezo-2022-inbreeding; kopp-2014-social-mtdna; mutti-2023-ystr; snyder-mackler-2016-noninvasive; steely-2017-alu-structure; tung-2008-amboseli; tung-2012-mating; vilgalys-2022-selection; wall-2016-amboseli; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Long-term study population (ABRP, since 1971) lives in the basin around the park; yellow baboons with anubis admixture.
+KE-masai-mara	area	Maasai Mara National Reserve		Kenya	-1.49	35.14	area	Wikidata Q207724 (Masai Mara)	Mara; Masai Mara	P. anubis	tung-2008-amboseli; vilgalys-2022-selection; wall-2016-amboseli; wildman-2004-hamadryas; zinner-2011-voyagers	Source of unadmixed anubis reference samples (Tung, Wall, Vilgalys).
+KE-aberdares	area	Aberdare Range		Kenya	-0.41667	36.63333	area	Wikidata Q319371 (Aberdare Range)	Aberdares; Aberdare region		rogers-2019-genomes; sorensen-2023-coancestry; vilgalys-2022-selection	Anubis genomes in rogers-2019-genomes and vilgalys-2022-selection.
+KE-gilgil	area	Gilgil		Kenya	-0.49889	36.32694	area	Wikidata Q3499651 (Gilgil)		P. anubis	wildman-2004-hamadryas; zinner-2011-voyagers	Kenyan anubis samples (Wildman 2004; SWF animals).
+KE-laikipia	area	Laikipia ranches (Segera, Lolldaiga, Chololo)		Kenya	0.08333	36.66667	area	Wikidata Q1800699 (Laikipia County)	Laikipia	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Not the Tanzanian village Segera (TZ, code Sgr).
+KE-diani	area	Diani Beach		Kenya	-4.32222	39.575	area	Wikidata Q1209035 (Diani Beach)			kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Coastal yellow baboons.
+KE-darajani	area	Darajani		Kenya	-2.58333	38.11667	area	Wikidata Q5222053 (Darajani)			ackermann-2014-phenotype; wall-2016-amboseli	SNPRC/WaNPRC founders were trapped in the Darajani/Kibwezi region (olive–yellow hybrid zone).
+KE-kibwezi	area	Kibwezi		Kenya	-2.42	37.97	area	Wikidata Q11228563 (Kibwezi)				SNPRC/WaNPRC founder origin.
+KE-archers-post	area	Archers Post		Kenya	0.65	37.68	area	Wikidata Q4785992 (Archers Post)		P. anubis	kopp-2014-social-mtdna	
+TZ-mikumi	area	Mikumi National Park		Tanzania	-7.35	37.15	area	Wikidata Q1124728 (Mikumi National Park)		P. cynocephalus	sorensen-2023-coancestry; steely-2017-alu-structure; vilgalys-2022-selection; walker-2017-alu-species; wall-2016-amboseli; wildman-2004-hamadryas; zinner-2011-voyagers; zinner-2015-eastafrica	Long-term yellow baboon study site (Rogers, Phillips-Conroy, Wall, Vilgalys reference).
+TZ-serengeti	area	Serengeti National Park		Tanzania	-2.4	34.6	area	Wikidata Q11812902 (Serengeti National Park)		P. anubis	kopp-2014-social-mtdna; sorensen-2023-coancestry; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-ngorongoro	area	Ngorongoro Conservation Area		Tanzania	-3.21	35.46	area	Wikidata Q1217726 (Ngorongoro Conservation Area)		P. anubis	kopp-2014-social-mtdna; sorensen-2023-coancestry; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-manyara	area	Lake Manyara National Park		Tanzania	-3.5	35.83333	area	Wikidata Q607533 (Lake Manyara National Park)		P. anubis	sorensen-2023-coancestry; zinner-2015-eastafrica	
+TZ-tarangire	area	Tarangire National Park		Tanzania	-4.0	35.97861	area	Wikidata Q1432744 (Tarangire National Park)			sorensen-2023-coancestry	
+TZ-arusha	area	Arusha National Park		Tanzania	-3.25	36.83333	area	Wikidata Q716801 (Arusha National Park)			sorensen-2023-coancestry	
+TZ-gombe	area	Gombe Stream National Park		Tanzania	-4.66667	29.63333	area	Wikidata Q856665 (Gombe National Park)	Gombe NP		roos-2018-gombe; sorensen-2023-coancestry	
+TZ-mahale	area	Mahale Mountains National Park		Tanzania	-6.26667	29.93333	area	Wikidata Q1478367 (Mahale Mountains National Park)		P. cynocephalus	roos-2021-mitolineages; sorensen-2023-coancestry; zinner-2015-eastafrica	
+TZ-katavi	area	Katavi National Park		Tanzania	-6.91667	31.33333	area	Wikidata Q1422525 (Katavi National Park)			sorensen-2023-coancestry	
+TZ-issa	area	Issa Valley		Tanzania					Issa		sorensen-2023-coancestry	Issa Valley (Ugalla, western Tanzania); western yellow baboons in sorensen-2023-coancestry. No coordinates found in the papers or gazetteers.
+TZ-ruaha	area	Ruaha National Park		Tanzania	-7.53111	34.63694	area	Wikidata Q656363 (Ruaha National Park)			sorensen-2023-coancestry	
+TZ-selous	area	Selous Game Reserve (incl. Nyerere National Park)		Tanzania	-9.0	37.4	area	Wikidata Q2268839 (Selous Game Reserve)	Selous		sorensen-2023-coancestry	
+TZ-udzungwa	area	Udzungwa Mountains National Park		Tanzania	-7.8	36.68333	area	Wikidata Q1294175 (Udzungwa Mountains National Park)	Udzungwa		roos-2021-mitolineages; sorensen-2023-coancestry; zinner-2018-kipunji	Yellow baboons with kipunji mtDNA (zinner-2018-kipunji).
+TZ-ndundulu	area	Ndundulu Forest		Tanzania	-7.7973	36.51195	centroid	centroid of 1 sampled site(s)	Ndundulu Forest Reserve	Rungwecebus kipunji	roberts-2010-kipunji	Kipunji population in the Udzungwa Mountains, outside the national park.
+TZ-rungwe	area	Mt Rungwe–Kitulo (Southern Highlands)		Tanzania	-9.135	33.66806	area	Wikidata Q546537 (Mount Rungwe)	Kitulo; Mt Rungwe	Rungwecebus kipunji	roberts-2010-kipunji	Southern Highlands kipunji population.
+TZ-rukwa	area	Lake Rukwa		Tanzania	-8.0	32.35	area	Wikidata Q1143935 (Lake Rukwa)		P. cynocephalus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+UG-kibale	area	Kibale National Park		Uganda	0.43333	30.38333	area	Wikidata Q1740785 (Kibale National Park)	Kibale Forest	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Kib1/Kib2 (zinner-2011) and Kb1/Kb2 (kopp-2014, zinner-2015) label the same two sites in opposite order.
+ET-awash	area	Awash National Park		Ethiopia	9.0	40.0	area	Wikidata Q791635 (Awash National Park)	Awash	P. anubis; P. anubis x hamadryas; P. hamadryas	jolly-2003-testis; keller-2010-southern; kopp-2014-outofafrica; kopp-2014-social-mtdna; phillips-conroy-1986-awash; walker-2017-alu-species; wildman-2004-hamadryas; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Anubis × hamadryas hybrid zone along the Awash River (Phillips-Conroy, Jolly, Bergman).
+ET-filoha	area	Filoha (Awash National Park, north)		Ethiopia					Filoha; Filwoha		sorensen-2023-coancestry	Hamadryas study site (Swedell) in the north of Awash National Park; no published coordinates — use ET-awash as a proxy (precision: whole park). Hamadryas genomes in rogers-2019-genomes and sorensen-2023-coancestry.
+ET-bale	area	Bale Mountains National Park		Ethiopia	6.66667	39.6667	area	Wikidata Q804881 (Bale Mountains National Park)		P. anubis	kopp-2014-social-mtdna; zinner-2015-eastafrica	
+ET-managasha	area	Menagesha Suba State Forest		Ethiopia	9.02585	38.57729	centroid	centroid of 2 sampled site(s)	Managasha NP	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET-erer-gota	area	Erer Gota / Gerba Luku		Ethiopia	9.56667	41.3833	area	Wikidata Q1350024 (Erer)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET-bonga	area	Bonga forests (Kafa)		Ethiopia	7.28333	36.23333	area	Wikidata Q977149 (Bonga)	Bonga	P. anubis	zinner-2015-eastafrica	
+ET-gog	area	Gog (Gambela)		Ethiopia	7.57754	34.50256	area	OpenStreetMap node 1150961735 (Gog, Gambela)			sorensen-2023-coancestry	Olive baboon locality in sorensen-2023-coancestry.
+ET-addis	captive	Bihere Tsige Park, Addis Ababa		Ethiopia	9.03583	38.7525	area	Wikidata Q3624 (Addis Ababa)	Addis Ababa		jolly-1997-intergeneric	Captive groups; not a wild population.
+ER-gash-barka	area	Gash-Barka lowlands (Ruba Gash, Ruba Setit)		Eritrea	15.25	37.5	area	Wikidata Q873012 (Gash-Barka Region)	Ruba Gash	P. anubis; P. anubis x hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Western Eritrean anubis and hybrids.
+ZM-kafue	area	Kafue National Park		Zambia	-15.28	25.7	area	Wikidata Q1721097 (Kafue National Park)	Kafue NP	P. cynocephalus; P. kindae; P. ursinus; P. ursinus griseipes	chiou-2018-fecal-enrichment; chiou-2021-kafue; fischer-2019-review; jolly-2011-kafue; keller-2010-southern; sorensen-2023-coancestry; steely-2017-alu-structure; walker-2017-alu-species; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Kinda × chacma (griseipes) hybrid zone (Jolly 2011, Chiou 2021); Chunga is the park HQ.
+ZM-kasanka	area	Kasanka National Park		Zambia	-12.5	30.5	area	Wikidata Q1734819 (Kasanka National Park)		P. cynocephalus; P. kindae	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-luangwa	area	Luangwa Valley (South Luangwa NP, Luambe NP, Mfuwe)		Zambia	-13.0	31.5	area	Wikidata Q1973215 (South Luangwa National Park)		P. cynocephalus	chiou-2018-fecal-enrichment; keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-lower-zambezi	area	Lower Zambezi National Park		Zambia	-15.75	29.33333	area	Wikidata Q503518 (Lower Zambezi National Park)			chiou-2018-fecal-enrichment; chiou-2021-kafue	"The Bridge Camp / Great East Road samples (zinner-2015 ""Lower Zambezi (Bridge Camp)"", keller-2010) lie ~100 km north of the park, at the Luangwa bridge; they are kept as separate sites."
+ZM-lochinvar	area	Lochinvar National Park		Zambia	-15.66667	27.25	area	Wikidata Q503514 (Lochinvar National Park)		P. ursinus	keller-2010-southern	
+ZM-mosi-oa-tunya	area	Mosi-oa-Tunya National Park		Zambia	-17.92478	25.85806	area	Wikidata Q43278 (Victoria Falls)		P. ursinus	keller-2010-southern	
+ZM-shiwa	area	Shiwa Ng'andu		Zambia	-11.2	31.73333	area	Wikidata Q7499441 (Shiwa Ngandu)		P. cynocephalus; P. kindae	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-choma	area	Choma		Zambia	-16.81667	26.975	area	Wikidata Q1076003 (Choma)			chiou-2018-fecal-enrichment; chiou-2021-kafue; jolly-2011-kafue	
+MZ-gorongosa	area	Gorongosa National Park		Mozambique	-18.97727	34.3514	area	"Chitengo, park headquarters (santander-2022-gorongosa); Wikidata ""Gorongosa"" is the town ~40 km away"	Chitengo	P. ursinus	caldon-2025-mozambique; keller-2010-southern; kopp-2014-social-mtdna; santander-2022-gorongosa; zinner-2009-phylogeography; zinner-2011-voyagers	Mixed ursinus/cynocephalus morphology; hybrid ancestry (santander-2022).
+MZ-catapu	area	Catapù Forest Reserve		Mozambique							caldon-2025-mozambique	About 150 km north of Gorongosa NP (caldon-2025-mozambique); no published coordinates.
+MW-liwonde	area	Liwonde National Park		Malawi	-14.83333	35.33333	area	Wikidata Q2739189 (Liwonde National Park)		P. cynocephalus	kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+MW-mulanje	area	Mulanje Mountain		Malawi	-15.9	35.65	area	Wikidata Q1510436 (Mulanje Massif)		P. cynocephalus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+MW-michiru	area	Michiru Mountain Conservation Area		Malawi	-15.75	34.9667	area	Wikidata Q16895079 (Michiru Mountain)		P. cynocephalus	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+MW-nkhotakota	area	Nkhotakota Wildlife Reserve		Malawi	-12.92058	34.13042	centroid	centroid of 2 sampled site(s)		P. cynocephalus	zinner-2015-eastafrica	
+MW-senga	area	Senga Hills Forest Reserve		Malawi	-13.70677	34.61853	centroid	centroid of 1 sampled site(s)		P. cynocephalus	zinner-2015-eastafrica	
+ZA-kruger	area	Kruger National Park		South Africa	-24.01139	31.48528	area	Wikidata Q24451 (Kruger National Park)		P. ursinus; P. ursinus griseipes	keller-2010-southern; kopp-2014-social-mtdna; sithaldeen-2015-aridification; zinner-2011-voyagers	
+ZA-blyde	area	Blyde River Canyon (Blydepoort, Swadini)		South Africa	-24.56389	30.8075	area	Wikidata Q886892 (Blyde River Canyon)		P. ursinus; P. ursinus griseipes	keller-2010-southern; kopp-2014-social-mtdna; sithaldeen-2015-aridification; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-dehoop	area	De Hoop Nature Reserve		South Africa	-34.4342	20.5478	area	Wikidata Q1180030 (De Hoop Nature Reserve)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZA-pilanesberg	area	Pilanesberg Game Reserve		South Africa	-25.2611	27.1008	area	Wikidata Q1424093 (Pilanesberg National Park)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-loskop	area	Loskop Dam Nature Reserve		South Africa	-25.42361	29.29833	area	Wikidata Q15242910 (Loskop Dam Nature Reserve)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	Two chacma mtDNA clades (eastern and southern) at one site (Keller 2010).
+ZA-giants-castle	area	Giant's Castle Game Reserve		South Africa	-29.20028	29.5275	area	Wikidata Q31917143 (Giant's Castle Game Reserve)		P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-goegap	area	Goegap Nature Reserve		South Africa	-29.68333	18.0	area	Wikidata Q1534032 (Goegap Nature Reserve)		P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-ithala	area	Ithala Game Reserve		South Africa	-27.5159	31.3313	area	Wikidata Q1381580 (Ithala Game Reserve)		P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-cape-peninsula	area	Cape Peninsula (Table Mountain National Park)		South Africa	-34.15	18.37778	area	Wikidata Q1818952 (Table Mountain National Park)	Cape	P. ursinus; P. ursinus ursinus	boissinot-2014-nuclear; keller-2010-southern; sithaldeen-2015-aridification; zinner-2011-voyagers	
+ZA-mountain-zebra	area	Mountain Zebra National Park		South Africa	-32.25318	25.45297	area	Wikidata Q206508 (Mountain Zebra National Park)		P. ursinus	keller-2010-southern	
+ZA-augrabies	area	Augrabies Falls National Park		South Africa	-28.59111	20.33833	area	Wikidata Q760459 (Augrabies Falls National Park)		P. ursinus; P. ursinus ursinus/ griseipes	keller-2010-southern; sithaldeen-2015-aridification	
+ZA-imfolozi	area	Hluhluwe–iMfolozi Park		South Africa	-28.24861	31.98926	area	Wikidata Q129867 (Hluhluwe–iMfolozi Park)		P. ursinus; P. ursinus ursinus/ griseipes	keller-2010-southern; sithaldeen-2015-aridification	
+LS-ha-makotoko	area	Ha Makotoko rock shelter		Lesotho	-29.3623	27.62847	area	OpenStreetMap node 6571030638 (Ha Makotoko, Maseru District; western Lesotho as in mathieson-2020-ancient)			mathieson-2020-ancient	Archaeological site; ~5,800 cal BP chacma phalanx (mathieson-2020-ancient).
+NA-tsaobis	area	Tsaobis Nature Park		Namibia	-22.43333	15.68333	area	Wikidata Q35381405 (Tsaobis)		P. ursinus	keller-2010-southern	Long-term chacma field site.
+NA-waterberg	area	Waterberg Plateau Park		Namibia	-20.41667	17.21667	area	Wikidata Q1691293 (Waterberg Plateau Park)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA-spreetshoogte	area	Spreetshoogte Pass (Namib-Naukluft)		Namibia	-23.65774	16.18588	area	Wikidata Q7580315 (Spreetshoogte Pass)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA-hakos	area	Hakos guest farm		Namibia	-23.23708	16.36463	centroid	centroid of 1 sampled site(s)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+BW-moremi	area	Moremi Game Reserve (Okavango Delta)		Botswana	-19.16667	23.16667	area	Wikidata Q353112 (Moremi Game Reserve)	Okavango	P. ursinus; P. ursinus griseipes	fischer-2019-review; keller-2010-southern; kopp-2014-social-mtdna; sithaldeen-2015-aridification; zinner-2009-phylogeography; zinner-2011-voyagers	Long-term chacma field site.
+ZW-nyanga	area	Nyanga		Zimbabwe	-18.21667	32.75	area	Wikidata Q478677 (Nyanga National Park)				
+ZW-vumba	area	Vumba		Zimbabwe	-19.08333	32.75	area	Wikidata Q31541083 (Vumba Mountains)				
+ZW-bindura	area	Bindura		Zimbabwe	-17.3	31.33333	area	Wikidata Q863727 (Bindura)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2011-voyagers	
+AO-lubango	area	Serra da Leba, Lubango		Angola	-15.07108	13.24864	area	Wikidata Q5481535 (Serra da Leba)		P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+SN-niokolo-koba	area	Niokolo-Koba National Park		Senegal	13.07417	-12.72222	area	Wikidata Q679891 (Niokolo-Koba National Park)	PNNK; NK NP; GD	P. papio	ferreira-da-silva-2018-guinea; fischer-2019-review; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal; sorensen-2023-coancestry; zinner-2009-phylogeography; zinner-2011-voyagers	Guinea baboon field site (CRP Simenti, since 2007).
+SN-kedougou	area	Kédougou		Senegal	12.55558	-12.18075	area	Wikidata Q586498 (Kédougou)		P. papio	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+GN-haute-niger	area	Haute Niger National Park		Guinea	10.5	-10.2	area	Wikidata Q2944459 (National Park of Upper Niger)		P. papio	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+GW-cantanhez	area	Cantanhez National Park		Guinea-Bissau	11.26461	-15.0293	area	Wikidata Q5033548 (Cantanhez Forest National Park)	GB_Cantanhez		ferreira-da-silva-2018-guinea	
+GW-cufada	area	Cufada Lagoons Natural Park		Guinea-Bissau	11.6906	-15.04443	centroid	midpoint of study-area limits in ferreira-da-silva-2018-guinea	GB_Cufada		ferreira-da-silva-2018-guinea	
+GW-boe	area	Boé		Guinea-Bissau	12.01633	-13.93443	centroid	midpoint of study-area limits in ferreira-da-silva-2018-guinea	GB_Boé	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna	
+CI-comoe	area	Comoé National Park		Côte d'Ivoire	9.16361	-3.7725	area	Wikidata Q501344 (Comoé National Park)		P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NG-gashaka	area	Gashaka-Gumti National Park		Nigeria	7.54242	11.61583	area	Wikidata Q108921089 (Gashaka-Gumti National Park)		P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+CD-bukavu	area	Bukavu		DR Congo	-2.5	28.86667	area	Wikidata Q222279 (Bukavu)		P. anubis	kopp-2014-social-mtdna; roos-2021-mitolineages; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+SA-abha	area	Abha		Saudi Arabia	18.21667	42.5	area	Wikidata Q190948 (Abha)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; wildman-2004-hamadryas; winney-2004-redsea; zinner-2011-voyagers; zinner-2015-eastafrica	
+SA-baha	area	Al Bahah		Saudi Arabia	20.01288	41.46767	area	Wikidata Q27176 (Al Bahah)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; wildman-2004-hamadryas; winney-2004-redsea; zinner-2011-voyagers	
+SA-taif	area	Taif		Saudi Arabia	21.26667	40.41667	area	Wikidata Q182640 (Ta'if)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; wildman-2004-hamadryas; winney-2004-redsea; zinner-2011-voyagers	
+SA-al-akhal	area	Al Akhal		Saudi Arabia	23.31556	39.85944	centroid	centroid of 1 sampled site(s)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; winney-2004-redsea	No gazetteer match; coordinates from kopp-2014.
+YE-buraa	area	Bura'a Forest		Yemen	14.917	43.417	area	Wikidata Q12241377 (Jabal Bura)		P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+SO-webi-shebelli	area	Webi Shabeelle		Somalia	2.42083	45.43333	centroid	museum specimen locality (zinner-2009-phylogeography); Wikidata point is the river centre		P. cynocephalus	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	Museum specimen locality.
+EG-thebes	area	Gabbanat el-Qurud (Valley of the Monkeys), Thebes		Egypt	25.73333	32.6	area	Wikidata Q29223 (Theban Necropolis)			grathwol-2023-mummies	Mummified baboons; ancient-DNA source (grathwol-2023-mummies).
+US-snprc	captive	Southwest National Primate Research Center, San Antonio		United States	29.4367	-98.6372	area	Wikidata Q3985377 (Texas Biomedical Research Institute)	SNPRC; SFBR; SFRE; Texas Biomedical Research Institute		ackermann-2014-phenotype; batra-2020-assembly; boissinot-2014-nuclear; chiou-2018-fecal-enrichment; eichel-2016-nasal; fischer-2019-review; kendall-2024-colony-ancestry; kos-2021-seizure; mercuri-2025-colony-ancestry; mutti-2023-ystr; robinson-2019-colony; rogers-2019-genomes; steely-2017-alu-structure; vilgalys-2022-selection; walker-2017-alu-species; wall-2016-amboseli; wall-2022-recombination; wu-2020-mutation	Captive pedigreed colony; founders from southern Kenya. Not a wild population: excluded from proximity queries by default.
+US-wanprc	captive	Washington National Primate Research Center		United States					WaNPRC; WNPRC		vilgalys-2022-selection; wall-2016-amboseli	Captive colony; anubis founders probably from Darajani/Kibwezi.
+NE-air	area	Aïr Mountains		Niger	18.28001	8.0	area	Wikidata Q170383 (Aïr Mountains)			roos-2021-mitolineages	Saharan relict olive baboons (museum specimens; roos-2021-mitolineages).
+TD-tibesti	area	Tibesti Mountains		Chad	20.78084	18.04983	area	Wikidata Q309104 (Tibesti Mountains)	Papio doguera tibestianus		roos-2021-mitolineages	Saharan relict population, possibly extinct; holotype of P. doguera tibestianus (roos-2021-mitolineages).
+AO-lubango.serra-leba-lubango	site	Serra Leba, Lubango	AO-lubango	Angola	-15.14167	13.24167	point	zinner-2009-phylogeography Additional file 1	Lub; Lubango; Sera Leba, Lubango	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+BW-moremi.moremi	site	Moremi Game Reserve	BW-moremi	Botswana	-19.4648	23.1035	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+BW-moremi.moremi-wildlife-res	site	Moremi Wildlife Res	BW-moremi	Botswana	-19.18349	23.0	point	zinner-2009-phylogeography Additional file 1	Mor; Moremi; Moremi WR; Moremi Wildlife Reserve	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+BW.near-pandamatenga	site	Near Pandamatenga		Botswana	-18.64006	25.62473	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+CD-bukavu.south-bukavu	site	south Bukavu	CD-bukavu	DR Congo	-2.68258	28.91092	point	zinner-2009-phylogeography Additional file 1	Bukavu south; South Bukavu; sBu	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+CI-comoe.komoe-south	site	Komoé NP, south	CI-comoe	Côte d'Ivoire	8.7475	-3.82	point	zinner-2011-voyagers Table 7.1	KoS; Komoe south	P. anubis	kopp-2014-social-mtdna; zinner-2011-voyagers	
+CM.primate-rescue-center-limbe	site	Primate Rescue Center Limbe		Cameroon	10.56667	13.93333	point	zinner-2009-phylogeography Additional file 1	CMR; Lib	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+ER-gash-barka.haycota	site	Haycota	ER-gash-barka	Eritrea	15.15695	37.066	point	zinner-2011-voyagers Table 7.1	Hay; Haykota; Haykota, R. Gash; Haykota, Ruba Gash	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ER-gash-barka.r-shackat	site	R. Shackat	ER-gash-barka	Eritrea	14.9831	37.49935	point	kopp-2014-outofafrica Table 1	Sha; Shakata, Ruba	P. anubis; P. anubis x hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER-gash-barka.ruba-griset	site	Ruba Griset	ER-gash-barka	Eritrea	14.88322	36.76018	point	zinner-2009-phylogeography Additional file 1	Gri; Griset, R.; Griset, Ruba; R. Griset	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ER-gash-barka.ruba-hadejemi	site	Ruba Hadejemi	ER-gash-barka	Eritrea	14.35827	36.9071	point	zinner-2009-phylogeography Additional file 1	Had; Hadejemi, Ruba Setit; R. Hadejemi	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ER-gash-barka.tesseney	site	Tesseney	ER-gash-barka	Eritrea	15.1451	36.70142	point	zinner-2011-voyagers Table 7.1	Tes; Tesseney, R. Gash; Tesseney, Ruba Gash	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ER.abdur	site	Abdur		Eritrea	15.12857	39.84585	point	zinner-2009-phylogeography Additional file 1	Abd	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ER.af-himbol	site	Af Himbol		Eritrea	15.94505	37.3971	point	kopp-2014-outofafrica Table 1	Him	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.afabet	site	Afabet		Eritrea	16.12017	38.74958	point	zinner-2009-phylogeography Additional file 1	Afb	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ER.barka-bridge	site	Barka Bridge		Eritrea	15.55512	38.02038	point	kopp-2014-outofafrica Table 1	Bbr	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.dada	site	Dada		Eritrea	13.11402	42.3512	point	kopp-2014-social-mtdna Table S1	Dad	P. hamadryas	kopp-2014-social-mtdna	
+ER.dada-bolo	site	Dada (Bolo)		Eritrea	13.12963	42.50889	point	kopp-2014-outofafrica Table 1	Dad	P. hamadryas	kopp-2014-outofafrica	
+ER.dada-bolo-assab-area	site	Dada (Bolo) Assab Area		Eritrea	13.15556	42.40194	point	zinner-2015-eastafrica Appendix 2	Dad	P. hamadryas	zinner-2015-eastafrica	
+ER.debresina	site	Debresina		Eritrea	15.70535	38.82593	point	kopp-2014-outofafrica Table 1	Deb	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.dogali	site	Dogali		Eritrea	15.57908	39.28473	point	kopp-2014-outofafrica Table 1	Dog	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.durfo	site	Durfo		Eritrea	15.3737	38.96458	point	zinner-2011-voyagers Table 7.1	Dur; Durfo, SC1	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ER.filfil	site	Filfil		Eritrea	15.61442	38.94445	point	zinner-2011-voyagers Table 7.1	Fil; Filﬁl Bridge	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+ER.furrus	site	Furrus		Eritrea	15.01148	38.97115	point	kopp-2014-outofafrica Table 1	Fur	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.geleb	site	Geleb		Eritrea	15.82143	38.82407	point	kopp-2014-outofafrica Table 1	Gel	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.halhal	site	Halhal		Eritrea	15.94137	38.31433	point	kopp-2014-outofafrica Table 1	Hal	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.kubkub	site	Kubkub		Eritrea	16.34482	38.63217	point	zinner-2009-phylogeography Additional file 1	Kub	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ER.mensura	site	Mensura		Eritrea	15.44598	38.35123	point	kopp-2014-outofafrica Table 1	Men	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.molki	site	Molki		Eritrea	14.90908	38.2217	point	kopp-2014-outofafrica Table 1	Mol	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.mt-abagamsei	site	Mt. Abagamsei		Eritrea	15.3491	39.01862	point	kopp-2014-outofafrica Table 1	Aba; Arborobo	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ER.r-baeat	site	R. Baeat		Eritrea	15.67157	38.09427	point	kopp-2014-outofafrica Table 1	Baeat; Bea	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+ET-awash.awash	site	Awash	ET-awash	Ethiopia	8.9	39.91667	minute	wildman-2004-hamadryas Table 1		P. anubis; P. hamadryas	wildman-2004-hamadryas	
+ET-awash.awash-falls	site	Awash Falls	ET-awash	Ethiopia	8.84268	40.01917	point	kopp-2014-outofafrica Table 1	AFa	P. anubis x hamadryas	kopp-2014-outofafrica	
+ET-awash.awash-station	site	Awash Station	ET-awash	Ethiopia	8.99268	40.17775	point	zinner-2009-phylogeography Additional file 1	ASt	P. hamadryas	keller-2010-southern; kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET-bale.dinsho-bale-mts	site	Dinsho, Bale Mts. Nat. Park	ET-bale	Ethiopia	7.12239	39.73464	point	zinner-2015-eastafrica Appendix 2	Din	P. anubis	zinner-2015-eastafrica	
+ET-bale.harenna-2	site	Harenna 2	ET-bale	Ethiopia	6.61577	39.73718	point	kopp-2014-social-mtdna Table S1	Har	P. anubis	kopp-2014-social-mtdna; zinner-2015-eastafrica	
+ET-bonga.bonga-bamboo-forest1	site	Bonga, Bamboo Forest1	ET-bonga	Ethiopia	7.26829	36.45549	point	zinner-2015-eastafrica Appendix 2	BA1	P. anubis	zinner-2015-eastafrica	
+ET-bonga.bonga-bamboo-forest2	site	Bonga, Bamboo Forest2	ET-bonga	Ethiopia	7.24365	36.45636	point	zinner-2015-eastafrica Appendix 2	BA2	P. anubis	zinner-2015-eastafrica	
+ET-bonga.bonga-sheaka-forest-awurada-valley-1	site	Bonga, Sheaka Forest, Awurada Valley 1	ET-bonga	Ethiopia	7.09305	36.22529	point	zinner-2015-eastafrica Appendix 2	AW1	P. anubis	zinner-2015-eastafrica	
+ET-bonga.bonga-sheaka-forest-awurada-valley-2	site	Bonga, Sheaka Forest, Awurada Valley 2	ET-bonga	Ethiopia	7.08558	36.2073	point	zinner-2015-eastafrica Appendix 2	AW2	P. anubis	zinner-2015-eastafrica	
+ET-erer-gota.gerba-luku	site	Gerba Luku	ET-erer-gota	Ethiopia	9.5874	41.534	point	zinner-2009-phylogeography Additional file 1	Ger; Gerba Luku/ Erer Gota; Gerba Luku/Erer Gota	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET-managasha.managasha	site	Managasha NP	ET-managasha	Ethiopia	8.96838	38.57125	point	zinner-2009-phylogeography Additional file 1	Man; Managasha 2; Managasha Nat. Park; Managasha National Park; Mn2	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2015-eastafrica	
+ET-managasha.managasha-2	site	Managasha NP	ET-managasha	Ethiopia	9.08333	38.58333	point	zinner-2011-voyagers Table 7.1	Man; Managascha; Managasha 1; Mng	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+ET.3-3-km-nw-of-menghi-tigray	site	3,3 km NW of Menghi, Tigray		Ethiopia	13.70865	38.86666	point	zinner-2015-eastafrica Appendix 2	Mgh	P. hamadryas	zinner-2015-eastafrica	
+ET.adami-tulu	site	Adami Tulu		Ethiopia	7.82558	38.71493	point	zinner-2011-voyagers Table 7.1	Ada	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET.alambada	site	Alambada		Ethiopia	7.50463	38.74768	point	zinner-2011-voyagers Table 7.1	Ala	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET.boginda-forest	site	Boginda Forest		Ethiopia	7.50829	36.06189	point	zinner-2015-eastafrica Appendix 2	BO2	P. anubis	zinner-2015-eastafrica	
+ET.chilimo-forest	site	Chilimo Forest		Ethiopia	9.07167	38.16333	point	zinner-2015-eastafrica Appendix 2	CFr	P. anubis	zinner-2015-eastafrica	
+ET.jibat-forest	site	Jibat Forest		Ethiopia	8.77871	37.46302	point	zinner-2015-eastafrica Appendix 2	Jib	P. anubis	zinner-2015-eastafrica	
+ET.kama1	site	Kama1		Ethiopia	7.31731	36.07014	point	zinner-2015-eastafrica Appendix 2	Kam	P. anubis	zinner-2015-eastafrica	
+ET.kayakela3	site	Kayakela3		Ethiopia	7.32184	36.22385	point	zinner-2015-eastafrica Appendix 2	Kay	P. anubis	zinner-2015-eastafrica	
+ET.mieso	site	Mieso		Ethiopia	9.20353	40.76408	point	zinner-2011-voyagers Table 7.1	Mie	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+ET.odobulu-forest	site	Odobulu Forest		Ethiopia	6.86631	40.28572	point	zinner-2015-eastafrica Appendix 2	Odo	P. anubis	zinner-2015-eastafrica	
+ET.saja-forest-gojeb-wetland	site	Saja Forest, Gojeb wetland		Ethiopia	7.55529	36.06092	point	zinner-2015-eastafrica Appendix 2	GO1	P. anubis	zinner-2015-eastafrica	
+ET.tepi	site	Tepi		Ethiopia	7.25132	35.40529	point	zinner-2015-eastafrica Appendix 2	Tep	P. anubis	zinner-2015-eastafrica	
+ET.wendo-genet	site	Wendo Genet		Ethiopia	7.07127	38.64965	point	zinner-2011-voyagers Table 7.1	Wen	P. anubis	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+ET.wolenkiti	site	Wolenkiti		Ethiopia	8.69458	39.48788	point	kopp-2014-outofafrica Table 1	Wol	P. anubis x hamadryas	kopp-2014-outofafrica	
+GN-haute-niger.bakaria-haute-niger	site	Bakaria, Haute Niger	GN-haute-niger	Guinea	10.54267	-10.31542	point	zinner-2009-phylogeography Additional file 1	Bak; Bakaria; Bakaria, Haute Niger NP; Haute Niger NP, Bakaria	P. papio	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+GN-haute-niger.haute-niger-kouroukorodgi	site	Haute Niger NP, Kouroukorodgi	GN-haute-niger	Guinea	10.43605	-10.07305	point	zinner-2011-voyagers Table 7.1	Kou; Kouroukorodgi	P. papio	kopp-2014-social-mtdna; zinner-2011-voyagers	
+GN-haute-niger.haute-niger-mare	site	Haute Niger NP, Mare	GN-haute-niger	Guinea	10.50143	-10.33702	point	zinner-2011-voyagers Table 7.1	Mar; Mare	P. papio	kopp-2014-social-mtdna; zinner-2011-voyagers	
+GN-haute-niger.haute-niger-tambo	site	Haute Niger NP. Tambo	GN-haute-niger	Guinea	10.54283	-10.29207	point	zinner-2011-voyagers Table 7.1	Tam; Tambo	P. papio	kopp-2014-social-mtdna; zinner-2011-voyagers	
+GN-haute-niger.woyumba-haute-niger	site	Woyumba, Haute Niger NP	GN-haute-niger	Guinea	10.50847	-10.41442	point	zinner-2011-voyagers Table 7.1	Woy; Woyumba	P. papio	kopp-2014-social-mtdna; zinner-2011-voyagers	
+GN.diara-baka	site	Diara Baka		Guinea	11.05829	-14.11705	point	kopp-2014-social-mtdna Table S1	DB	P. papio	kopp-2014-social-mtdna	
+GN.lenjele	site	Lenjele		Guinea	10.40548	-11.83477	point	kopp-2014-social-mtdna Table S1	LN	P. papio	kopp-2014-social-mtdna	
+GN.leysere	site	Leysere		Guinea	10.20729	-11.26792	point	kopp-2014-social-mtdna Table S1	LY	P. papio	kopp-2014-social-mtdna	
+GN.nienta	site	Nienta		Guinea	12.10501	-9.63293	point	kopp-2014-social-mtdna Table S1	NT	P. papio	kopp-2014-social-mtdna	
+GN.soyah	site	Soyah		Guinea	10.27998	-11.96087	point	kopp-2014-social-mtdna Table S1	SO	P. papio	kopp-2014-social-mtdna	
+GN.wasaba	site	Wasaba		Guinea	10.00156	-9.98602	point	kopp-2014-social-mtdna Table S1	WS	P. papio	kopp-2014-social-mtdna	
+GW-boe.boe-aicum	site	Boé Aicum	GW-boe	Guinea-Bissau	11.88762	-13.93178	point	kopp-2014-social-mtdna Table S1	AI	P. papio	kopp-2014-social-mtdna	
+GW-boe.boe-aicum-montanha	site	Boé Aicum Montanha	GW-boe	Guinea-Bissau	11.94172	-13.87702	point	kopp-2014-social-mtdna Table S1	AM	P. papio	kopp-2014-social-mtdna	
+GW-boe.boe-beli	site	Boé Béli	GW-boe	Guinea-Bissau	11.83922	-13.95713	point	kopp-2014-social-mtdna Table S1	BBL	P. papio	kopp-2014-social-mtdna	
+GW.amindara-catobo	site	Amindara Catobo		Guinea-Bissau	11.28059	-14.97698	point	kopp-2014-social-mtdna Table S1	AC	P. papio	kopp-2014-social-mtdna	
+GW.bakar-conte	site	Bakar Conte		Guinea-Bissau	11.69654	-14.86451	point	kopp-2014-social-mtdna Table S1	CK	P. papio	kopp-2014-social-mtdna	
+GW.botche-cule	site	Botchê Cule		Guinea-Bissau	11.35542	-15.00971	point	kopp-2014-social-mtdna Table S1	BC	P. papio	kopp-2014-social-mtdna	
+GW.bubatchingue	site	Bubatchingue		Guinea-Bissau	11.7501	-15.09168	point	kopp-2014-social-mtdna Table S1	BU	P. papio	kopp-2014-social-mtdna	
+GW.cabedu	site	Cabedu		Guinea-Bissau	11.11149	-15.12815	point	kopp-2014-social-mtdna Table S1	CB	P. papio	kopp-2014-social-mtdna	
+GW.caiquene	site	Caiquene		Guinea-Bissau	11.22527	-15.10157	point	kopp-2014-social-mtdna Table S1	CQ	P. papio	kopp-2014-social-mtdna	
+GW.cambeque	site	Cambeque		Guinea-Bissau	11.17161	-15.02566	point	kopp-2014-social-mtdna Table S1	CM	P. papio	kopp-2014-social-mtdna	
+GW.canamina	site	Canamina		Guinea-Bissau	11.15442	-15.08817	point	kopp-2014-social-mtdna Table S1	CA	P. papio	kopp-2014-social-mtdna	
+GW.catomboi	site	Catomboi		Guinea-Bissau	11.17154	-15.05494	point	kopp-2014-social-mtdna Table S1	CT	P. papio	kopp-2014-social-mtdna	
+GW.guembombol	site	Guembombol		Guinea-Bissau	11.81303	-15.0951	point	kopp-2014-social-mtdna Table S1	GB	P. papio	kopp-2014-social-mtdna	
+GW.port-gandamael	site	Port Gandamael		Guinea-Bissau	11.24092	-14.9013	point	kopp-2014-social-mtdna Table S1	PG	P. papio	kopp-2014-social-mtdna	
+GW.quebo-sutuba	site	Quebo Sutuba		Guinea-Bissau	11.30911	-14.91079	point	kopp-2014-social-mtdna Table S1	QS	P. papio	kopp-2014-social-mtdna	
+GW.sr-soares	site	Sr Soares		Guinea-Bissau	11.58412	-15.05308	point	kopp-2014-social-mtdna Table S1	SS	P. papio	kopp-2014-social-mtdna	
+KE-archers-post.archers-post	site	Archers Post	KE-archers-post	Kenya	0.62466	37.67356	point	kopp-2014-social-mtdna Table S1	ArP	P. anubis	kopp-2014-social-mtdna	
+KE-gilgil.gilgil	site	Gilgil	KE-gilgil	Kenya	-0.58333	36.35	minute	zinner-2011-voyagers Table 7.1	Gil	P. anubis	wildman-2004-hamadryas; zinner-2011-voyagers	
+KE-laikipia.lolldaiga-hills-ranch	site	Lolldaiga Hills Ranch	KE-laikipia	Kenya	0.26432	37.1234	point	zinner-2015-eastafrica Appendix 2	Lo3	P. anubis	zinner-2015-eastafrica	
+KE-laikipia.lolldaiga-hills-ranch-cental	site	Lolldaiga Hills Ranch cental	KE-laikipia	Kenya	0.21279	37.13736	point	zinner-2015-eastafrica Appendix 2	Lo2	P. anubis	zinner-2015-eastafrica	
+KE-laikipia.lolldaiga-hills-ranch-north	site	Lolldaiga Hills Ranch north	KE-laikipia	Kenya	0.33667	37.09806	point	zinner-2015-eastafrica Appendix 2	Lo1	P. anubis	zinner-2015-eastafrica	
+KE-laikipia.segera-ranch	site	Segera Ranch	KE-laikipia	Kenya	0.25338	36.01581	point	zinner-2009-phylogeography Additional file 1	Seg; SegT	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+KE-laikipia.segera-ranch-2	site	Segera Ranch	KE-laikipia	Kenya	0.23566	36.75836	point	zinner-2011-voyagers Table 7.1	SegK	P. anubis	zinner-2011-voyagers	
+KE-masai-mara.masai-mara	site	Masai Mara NP	KE-masai-mara	Kenya	-1.81667	35.66667	minute	zinner-2011-voyagers Table 7.1	Mas; Masai Mara	P. anubis	wildman-2004-hamadryas; zinner-2011-voyagers	
+ML.berber	site	Berber		Mali	14.10676	-8.82611	point	kopp-2014-social-mtdna Table S1	BR	P. papio	kopp-2014-social-mtdna	
+ML.berdo	site	Berdo		Mali	13.96921	-9.19301	point	kopp-2014-social-mtdna Table S1	BE	P. papio	kopp-2014-social-mtdna	
+ML.dorodounga	site	Dorodounga		Mali	13.61725	-9.69587	point	kopp-2014-social-mtdna Table S1	DD	P. papio	kopp-2014-social-mtdna	
+ML.kotifara	site	Kotifara		Mali	13.39143	-8.64568	point	kopp-2014-social-mtdna Table S1	KT	P. papio	kopp-2014-social-mtdna	
+ML.mare-bendougou	site	Mare Bendougou		Mali	13.83853	-8.79814	point	kopp-2014-social-mtdna Table S1	MB	P. papio	kopp-2014-social-mtdna	
+ML.traverse-de-tiko	site	Traverse de Tiko		Mali	13.33944	-8.50145	point	kopp-2014-social-mtdna Table S1	TT	P. papio	kopp-2014-social-mtdna	
+MR.ain-farfara	site	Ain Farfara		Mauritania	17.04272	-12.16086	point	kopp-2014-social-mtdna Table S1	AF	P. papio	kopp-2014-social-mtdna	
+MR.aouinet-nanaga	site	Aouînet Nanâga		Mauritania	17.15248	-12.19912	point	kopp-2014-social-mtdna Table S1	AN	P. papio	kopp-2014-social-mtdna	
+MR.guelta-galoual	site	Guelta Galoûal		Mauritania	16.3388	-11.97107	point	kopp-2014-social-mtdna Table S1	GA	P. papio	kopp-2014-social-mtdna	
+MR.guelta-goumbel	site	Guelta Goumbel		Mauritania	15.95708	-12.00986	point	kopp-2014-social-mtdna Table S1	GU	P. papio	kopp-2014-social-mtdna	
+MR.guelta-meyla	site	Guelta Meyla		Mauritania	16.00255	-11.87175	point	kopp-2014-social-mtdna Table S1	MY	P. papio	kopp-2014-social-mtdna	
+MR.laout	site	Laout		Mauritania	17.24083	-12.10167	point	kopp-2014-social-mtdna Table S1	LA	P. papio	kopp-2014-social-mtdna	
+MR.mouderi	site	Moudéri		Mauritania	15.05263	-12.56762	point	kopp-2014-social-mtdna Table S1	MU	P. papio	kopp-2014-social-mtdna	
+MR.oumm-icheglane	site	Oumm Icheglâne		Mauritania	17.0703	-12.20785	point	kopp-2014-social-mtdna Table S1	OI	P. papio	kopp-2014-social-mtdna	
+MR.trig-seiouadde	site	Trig Seiouaddé		Mauritania	16.82082	-11.95168	point	kopp-2014-social-mtdna Table S1	TS	P. papio	kopp-2014-social-mtdna	
+MW-liwonde.jb-liwonde	site	JB, Liwonde National Park	MW-liwonde	Malawi	-14.86667	35.33333	point	kopp-2014-social-mtdna Table S1	LCr	P. cynocephalus	kopp-2014-social-mtdna	
+MW-liwonde.jb-liwonde-2	site	JB, Liwonde Nat. Park	MW-liwonde	Malawi	-14.85281	35.30171	point	zinner-2015-eastafrica Appendix 2	LC1	P. cynocephalus	zinner-2015-eastafrica	
+MW-liwonde.liwonde	site	Liwonde NP	MW-liwonde	Malawi	-14.96667	35.3	point	zinner-2011-voyagers Table 7.1	LNb; Liwonde National Park	P. cynocephalus	kopp-2014-social-mtdna; zinner-2011-voyagers	
+MW-liwonde.liwonde-2	site	Liwonde Nat. Park	MW-liwonde	Malawi	-15.03333	35.25	point	kopp-2014-social-mtdna Table S1	LCh; Lb1; Lb2; Liwonde National Park	P. cynocephalus	kopp-2014-social-mtdna; zinner-2015-eastafrica	
+MW-liwonde.liwonde-3	site	Liwonde Nat. Park	MW-liwonde	Malawi	-15.01481	35.26033	point	zinner-2015-eastafrica Appendix 2	LCh	P. cynocephalus	zinner-2015-eastafrica	
+MW-michiru.michiru-mountains-cons-area-2	site	Michiru Mountains Cons. Area 2	MW-michiru	Malawi	-15.72307	34.98668	point	zinner-2015-eastafrica Appendix 2	Mc2	P. cynocephalus	zinner-2015-eastafrica	
+MW-michiru.michiru-mts-cons-area	site	Michiru Mts. Cons. Area	MW-michiru	Malawi	-15.75	34.91667	point	zinner-2009-phylogeography Additional file 1	Mic; Michiru MountainsCons. Area 1	P. cynocephalus	kopp-2014-social-mtdna; zinner-2009-phylogeography	
+MW-mulanje.mulanje-mt	site	Mulanje Mt.	MW-mulanje	Malawi	-15.95	35.51667	point	zinner-2009-phylogeography Additional file 1	Mu1; Mu2; Mulanje Mt. 1; Mulanje Mt. 2	P. cynocephalus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+MW-mulanje.mulanje-mt-1	site	Mulanje Mt. 1	MW-mulanje	Malawi	-15.96667	35.5	point	kopp-2014-social-mtdna Table S1	Mu1	P. cynocephalus	kopp-2014-social-mtdna	
+MW-mulanje.mulanje-mt-2	site	Mulanje Mt. 2	MW-mulanje	Malawi	-15.93561	35.51849	point	zinner-2015-eastafrica Appendix 2	Mu2	P. cynocephalus	zinner-2015-eastafrica	
+MW-nkhotakota.bua-river-se-nkhotakota	site	Bua River, SE Nkhotakota GR	MW-nkhotakota	Malawi	-12.8315	34.15217	point	zinner-2015-eastafrica Appendix 2	Bu2	P. cynocephalus	zinner-2015-eastafrica	
+MW-nkhotakota.western-nkhotakota	site	Western Nkhotakota	MW-nkhotakota	Malawi	-13.00967	34.10867	point	zinner-2015-eastafrica Appendix 2	Nkh	P. cynocephalus	zinner-2015-eastafrica	
+MW-senga.senga-hills-forest-reserve	site	Senga Hills Forest Reserve	MW-senga	Malawi	-13.70677	34.61853	point	zinner-2015-eastafrica Appendix 2	Sf1; Sf2	P. cynocephalus	zinner-2015-eastafrica	
+MZ-gorongosa.8-km-n-of-chitengo-gorongosa	site	~8 km N of Chitengo, Gorongosa NP	MZ-gorongosa	Mozambique	-18.90516	34.37607	point	santander-2022-gorongosa text			santander-2022-gorongosa	
+MZ-gorongosa.chitengo-safari-camp-gorongosa	site	Chitengo Safari Camp, Gorongosa NP	MZ-gorongosa	Mozambique	-18.97727	34.3514	point	santander-2022-gorongosa text			santander-2022-gorongosa	
+MZ-gorongosa.gorongosa	site	Gorongosa NP	MZ-gorongosa	Mozambique	-18.97833	34.36111	point	zinner-2009-phylogeography Additional file 1	Gor; Gorongosa National Park	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA-hakos.hakos-guestfarm	site	Hakos Guestfarm	NA-hakos	Namibia	-23.23708	16.36463	point	zinner-2009-phylogeography Additional file 1	Hak; Hakos Gästefarm	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+NA-spreetshoogte.namib-spreetshoogte	site	Namib Spreetshoogte NR	NA-spreetshoogte	Namibia	-23.73322	16.2016	point	zinner-2011-voyagers Table 7.1	Namib Spreetshoogte 1; Sp1; Spr1	P. ursinus	kopp-2014-social-mtdna; zinner-2011-voyagers	
+NA-spreetshoogte.spreetshoogte	site	Spreetshoogte NR	NA-spreetshoogte	Namibia	-23.64758	16.20555	point	zinner-2009-phylogeography Additional file 1	Namib Spreetshoogte 1; Namib Spreetshoogte NR; Sp2; Spr; Spr2	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA-tsaobis.tsaobis-davids-posten	site	Tsaobis (Davids Posten)	NA-tsaobis	Namibia	-22.39272	15.80887	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA-tsaobis.tsaobis-fritzstark	site	Tsaobis (FritzStark)	NA-tsaobis	Namibia	-22.38037	15.76302	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA-tsaobis.tsaobis-white-stripe	site	Tsaobis (White Stripe)	NA-tsaobis	Namibia	-22.4094	15.70419	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA-waterberg.waterberg-plateau	site	Waterberg Plateau	NA-waterberg	Namibia	-20.5045	17.24221	point	zinner-2009-phylogeography Additional file 1	Wat; Waterberg; Waterburg Plateau	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA-waterberg.waterberg-wildeness	site	Waterberg Wildeness	NA-waterberg	Namibia	-20.4744	17.29867	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.15-km-north-of-mariental	site	15-km north of Mariental		Namibia	-24.4794	17.91864	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.18-km-west-of-omaruru	site	18-km west of Omaruru		Namibia	-21.36006	15.76885	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.27-km-west-of-outjo	site	27-km west of Outjo		Namibia	-20.19244	15.90717	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.47-km-east-of-karibib	site	47-km east of Karibib		Namibia	-21.91508	16.27782	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.5-km-south-of-xaragu	site	5-km south of Xaragu		Namibia	-20.42239	14.34072	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.c-28-bosua-pass	site	C 28 (Bosua Pass)		Namibia	-22.70512	15.97137	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.c-28-karibib-district	site	C 28 Karibib District		Namibia	-22.89346	15.66692	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.c28-west-of-windhoek	site	C28;west of Windhoek		Namibia	-22.81764	16.0	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.c28-west-of-windhoek-2	site	C28; west of Windhoek		Namibia	-22.71641	16.08695	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.divundu	site	Divundu		Namibia	-18.255	21.72982	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.frank	site	Frank		Namibia	-22.68329	18.16118	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.karibib	site	Karibib		Namibia	-21.56244	15.51093	point	keller-2010-southern Table 1	Klippberg	P. ursinus	keller-2010-southern	
+NA.kheetmanshoop	site	Kheetmanshoop		Namibia	-26.5762	18.1466	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+NA.kombat	site	Kombat		Namibia	-19.72034	17.74939	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.kuisebthal	site	Kuisebthal		Namibia	-23.2061	14.78448	point	zinner-2011-voyagers Table 7.1	Kui; Kuisebthal, Walﬁshbay	P. ursinus	keller-2010-southern; zinner-2011-voyagers	
+NA.north-of-okahandja	site	North of Okahandja		Namibia	-20.52175	16.69332	point	keller-2010-southern Table 1	Otjiwarongo	P. ursinus	keller-2010-southern	
+NA.north-of-omaruru	site	North of Omaruru		Namibia	-20.9963	16.11422	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.north-of-omaruru-2	site	North of Omaruru		Namibia	-20.40971	16.18771	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.north-of-omaruru-u36	site	North of Omaruru (U36)		Namibia	-20.22809	16.15098	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.north-of-windhoek	site	North of Windhoek		Namibia	-22.34656	17.05225	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.okahandja	site	Okahandja		Namibia	-21.9833	16.9166	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+NA.okasewa-ranch	site	Okasewa Ranch		Namibia	-22.41203	18.3491	point	zinner-2009-phylogeography Additional file 1	Oka	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NA.otjiwarongo	site	Otjiwarongo		Namibia	-20.6815	16.78245	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.rundu	site	Rundu		Namibia	-18.1525	21.6043	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+NA.sesriem	site	Sesriem		Namibia	-24.4817	15.5349	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.south-of-twyfelfontein	site	South of Twyfelfontein		Namibia	-20.54249	14.45635	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.srt-camp-ugab	site	SRT-Camp (Ugab)		Namibia	-20.9634	14.13133	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.swakopmund	site	Swakopmund		Namibia	-22.6833	14.5333	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+NA.white-lady-ugab	site	White Lady (Ugab)		Namibia	-21.01772	14.64817	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.windhoek-airport	site	Windhoek Airport		Namibia	-22.52633	17.33271	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NA.xaragu-camp	site	Xaragu Camp		Namibia	-20.4078	14.33455	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+NG-gashaka.gashaka-gumpti-kwano	site	Gashaka Gumpti NP, Kwano	NG-gashaka	Nigeria	7.31667	11.58333	point	zinner-2009-phylogeography Additional file 1	Gashaka Gumti NP, Kwano; Kwa; Kwano	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.bwari-abuja	site	Bwari, Abuja		Nigeria	8.8114	7.2203	point	zinner-2009-phylogeography Additional file 1	Bwa; Bwari (Abuja)	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.chigwa-kaduna-state	site	Chigwa, Kaduna State		Nigeria	9.35	7.8167	point	zinner-2009-phylogeography Additional file 1	Chi; Chigwa (Kaduna State)	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.kemainja-kwara-state	site	Kemainja, Kwara State		Nigeria	9.7167	3.9167	point	zinner-2009-phylogeography Additional file 1	Kem; Kemainja (Kwara State)	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.kura-plateau-state	site	Kura, Plateau State		Nigeria	9.91667	9.26667	point	zinner-2009-phylogeography Additional file 1	Kur; Kura (Plateau State); Kura (Plateau State) NB	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.lumma-niger-state	site	Lumma, Niger State		Nigeria	10.3181	4.2642	point	zinner-2009-phylogeography Additional file 1	Lum; Lumma (Niger State)	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+NG.sepeteri-oyo-state	site	Sepeteri, Oyo State		Nigeria	8.6333	3.65	point	zinner-2009-phylogeography Additional file 1	Sep; Sepeteri (Oyo State)	P. anubis	zinner-2009-phylogeography; zinner-2011-voyagers	
+SA-abha.abha	site	Abha	SA-abha	Saudi Arabia	18.21639	42.50523	point	zinner-2011-voyagers Table 7.1	Abh	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+SA-al-akhal.al-akhal	site	Al Akhal	SA-al-akhal	Saudi Arabia	23.31556	39.85944	point	kopp-2014-outofafrica Table 1	Akl	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+SA-baha.baha	site	Baha	SA-baha	Saudi Arabia	20.01667	41.46667	point	zinner-2011-voyagers Table 7.1	Bah	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+SA-taif.taif	site	Taif	SA-taif	Saudi Arabia	21.27028	40.41583	point	zinner-2011-voyagers Table 7.1	Tif	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+SA.dhilafa-escp	site	Dhilafa Escp.		Saudi Arabia	17.93333	42.46667	point	kopp-2014-outofafrica Table 1	Dhi	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna	
+SN-kedougou.kedougou	site	Kedougou	SN-kedougou	Senegal	12.57556	-12.12472	point	zinner-2009-phylogeography Additional file 1	Ked	P. papio	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+SN-niokolo-koba.badi	site	Badi	SN-niokolo-koba	Senegal	13.14267	-13.22282	point	kopp-2014-social-mtdna Table S1	BD	P. papio	kopp-2014-social-mtdna	
+SN-niokolo-koba.camp-du-lion	site	Camp du Lion	SN-niokolo-koba	Senegal	13.0282	-13.23463	point	kopp-2014-social-mtdna Table S1	CL	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal	
+SN-niokolo-koba.dalaba	site	Dalaba	SN-niokolo-koba	Senegal	12.75181	-13.26691	point	kopp-2014-social-mtdna Table S1	DL	P. papio	kopp-2014-social-mtdna	
+SN-niokolo-koba.dienoundiala	site	Dienoundiala	SN-niokolo-koba	Senegal	13.17205	-13.0162	point	kopp-2014-social-mtdna Table S1	DN	P. papio	kopp-2014-social-mtdna	
+SN-niokolo-koba.gamon	site	Gamon	SN-niokolo-koba	Senegal	13.35923	-12.86736	point	kopp-2014-social-mtdna Table S1	GM	P. papio	kopp-2014-social-mtdna	
+SN-niokolo-koba.gue-damantan	site	Gue Damantan	SN-niokolo-koba	Senegal	13.04499	-13.31968	point	kopp-2014-social-mtdna Table S1	GD/GGD	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal	
+SN-niokolo-koba.lingue-kountou	site	Lingue Kountou	SN-niokolo-koba	Senegal	13.03378	-13.08025	point	kopp-2014-social-mtdna Table S1	LK	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal	
+SN-niokolo-koba.mt-assirik-nk	site	Mt. Assirik, NK NP	SN-niokolo-koba	Senegal	12.88333	-12.76667	point	zinner-2009-phylogeography Additional file 1	Ass; Mont Assirik	P. papio	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+SN-niokolo-koba.niokolo-koba-nk	site	Niokolo Koba, NK NP	SN-niokolo-koba	Senegal	13.07467	-12.7209	point	zinner-2009-phylogeography Additional file 1	NK; Nio; Niokolo	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal; zinner-2009-phylogeography; zinner-2011-voyagers	
+SN-niokolo-koba.niokolo-sud	site	Niokolo Sud	SN-niokolo-koba	Senegal	13.03531	-12.63451	point	kopp-2014-social-mtdna Table S1	NS	P. papio	kopp-2014-social-mtdna	
+SN-niokolo-koba.simenti	site	Simenti	SN-niokolo-koba	Senegal	13.02626	-13.29485	point	kopp-2014-social-mtdna Table S1	SI	P. papio	ferreira-da-silva-2018-guinea; kopp-2014-social-mtdna; kopp-2015-guinea-dispersal	
+SN.kayanga	site	Kayanga		Senegal	12.84416	-14.06561	point	kopp-2014-social-mtdna Table S1	KY	P. papio	kopp-2014-social-mtdna	
+SN.kayanga-foret-classee	site	Kayanga Forêt classée		Senegal	12.8899	-13.94963	point	kopp-2014-social-mtdna Table S1	KF	P. papio	kopp-2014-social-mtdna	
+SN.kidira-nord	site	Kidira Nord		Senegal	14.63811	-12.32751	point	kopp-2014-social-mtdna Table S1	KN	P. papio	kopp-2014-social-mtdna	
+SN.koussan-barrage	site	Koussan Barrage		Senegal	14.11863	-12.42742	point	kopp-2014-social-mtdna Table S1	KB	P. papio	kopp-2014-social-mtdna	
+SN.nafadji	site	Nafadji		Senegal	12.65923	-11.55947	point	kopp-2014-social-mtdna Table S1	NJ	P. papio	kopp-2014-social-mtdna	
+SN.samba-yaye	site	Samba Yaye		Senegal	14.00541	-12.20762	point	kopp-2014-social-mtdna Table S1	SY	P. papio	kopp-2014-social-mtdna	
+SN.sinthiou-fissa	site	Sinthiou Fissa		Senegal	14.38698	-12.34977	point	kopp-2014-social-mtdna Table S1	SF	P. papio	kopp-2014-social-mtdna	
+SN.tacoutala-faleme	site	Tacoutala Faleme		Senegal	14.13581	-12.19996	point	kopp-2014-social-mtdna Table S1	TF	P. papio	kopp-2014-social-mtdna	
+SO-webi-shebelli.webi-shebelli	site	Webi Shebelli	SO-webi-shebelli	Somalia	2.42083	45.43333	point	zinner-2009-phylogeography Additional file 1	Web	P. cynocephalus	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-gombe.gombe	site	Gombe National Park	TZ-gombe	Tanzania	-4.66667	29.61667	minute	roos-2018-gombe text			roos-2018-gombe	
+TZ-mahale.kasiha-mahale-mts	site	Kasiha, Mahale Mts Nat. Park	TZ-mahale	Tanzania	-6.11688	29.72477	point	zinner-2015-eastafrica Appendix 2	Mhl	P. cynocephalus	zinner-2015-eastafrica	
+TZ-manyara.lake-manyara	site	Lake Manyara National Park	TZ-manyara	Tanzania	-3.49483	35.78283	point	zinner-2015-eastafrica Appendix 2	Lmy	P. anubis	zinner-2015-eastafrica	
+TZ-mikumi.mikumi	site	Mikumi Nat. Park	TZ-mikumi	Tanzania	-7.2348	37.20976	point	zinner-2015-eastafrica Appendix 2	Mk0	P. cynocephalus	zinner-2015-eastafrica	
+TZ-mikumi.mikumi-2	site	Mikumi Nat. Park	TZ-mikumi	Tanzania	-7.26596	37.18905	point	zinner-2015-eastafrica Appendix 2	Mk1	P. cynocephalus	zinner-2015-eastafrica	
+TZ-mikumi.mikumi-3	site	Mikumi Nat. Park	TZ-mikumi	Tanzania	-7.34651	37.16463	point	zinner-2015-eastafrica Appendix 2	Mk4	P. cynocephalus	zinner-2015-eastafrica	
+TZ-mikumi.mikumi-4	site	Mikumi Nat. Park	TZ-mikumi	Tanzania	-7.35522	37.06127	point	zinner-2015-eastafrica Appendix 2	Mk2	P. cynocephalus	zinner-2015-eastafrica	
+TZ-ndundulu.ndundulu-forest-reserve	site	Ndundulu Forest Reserve	TZ-ndundulu	Tanzania	-7.7973	36.51195	point	roberts-2010-kipunji Table 1		Rungwecebus kipunji	roberts-2010-kipunji	
+TZ-ngorongoro.ngorongoro	site	Ngorongoro	TZ-ngorongoro	Tanzania	-3.28206	35.59039	point	zinner-2011-voyagers Table 7.1	Ngo; Ngorongoro CA	P. anubis	kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-rukwa.lake-rukwa	site	Lake Rukwa	TZ-rukwa	Tanzania	-7.58297	32.15517	point	zinner-2009-phylogeography Additional file 1	Ruk; Tanzania, NO Ufer Lake Rukwa	P. cynocephalus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-rungwe.livingstone-forest-2-5-km-e-of-kiguru-vi	site	Livingstone Forest, ~2.5 km E of Kiguru village	TZ-rungwe	Tanzania	-9.20483	33.89046	point	roberts-2010-kipunji Table 1		Rungwecebus kipunji	roberts-2010-kipunji	
+TZ-rungwe.mt-rungwe	site	Mt Rungwe	TZ-rungwe	Tanzania	-9.16412	33.632	point	roberts-2010-kipunji Table 1	Mt Rungwe, Syukula village	Rungwecebus kipunji	roberts-2010-kipunji	
+TZ-serengeti.serengeti	site	Serengeti NP	TZ-serengeti	Tanzania	-2.431	34.85236	point	zinner-2009-phylogeography Additional file 1	Serengeti 1; Serengeti 2; Serengeti National Park 1; Sr1; Sr2; Sw1; Swr	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ-serengeti.serengeti-2	site	Serengeti NP	TZ-serengeti	Tanzania	-2.42647	34.80128	point	zinner-2011-voyagers Table 7.1	Ni2; Nir; Nr1; Nr2; Serengeti National Park 2; Serengeti Nir; Seronera River	P. anubis	kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+TZ.100-km-north-of-songea	site	100 km north of Songea		Tanzania	-9.90943	35.50796	point	zinner-2015-eastafrica Appendix 2	Son	P. cynocephalus	zinner-2015-eastafrica	
+TZ.15-km-north-of-nangurukuru	site	15 km north of Nangurukuru		Tanzania	-8.95165	39.3191	point	zinner-2015-eastafrica Appendix 2	nNa	P. cynocephalus	zinner-2015-eastafrica	
+TZ.30-km-west-of-dodoma	site	30 km west of Dodoma		Tanzania	-6.05992	35.57563	point	zinner-2015-eastafrica Appendix 2	Dod	P. cynocephalus	zinner-2015-eastafrica	
+TZ.amani-south-of-tunduru	site	Amani (south of Tunduru)		Tanzania	-11.26054	37.51363	point	zinner-2015-eastafrica Appendix 2	sTu	P. cynocephalus	zinner-2015-eastafrica	
+TZ.amboni-river	site	Amboni River		Tanzania	-5.05471	39.02847	point	zinner-2015-eastafrica Appendix 2	Ami	P. cynocephalus	zinner-2015-eastafrica	
+TZ.chem-chem-south-of-tunduru	site	Chem-Chem (south of Tunduru)		Tanzania	-11.08541	37.43273	point	zinner-2015-eastafrica Appendix 2	Che	P. cynocephalus	zinner-2015-eastafrica	
+TZ.chiwata	site	Chiwata		Tanzania	-10.5947	38.98838	point	zinner-2015-eastafrica Appendix 2	Chw	P. cynocephalus	zinner-2015-eastafrica	
+TZ.dihimbo	site	Dihimbo		Tanzania	-10.41007	39.97846	point	zinner-2015-eastafrica Appendix 2	Dih	P. cynocephalus	zinner-2015-eastafrica	
+TZ.dodoma-iringa	site	Dodoma->Iringa		Tanzania	-7.13016	35.98829	point	zinner-2015-eastafrica Appendix 2	sDm	P. cynocephalus	zinner-2015-eastafrica	
+TZ.dodoma-iringa-2	site	Dodoma->Iringa		Tanzania	-7.33854	35.73175	point	zinner-2015-eastafrica Appendix 2	nIg	P. cynocephalus	zinner-2015-eastafrica	
+TZ.dodoma-iringa-3	site	Dodoma->Iringa		Tanzania	-7.37304	35.74325	point	zinner-2015-eastafrica Appendix 2	nIn	P. cynocephalus	zinner-2015-eastafrica	
+TZ.east-of-mwindu	site	east of Mwindu		Tanzania	-6.63574	38.13203	point	zinner-2015-eastafrica Appendix 2	eMw	P. cynocephalus	zinner-2015-eastafrica	
+TZ.east-of-sinza	site	east of Sinza		Tanzania	-8.63751	39.30755	point	zinner-2015-eastafrica Appendix 2	Sin	P. cynocephalus	zinner-2015-eastafrica	
+TZ.kamani	site	Kamani		Tanzania	-8.90926	34.19086	point	zinner-2015-eastafrica Appendix 2	Kma	P. cynocephalus	zinner-2015-eastafrica	
+TZ.malagarasi-river-mouth-lake-tanganyika	site	Malagarasi River mouth, Lake Tanganyika		Tanzania	-5.25	29.81	approx	zinner-2015-eastafrica text (Discussion)		P. cynocephalus	zinner-2015-eastafrica	
+TZ.mingoyo	site	Mingoyo		Tanzania	-10.10855	39.65751	point	zinner-2015-eastafrica Appendix 2	Min	P. cynocephalus	zinner-2015-eastafrica	
+TZ.nanguruwe	site	Nanguruwe		Tanzania	-10.49506	39.99297	point	zinner-2015-eastafrica Appendix 2	Nan	P. cynocephalus	zinner-2015-eastafrica	
+TZ.nguye	site	Nguye		Tanzania	-5.22556	30.42222	point	zinner-2015-eastafrica Appendix 2	Ngy	P. cynocephalus	zinner-2015-eastafrica	
+TZ.north-of-kitaya	site	north of Kitaya		Tanzania	-10.59522	40.13528	point	zinner-2015-eastafrica Appendix 2	Kit	P. cynocephalus	zinner-2015-eastafrica	
+TZ.north-of-morogoro	site	north of Morogoro		Tanzania	-6.62653	37.58342	point	zinner-2015-eastafrica Appendix 2	Mrg	P. cynocephalus	zinner-2015-eastafrica	
+TZ.north-of-songea	site	north of Songea		Tanzania	-9.98347	35.6278	point	zinner-2015-eastafrica Appendix 2	nSo	P. cynocephalus	zinner-2015-eastafrica	
+TZ.segera	site	Segera		Tanzania	-5.38707	38.65102	point	zinner-2015-eastafrica Appendix 2	Sgr	P. cynocephalus	zinner-2015-eastafrica	
+TZ.tubila	site	Tubila		Tanzania	-5.01438	30.09739	point	zinner-2015-eastafrica Appendix 2	Tuv	P. anubis	zinner-2015-eastafrica	
+TZ.wami-river	site	Wami River		Tanzania	-6.24847	38.38786	point	zinner-2015-eastafrica Appendix 2	Wam	P. cynocephalus	zinner-2015-eastafrica	
+TZ.west-of-masasi	site	west of Masasi		Tanzania	-10.86915	38.60093	point	zinner-2015-eastafrica Appendix 2	wMs	P. cynocephalus	zinner-2015-eastafrica	
+TZ.west-of-mwindu	site	west of Mwindu		Tanzania	-6.63987	38.06753	point	zinner-2015-eastafrica Appendix 2	wMi	P. cynocephalus	zinner-2015-eastafrica	
+TZ.west-of-songea	site	west of Songea		Tanzania	-10.71346	35.26643	point	zinner-2015-eastafrica Appendix 2	wSo	P. cynocephalus	zinner-2015-eastafrica	
+UG-kibale.kibale-forest	site	Kibale Forest	UG-kibale	Uganda	0.48333	30.4	point	zinner-2009-phylogeography Additional file 1	Kb2; Kib; Kib1; Kibale Forest 2	P. anubis	kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+UG-kibale.kibale-forest-1	site	Kibale Forest 1	UG-kibale	Uganda	0.51667	30.43333	point	zinner-2011-voyagers Table 7.1	Kb1; Kib2; Kibale Forest	P. anubis	kopp-2014-social-mtdna; zinner-2011-voyagers; zinner-2015-eastafrica	
+YE-buraa.bura-a-forest-hodaidah	site	Bura'a Forest, Hodaidah	YE-buraa	Yemen	14.86667	43.41667	point	zinner-2009-phylogeography Additional file 1	BuH; Bura'a Forest A; Bura’a Forest, Hodaidah; Bura’a Forest, Hodaidah A	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+YE-buraa.buraa-forest-hodaidah	site	Bura’a Forest, Hodaidah	YE-buraa	Yemen	14.86722	43.86694	point	zinner-2011-voyagers Table 7.1	BuL; Bura'a Forest B; Bura’a Forest, Hodaidah B	P. hamadryas	kopp-2014-outofafrica; kopp-2014-social-mtdna; zinner-2011-voyagers	
+YE.jabal-iraf	site	Jabal Iraf		Yemen	13.11667	44.25	minute	kopp-2014-outofafrica Table 1	Ira; Jebel Iraf	P. hamadryas	kopp-2014-outofafrica; wildman-2004-hamadryas; zinner-2011-voyagers	
+YE.jabal-raymah	site	Jabal Raymah		Yemen	14.66667	43.43333	minute	kopp-2014-outofafrica Table 1	Jebel Raymah; Ray	P. hamadryas	kopp-2014-outofafrica; wildman-2004-hamadryas; zinner-2011-voyagers	
+YE.jebel-sabir	site	Jebel Sabir		Yemen	13.58333	44.2	point	kopp-2014-outofafrica Table 1	Sab	P. hamadryas	kopp-2014-outofafrica	
+YE.sana-a	site	Sana'a		Yemen	15.38333	44.25	minute	wildman-2004-hamadryas Table 1		P. hamadryas	wildman-2004-hamadryas	
+YE.taiz	site	Taiz		Yemen	13.58333	44.03333	minute	wildman-2004-hamadryas Table 1		P. hamadryas	wildman-2004-hamadryas	
+YE.wadi-mur	site	Wadi Mur		Yemen	15.73333	43.41667	minute	zinner-2011-voyagers Table 7.1	Mur	P. hamadryas	wildman-2004-hamadryas; zinner-2011-voyagers	
+ZA-augrabies.augrabies	site	Augrabies NP	ZA-augrabies	South Africa	-28.59249	20.33492	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA-augrabies.augrabies-2	site	Augrabies National Park	ZA-augrabies	South Africa	-28.547	20.3201	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus/ griseipes	sithaldeen-2015-aridification	
+ZA-blyde.blyde-river-blydepoort	site	Blyde River, Blydepoort	ZA-blyde	South Africa	-24.66667	30.78049	point	zinner-2009-phylogeography Additional file 1	Bly; Blyde River, blydepoort	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-blyde.blyde-river-canyon	site	Blyde River Canyon	ZA-blyde	South Africa	-24.8612	30.8465	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA-cape-peninsula.cape	site	Cape Nature Reserve	ZA-cape-peninsula	South Africa	-34.26214	18.46647	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA-cape-peninsula.table-mountain	site	Table Mountain National Park	ZA-cape-peninsula	South Africa	-34.1576	18.4071	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA-dehoop.dehoop	site	DeHoop Nature Reserve	ZA-dehoop	South Africa	-34.45621	20.40658	point	zinner-2009-phylogeography Additional file 1	DeHoop; DeHoop NR; DeHoop Nature Res; Hop	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZA-giants-castle.giants-castle	site	Giant’s Castle GR	ZA-giants-castle	South Africa	-29.33333	29.48333	point	zinner-2009-phylogeography Additional file 1	Dra; Giant's Castle Game Res	P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-goegap.goegap-nature-res	site	Goegap Nature Res	ZA-goegap	South Africa	-29.69944	18.03222	point	zinner-2009-phylogeography Additional file 1	Goe; Goegap NR; Goegap Nature Reserve	P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-imfolozi.hluhluwe-imfolozi	site	Hluhluwe-Imfolozi National Park	ZA-imfolozi	South Africa	-28.0087	32.2694	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus/ griseipes	sithaldeen-2015-aridification	
+ZA-imfolozi.imfolozi	site	Imfolozi Game Reserve	ZA-imfolozi	South Africa	-28.25039	31.99415	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA-ithala.ithala-game-res	site	Ithala Game Res	ZA-ithala	South Africa	-27.53333	31.26667	point	zinner-2009-phylogeography Additional file 1	Ita; Ithala; Ithala GR	P. ursinus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-kruger.krueger-shingwedzi	site	Krueger NP, Shingwedzi	ZA-kruger	South Africa	-23.10558	31.43626	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA-kruger.kruger	site	Kruger National Park	ZA-kruger	South Africa	-24.4861	31.6383	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA-loskop.loskop-nature-res	site	Loskop Nature Res	ZA-loskop	South Africa	-25.42147	29.28162	point	zinner-2009-phylogeography Additional file 1	Los; Loskop; Loskop NR; Loskop Nature Reserve	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA-mountain-zebra.mountain-zebra	site	Mountain Zebra NP	ZA-mountain-zebra	South Africa	-32.21977	25.46962	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA-pilanesberg.pilanesberg-game-res	site	Pilanesberg Game Res	ZA-pilanesberg	South Africa	-25.11111	26.87805	point	zinner-2009-phylogeography Additional file 1	Pil; Pilanesberg; Pilanesberg GR; Pilanesberg Game Reserve	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	
+ZA.10-km-south-of-alldays	site	10-km south of Alldays		South Africa	-22.74352	29.18808	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.4-7-km-east-of-zeerust	site	4.7-km east of Zeerust		South Africa	-25.54228	26.11856	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.beaufort-west	site	Beaufort West		South Africa	-32.28424	22.56587	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.calitzdorp	site	Calitzdorp		South Africa	-34.0243	21.4706	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.die-hel	site	Die Hel		South Africa	-33.3439	21.7157	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.dwarsrivier	site	Dwarsrivier		South Africa	-23.45	29.75	approx	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.elandsbaai	site	Elandsbaai		South Africa	-32.8005	19.4509	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.golden-gate	site	Golden Gate National Park		South Africa	-28.5385	28.9619	point	sithaldeen-2015-aridification S2 Table	Royal Natal Park	P. ursinus griseipes; P. ursinus ursinus/ griseipes	sithaldeen-2015-aridification	
+ZA.kapteinskraal	site	Kapteinskraal		South Africa	-33.11087	22.53848	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.kimberley-barkly-west	site	Kimberley & Barkly West		South Africa	-28.7333	24.7666	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus/ griseipes	sithaldeen-2015-aridification	
+ZA.kosi-bay	site	Kosi Bay		South Africa	-26.9062	32.8673	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA.kuboes	site	Kuboes		South Africa	-28.4411	16.9967	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.lapalala	site	Lapalala Nature Reserve		South Africa	-23.8424	28.2594	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA.limpopo	site	Limpopo		South Africa	-22.2	29.38333	minute	zinner-2011-voyagers Table 7.1	H677; Lim; South Africa (no locality name)	P. ursinus	wildman-2004-hamadryas; zinner-2011-voyagers	
+ZA.little-drakensberg	site	Little Drakensberg		South Africa	-27.77379	29.76228	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.loskop-dam	site	Loskop Dam Nature Reserve		South Africa	-24.4351	28.2108	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus/ griseipes	sithaldeen-2015-aridification	S2 Table coordinates (-24.4351, 28.2108) lie ~150 km NW of Loskop Dam Nature Reserve.
+ZA.melmoth	site	Melmoth		South Africa	-28.47526	31.34871	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.more-west-of-barberton	site	More west of Barberton		South Africa	-25.76748	30.80918	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.mt-currie	site	Mt. Currie		South Africa	-30.47138	29.37773	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.musina	site	Musina		South Africa	-22.3495	30.0398	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA.n10-river-fouche	site	N10, River Fouche		South Africa	-31.8103	24.87745	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.n14-east-of-upington	site	N14, east of Upington		South Africa	-28.02294	22.66512	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.natures-valley	site	Nature’s Valley		South Africa	-33.9493	23.6196	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.naudeberg-pass	site	Naudeberg Pass		South Africa	-31.97382	24.71126	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.nieu-bethesda	site	Nieu Bethesda		South Africa	-31.8664	24.5548	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZA.north-of-grahamstown	site	North of Grahamstown		South Africa	-33.2117	26.62208	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.olifantskop	site	Olifantskop		South Africa	-33.31455	25.95953	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.opmetings-drif	site	Opmetings drif		South Africa	-33.35354	22.5432	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.river-droekloof-5	site	River Droekloof 5		South Africa	-33.27427	22.49936	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.rustenburg	site	Rustenburg		South Africa	-24.9472	27.3173	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZA.south-of-madikwe	site	South of Madikwe		South Africa	-25.01363	26.15111	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.soutrivier-r102	site	Soutrivier, R102		South Africa	-33.9356	23.4993	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZA.vanrhynsdorp	site	Vanrhynsdorp		South Africa	-31.6004	18.7541	point	sithaldeen-2015-aridification S2 Table		P. ursinus ursinus	sithaldeen-2015-aridification	
+ZM-choma.choma	site	Choma	ZM-choma	Zambia	-16.6383	27.0308	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.chunga	site	Chunga	ZM-kafue	Zambia	-15.0446	25.9994	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.dendro-park	site	Dendro Park	ZM-kafue	Zambia	-16.1518	26.0599	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.kafue-middle	site	Kafue NP, Middle	ZM-kafue	Zambia	-15.79781	25.99809	point	zinner-2009-phylogeography Additional file 1	KM1; KfM; middle Kafue NP 1	P. ursinus	zinner-2009-phylogeography; zinner-2011-voyagers	
+ZM-kafue.kafue-middle-new-kalala	site	Kafue NP, Middle New Kalala	ZM-kafue	Zambia	-15.7736	26.01077	point	zinner-2009-phylogeography Additional file 1	Kafue Middle, New Kalala; New Kalala; Nka; middle Kafue NP, New Kalala	P. ursinus; P. ursinus griseipes	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-kafue.kafue-north	site	Kafue NP, North	ZM-kafue	Zambia	-14.96779	26.53577	point	zinner-2009-phylogeography Additional file 1	Kafue NP, north; KfN; North Kafue; North Kafue (Tar road)	P. cynocephalus; P. kindae	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-kafue.kaingu-new-kalala	site	Kaingu, New Kalala	ZM-kafue	Zambia	-15.30998	25.99285	point	keller-2010-southern Table 1	Kai; between Kaingu & New Kalala	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-kafue.malala-camp	site	Malala Camp	ZM-kafue	Zambia	-15.7661	25.8626	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.middle-kafue-2	site	middle Kafue NP 2	ZM-kafue	Zambia	-15.87178	25.97031	point	zinner-2011-voyagers Table 7.1	KM2	P. ursinus	zinner-2011-voyagers	
+ZM-kafue.mokambi-lodge	site	Mokambi Lodge	ZM-kafue	Zambia	-14.98034	25.9948	point	keller-2010-southern Table 1	Mok; North Kafue (Mokambi Lodge)	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-kafue.musa-bridge	site	Musa Bridge	ZM-kafue	Zambia	-15.9081	25.7414	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.mwengwa-rapids	site	Mwengwa Rapids	ZM-kafue	Zambia	-15.3115	25.9449	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.nanzhila-plains	site	Nanzhila Plains	ZM-kafue	Zambia	-16.2337	25.9612	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.ngoma-airstrip	site	Ngoma Airstrip	ZM-kafue	Zambia	-15.9695	25.9376	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.north-kafue-tar-road	site	North Kafue (Tar road)	ZM-kafue	Zambia	-14.95338	25.95236	point	keller-2010-southern Table 1	KN1	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-kafue.north-kafue-tar-road-2	site	North Kafue (Tar road)	ZM-kafue	Zambia	-14.95601	26.06321	point	keller-2010-southern Table 1	KN2	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-kafue.north-kafue-tar-road-3	site	North Kafue (Tar road)	ZM-kafue	Zambia	-14.97154	26.44522	point	keller-2010-southern Table 1	KN3	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-kafue.north-nkala-road	site	North Nkala Road	ZM-kafue	Zambia	-15.9029	25.8895	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kafue.top-musa	site	Top Musa	ZM-kafue	Zambia	-15.9013	25.8133	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-kasanka.kasanka	site	Kasanka NP	ZM-kasanka	Zambia	-12.59059	30.25202	point	zinner-2009-phylogeography Additional file 1	Ka1; Kas; Kasanka NP 1; Kasanka Nat Park 1	P. cynocephalus; P. kindae	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-kasanka.kasanka-2	site	Kasanka NP	ZM-kasanka	Zambia	-12.5786	30.24556	point	keller-2010-southern Table 1	Ka2; Kasanka Nat Park 2	P. kindae	keller-2010-southern; zinner-2015-eastafrica	
+ZM-lochinvar.lochinvar	site	Lochinvar National Park	ZM-lochinvar	Zambia	-15.99982	27.2293	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZM-lower-zambezi.lower-zambezi	site	Lower Zambezi National Park	ZM-lower-zambezi	Zambia	-15.9234	28.9466	point	chiou-2021-kafue Table 1			chiou-2021-kafue	
+ZM-luangwa.between-luambe-mfuwe	site	between Luambe, Mfuwe	ZM-luangwa	Zambia	-12.75	32.09203	point	keller-2010-southern Table 1	LS2; between Luambe & Mfuwe	P. cynocephalus	keller-2010-southern; zinner-2015-eastafrica	
+ZM-luangwa.between-luambe-mfuwe-2	site	between Luambe, Mfuwe	ZM-luangwa	Zambia	-12.66336	32.1249	point	keller-2010-southern Table 1	LS1; between Luambe & Mfuwe	P. cynocephalus	keller-2010-southern; zinner-2015-eastafrica	
+ZM-luangwa.between-luambe-mfuwe-3	site	between Luambe, Mfuwe	ZM-luangwa	Zambia	-12.88562	32.01766	point	keller-2010-southern Table 1	LS3; between Luambe & Mfuwe	P. cynocephalus	keller-2010-southern; zinner-2015-eastafrica	
+ZM-luangwa.chifunde	site	Chifunde	ZM-luangwa	Zambia	-11.86058	32.43356	point	keller-2010-southern Table 1	Chf; Chifunde (North Luangwa)	P. cynocephalus	keller-2010-southern; zinner-2015-eastafrica	
+ZM-luangwa.luambe	site	Luambe NP	ZM-luangwa	Zambia	-12.4578	32.1455	point	zinner-2009-phylogeography Additional file 1	Lua; Luambe Nat. Park	P. cynocephalus	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-luangwa.mfuwe-flatdogs	site	Mfuwe (Flatdogs)	ZM-luangwa	Zambia	-13.10128	31.77836	point	keller-2010-southern Table 1	Mfu	P. cynocephalus	keller-2010-southern; zinner-2015-eastafrica	
+ZM-luangwa.south-luangwa	site	South Luangwa NP	ZM-luangwa	Zambia	-13.2684	31.63793	point	zinner-2009-phylogeography Additional file 1	LuS; South Luangwa Nat. Park; South Luangwa National Park	P. cynocephalus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM-mosi-oa-tunya.mosi-oa-tunya	site	Mosi-oa-Tunya	ZM-mosi-oa-tunya	Zambia	-17.88396	25.8393	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZM-shiwa.shiwa-n-gandu	site	Shiwa N`gandu	ZM-shiwa	Zambia	-11.19677	31.73892	point	zinner-2009-phylogeography Additional file 1	Shi; Shiwa N` gandu	P. cynocephalus; P. kindae	keller-2010-southern; zinner-2009-phylogeography; zinner-2011-voyagers; zinner-2015-eastafrica	
+ZM.bridge-camp	site	Bridge Camp		Zambia	-15.0053	30.21516	point	keller-2010-southern Table 1	Bri; Lower Zambezi (Bridge Camp)	P. ursinus; P. ursinus griseipes	keller-2010-southern; zinner-2015-eastafrica	
+ZM.choma	site	Choma		Zambia	-17.8535	25.8553	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	S2 Table coordinates (-17.8535, 25.8553) lie ~150 km SW of Choma town (near Livingstone), not at Choma.
+ZM.great-east	site	Great East		Zambia	-14.96487	30.0614	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZM.great-east-2	site	Great East		Zambia	-15.06252	29.73634	point	keller-2010-southern Table 1		P. ursinus	keller-2010-southern	
+ZM.kalambo-falls-south-lake-tanganyika	site	Kalambo Falls, south Lake Tanganyika		Zambia	-8.59283	31.2365	point	zinner-2015-eastafrica Appendix 2	Tgy	P. kindae	zinner-2015-eastafrica	
+ZW-bindura.bindura	site	Bindura	ZW-bindura	Zimbabwe	-17.21172	31.39892	point	zinner-2011-voyagers Table 7.1	Bin	P. ursinus	keller-2010-southern; zinner-2011-voyagers	
+ZW.chizarira	site	Chizarira		Zimbabwe	-17.7833	27.8833	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZW.matobo-hills	site	Matobo Hills		Zimbabwe	-20.4088	28.4778	point	sithaldeen-2015-aridification S2 Table		P. ursinus griseipes	sithaldeen-2015-aridification	
+ZW.nyanga	site	Nyanga		Zimbabwe	-19.05781	32.81283	point	zinner-2009-phylogeography Additional file 1	Nya	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2009-phylogeography; zinner-2011-voyagers	The Nyanga (Nya) coordinates (-19.05781, 32.81283) lie 7 km from the Vumba Mountains and ~95 km south of Nyanga NP, while the Vumba (Vum) coordinates lie between Vumba and Nyanga; the two labels may be swapped. Same values in keller-2010, kopp-2014, zinner-2011.
+ZW.vumba	site	Vumba		Zimbabwe	-18.52769	32.66133	point	zinner-2011-voyagers Table 7.1	Vum	P. ursinus	keller-2010-southern; kopp-2014-social-mtdna; zinner-2011-voyagers	See Nyanga (Nya): Vumba (Vum) coordinates (-18.52769, 32.66133) lie 62 km north of the Vumba Mountains; labels Nya/Vum may be swapped.

@@ -4,6 +4,7 @@
 - **DOI:** 10.1111/j.1365-294X.2004.02288.x
 - **Species:** P. hamadryas (Saudi Arabia, Eritrea); Eritrean P. anubis sequences for comparison.
 - **Population / site:** Four Saudi Arabian populations: Abha (n = 72), Baha (14), Taif (15) and Al-Akhal (6), 107 animals in total. Compared with published Eritrean hamadryas and anubis sequences (Hapke et al. 2001).
+- **Sites:** `SA-abha`, `SA-al-akhal`, `SA-baha`, `SA-taif`
 - **Data:**
   - mtDNA HVI: 279 bp in all Saudi animals and 442 bp in 10.
   - A 168-bp overlap with the Eritrean data.

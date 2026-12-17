@@ -7,6 +7,7 @@
   - Papio: P. cynocephalus, including P. c. kindae, from 7 localities (Ruaha, Mikumi, Mahale, Kasanka, Chamafumba, North and South Luangwa); one each of P. papio, P. anubis (Kenya), P. hamadryas (Ethiopia) and P. ursinus (South Africa).
   - Outgroup papionins: Lophocebus, Theropithecus, Cercocebus, Mandrillus.
 - **Population / site:** Wild P. cynocephalus sampled from faeces in Tanzania and Zambia. The other taxa came from captive blood or GenBank.
+- **Sites:** none (no field locality)
 - **Data:** Concatenated COI + COII mtDNA, 1342 bp (339 variable sites, 218 parsimony-informative). Long-template PCR was used to avoid numts.
 - **Methods:** Parsimony, ML and Bayesian trees; Shimodaira–Hasegawa tests of alternative placements; MultiDivTime dating calibrated with a Papio–Theropithecus split at 4–6 Ma.
 - **Main findings:**

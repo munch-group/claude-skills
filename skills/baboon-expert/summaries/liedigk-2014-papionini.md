@@ -6,6 +6,7 @@
   - Papionini: Papio (several haplogroups), Theropithecus, Lophocebus, Mandrillus, Cercocebus, and all seven Macaca species groups. Rungwecebus is not included.
   - Outgroups: other cercopithecids and hominoids.
 - **Population / site:** Mostly zoo and lab animals for the new macaque sequences. The Papio mitogenomes come from GenBank, mostly zinner-2013-mitogenomes.
+- **Sites:** none (no field locality)
 - **Data:**
   - 8 new macaque mitogenomes (blood or tissue) combined with GenBank sequences: 33 papionins, 38 sequences in total.
   - Alignment of 15,685 bp after filtering, with 6,986 informative sites.

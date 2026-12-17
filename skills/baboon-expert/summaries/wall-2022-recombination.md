@@ -4,6 +4,7 @@
 - **DOI:** 10.1093/gbe/evac040
 - **Species:** P. anubis (captive).
 - **Population / site:** SNPRC colony, San Antonio: two pedigrees with large sibships (20 paternal + 17 maternal meioses), plus 36 unrelated olive baboons for LD.
+- **Sites:** `US-snprc`
 - **Data:** High-coverage WGS mapped to Panubis1.0 (batra-2020-assembly).
 - **Methods:**
   - Crossover (CO) and noncrossover (NCO) detection from transmissions in the pedigrees.

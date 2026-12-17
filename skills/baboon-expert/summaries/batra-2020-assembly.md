@@ -4,6 +4,7 @@
 - **DOI:** 10.1093/gigascience/giaa134
 - **Species:** Papio anubis.
 - **Population / site:** One animal (ID 15944) from the SNPRC pedigreed colony, San Antonio. For validation: a sequenced pedigree (sire 10173 with 9 offspring) and 24 unrelated olive baboons from the same colony.
+- **Sites:** `US-snprc`
 - **Data:** 10x Genomics linked reads (~60×), Oxford Nanopore long reads (~15×), Illumina PE150 (~60×), Hi-C (~15×, Phase Genomics), Bionano optical maps.
 - **Methods:** Supernova assembly of the linked reads, split into contigs. Then scaffolding and gap closing with Nanopore reads (LR_Scaf, LR_Gapcloser), Pilon polishing, Hi-C scaffolding (3d-dna) with manual correction in Juicebox, and BUSCO. Panu_3.0 errors were checked against Bionano maps, pedigree crossovers (≥3 crossovers at a breakpoint among 18 meioses taken as evidence of misassembly) and LDhelmet recombination maps (synteny break flagged if total ρ > 500 and ρ/bp > 0.2 near the breakpoint).
 - **Main findings:**

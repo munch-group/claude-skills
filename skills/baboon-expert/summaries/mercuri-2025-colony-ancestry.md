@@ -8,6 +8,7 @@
   - 1972 breeding programme of 250 females, then classified as P. cynocephalus. P. papio and P. anubis were also present in 1974.
   - 1979 programme: 427 animals including 247 imported from Kenya, 87% recorded as anubis.
   - Today ~1,000 pedigreed animals.
+- **Sites:** `US-snprc`
 - **Data:**
   - WGS of 881 colony animals (kendall-2024-colony-ancestry), including the 33 high-coverage founders of robinson-2019-colony.
   - 812 assembled mitogenomes.

@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajp.22415
 - **Species:** P. papio.
 - **Population / site:** Niokolo-Koba National Park, SE Senegal. The Simenti community (>350 animals; CRP Simenti) and four other localities: Gué Damantan (3 km), Camp du Lion (6 km), Lingue Kountou (23 km) and Niokolo (62 km).
+- **Sites:** `SN-niokolo-koba` (5 sites) — 5 sampling sites in all: `scripts/geo.py paper kopp-2015-guinea-dispersal`
 - **Data:**
   - 673 faecal samples collected in 2009 (452 from Simenti).
   - 165 distinct individuals (97 males, 68 females) genotyped at 14 autosomal microsatellites (15 screened).

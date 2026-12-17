@@ -4,6 +4,7 @@
 - **DOI:** 10.1023/A:1026367307470
 - **Species:** Theropithecus gelada × Papio hamadryas hamadryas. A P. h. anubis male was present in the same enclosure.
 - **Population / site:** Captive group at Bihere Tsige Park, Addis Ababa, Ethiopia (studied in the mid-1990s; observations into February 1997).
+- **Sites:** `ET-addis`
 - **Data:**
   - Description of a hamadryas female's F1 offspring sired by a gelada male. The authors' Fig. 7 plots testis volume against body weight.
   - Morphology: external, cranial, dental and postcranial.

@@ -1,0 +1,579 @@
+{
+ "Amboseli National Park|Kenya": {
+  "qid": "Q458423",
+  "label": "Amboseli National Park",
+  "description": "Game reserve park in Kajiado South Constituency, Kenya",
+  "lat": -2.65,
+  "lon": 37.25
+ },
+ "Maasai Mara National Reserve|Kenya": null,
+ "Aberdare Range|Kenya": {
+  "qid": "Q319371",
+  "label": "Aberdare Range",
+  "description": "mountain range in Kenya",
+  "lat": -0.41667,
+  "lon": 36.63333
+ },
+ "Gilgil|Kenya": {
+  "qid": "Q3499651",
+  "label": "Gilgil",
+  "description": "A town in Nakuru County, Kenya.",
+  "lat": -0.49889,
+  "lon": 36.32694
+ },
+ "Laikipia County|Kenya": {
+  "qid": "Q1800699",
+  "label": "Laikipia County",
+  "description": "county in Kenya",
+  "lat": 0.08333,
+  "lon": 36.66667
+ },
+ "Diani Beach|Kenya": {
+  "qid": "Q1209035",
+  "label": "Diani Beach",
+  "description": "beach on the Indian Ocean coast of Kenya",
+  "lat": -4.32222,
+  "lon": 39.575
+ },
+ "Darajani|Kenya": {
+  "qid": "Q5222053",
+  "label": "Darajani",
+  "description": "town in Kenya",
+  "lat": -2.58333,
+  "lon": 38.11667
+ },
+ "Kibwezi|Kenya": {
+  "qid": "Q11228563",
+  "label": "Kibwezi",
+  "description": "village in Kenya",
+  "lat": -2.42,
+  "lon": 37.97
+ },
+ "Archers Post|Kenya": {
+  "qid": "Q4785992",
+  "label": "Archers Post",
+  "description": "place in Samburu County, Kenya",
+  "lat": 0.65,
+  "lon": 37.68
+ },
+ "Mikumi National Park|Tanzania": {
+  "qid": "Q1124728",
+  "label": "Mikumi National Park",
+  "description": "national park in Tanzania",
+  "lat": -7.35,
+  "lon": 37.15
+ },
+ "Serengeti National Park|Tanzania": {
+  "qid": "Q11812902",
+  "label": "Serengeti National Park",
+  "description": "national park in Tanzania",
+  "lat": -2.4,
+  "lon": 34.6
+ },
+ "Ngorongoro Conservation Area|Tanzania": {
+  "qid": "Q1217726",
+  "label": "Ngorongoro Conservation Area",
+  "description": "World Heritage Site",
+  "lat": -3.21,
+  "lon": 35.46
+ },
+ "Lake Manyara National Park|Tanzania": {
+  "qid": "Q607533",
+  "label": "Lake Manyara National Park",
+  "description": "national park in Tanzania",
+  "lat": -3.5,
+  "lon": 35.83333
+ },
+ "Tarangire National Park|Tanzania": {
+  "qid": "Q1432744",
+  "label": "Tarangire National Park",
+  "description": "national park in Tanzania",
+  "lat": -4,
+  "lon": 35.97861
+ },
+ "Arusha National Park|Tanzania": {
+  "qid": "Q716801",
+  "label": "Arusha National Park",
+  "description": "national park in Tanzania",
+  "lat": -3.25,
+  "lon": 36.83333
+ },
+ "Gombe Stream National Park|Tanzania": {
+  "qid": "Q856665",
+  "label": "Gombe National Park",
+  "description": "national park in Tanzania",
+  "lat": -4.66667,
+  "lon": 29.63333
+ },
+ "Mahale Mountains National Park|Tanzania": {
+  "qid": "Q1478367",
+  "label": "Mahale Mountains National Park",
+  "description": "national park in Tanzania",
+  "lat": -6.26667,
+  "lon": 29.93333
+ },
+ "Katavi National Park|Tanzania": {
+  "qid": "Q1422525",
+  "label": "Katavi National Park",
+  "description": "national park in Tanzania",
+  "lat": -6.91667,
+  "lon": 31.33333
+ },
+ "Issa Valley|Tanzania": null,
+ "Ruaha National Park|Tanzania": {
+  "qid": "Q656363",
+  "label": "Ruaha National Park",
+  "description": "national park in Tanzania",
+  "lat": -7.53111,
+  "lon": 34.63694
+ },
+ "Selous Game Reserve|Tanzania": {
+  "qid": "Q2268839",
+  "label": "Selous Game Reserve",
+  "description": "game reserve and World Heritage Site in Tanzania",
+  "lat": -9,
+  "lon": 37.4
+ },
+ "Udzungwa Mountains National Park|Tanzania": {
+  "qid": "Q1294175",
+  "label": "Udzungwa Mountains National Park",
+  "description": "national park",
+  "lat": -7.8,
+  "lon": 36.68333
+ },
+ "Ndundulu Forest|Tanzania": null,
+ "Mount Rungwe|Tanzania": {
+  "qid": "Q546537",
+  "label": "Mount Rungwe",
+  "description": "mountain in Tanzania",
+  "lat": -9.135,
+  "lon": 33.66806
+ },
+ "Lake Rukwa|Tanzania": {
+  "qid": "Q1143935",
+  "label": "Lake Rukwa",
+  "description": "lake in Songwe, Katavi and Rukwa Regions, Tanzania",
+  "lat": -8,
+  "lon": 32.35
+ },
+ "Kibale National Park|Uganda": {
+  "qid": "Q1740785",
+  "label": "Kibale National Park",
+  "description": "national park in Uganda",
+  "lat": 0.43333,
+  "lon": 30.38333
+ },
+ "Awash National Park|Ethiopia": {
+  "qid": "Q791635",
+  "label": "Awash National Park",
+  "description": "national park in Ethiopia",
+  "lat": 9,
+  "lon": 40
+ },
+ "Filwoha|Ethiopia": null,
+ "Bale Mountains National Park|Ethiopia": {
+  "qid": "Q804881",
+  "label": "Bale Mountains National Park",
+  "description": "national park in Ethiopia",
+  "lat": 6.66667,
+  "lon": 39.6667
+ },
+ "Menagesha Suba Forest|Ethiopia": null,
+ "Erer Gota|Ethiopia": {
+  "qid": "Q1350024",
+  "label": "Erer",
+  "description": "town in central Ethiopia",
+  "lat": 9.56667,
+  "lon": 41.3833
+ },
+ "Bonga|Ethiopia": {
+  "qid": "Q977149",
+  "label": "Bonga",
+  "description": "town in Ethiopia",
+  "lat": 7.28333,
+  "lon": 36.23333
+ },
+ "Gog|Ethiopia": null,
+ "Addis Ababa|Ethiopia": {
+  "qid": "Q3624",
+  "label": "Addis Ababa",
+  "description": "capital city of Ethiopia",
+  "lat": 9.03583,
+  "lon": 38.7525
+ },
+ "Gash-Barka Region|Eritrea": {
+  "qid": "Q873012",
+  "label": "Gash-Barka Region",
+  "description": "region of Eritrea",
+  "lat": 15.25,
+  "lon": 37.5
+ },
+ "Kafue National Park|Zambia": {
+  "qid": "Q1721097",
+  "label": "Kafue National Park",
+  "description": "national park in Zambia",
+  "lat": -15.28,
+  "lon": 25.7
+ },
+ "Kasanka National Park|Zambia": {
+  "qid": "Q1734819",
+  "label": "Kasanka National Park",
+  "description": "national Park in Zambia’s Central Province",
+  "lat": -12.5,
+  "lon": 30.5
+ },
+ "South Luangwa National Park|Zambia": {
+  "qid": "Q1973215",
+  "label": "South Luangwa National Park",
+  "description": "national park in Zambia",
+  "lat": -13,
+  "lon": 31.5
+ },
+ "Lower Zambezi National Park|Zambia": {
+  "qid": "Q503518",
+  "label": "Lower Zambezi National Park",
+  "description": "national park of Zambia",
+  "lat": -15.75,
+  "lon": 29.33333
+ },
+ "Lochinvar National Park|Zambia": {
+  "qid": "Q503514",
+  "label": "Lochinvar National Park",
+  "description": "national park of Zambia",
+  "lat": -15.66667,
+  "lon": 27.25
+ },
+ "Mosi-oa-Tunya National Park|Zambia": null,
+ "Shiwa Ng'andu|Zambia": null,
+ "Choma|Zambia": {
+  "qid": "Q1076003",
+  "label": "Choma",
+  "description": "human settlement in Zambia",
+  "lat": -16.81667,
+  "lon": 26.975
+ },
+ "Gorongosa National Park|Mozambique": null,
+ "Catapu|Mozambique": null,
+ "Liwonde National Park|Malawi": {
+  "qid": "Q2739189",
+  "label": "Liwonde National Park",
+  "description": "national park in Malawi",
+  "lat": -14.83333,
+  "lon": 35.33333
+ },
+ "Mulanje Massif|Malawi": {
+  "qid": "Q1510436",
+  "label": "Mulanje Massif",
+  "description": "mountain in Malawi",
+  "lat": -15.9,
+  "lon": 35.65
+ },
+ "Michiru Mountain|Malawi": {
+  "qid": "Q16895079",
+  "label": "Michiru Mountain",
+  "description": "mountain in Malawi",
+  "lat": -15.75,
+  "lon": 34.9667
+ },
+ "Nkhotakota Wildlife Reserve|Malawi": {
+  "qid": "Q11302185",
+  "label": "Nkhotakota Wildlife Reserve",
+  "description": "wildlife reserve in Central Region, Malawi",
+  "lat": -12,
+  "lon": 34.01667
+ },
+ "Senga Hills|Malawi": null,
+ "Kruger National Park|South Africa": {
+  "qid": "Q24451",
+  "label": "Kruger National Park",
+  "description": "national park in South Africa",
+  "lat": -24.01139,
+  "lon": 31.48528
+ },
+ "Blyde River Canyon|South Africa": {
+  "qid": "Q886892",
+  "label": "Blyde River Canyon",
+  "description": "South Africa",
+  "lat": -24.56389,
+  "lon": 30.8075
+ },
+ "De Hoop Nature Reserve|South Africa": {
+  "qid": "Q1180030",
+  "label": "De Hoop Nature Reserve",
+  "description": "nature reserve in the Western Cape, South Africa",
+  "lat": -34.4342,
+  "lon": 20.5478
+ },
+ "Pilanesberg National Park|South Africa": {
+  "qid": "Q1424093",
+  "label": "Pilanesberg National Park",
+  "description": "Wildlife reserve in an extinct volcano in the North West Province, South Africa",
+  "lat": -25.2611,
+  "lon": 27.1008
+ },
+ "Loskop Dam Nature Reserve|South Africa": {
+  "qid": "Q15242910",
+  "label": "Loskop Dam Nature Reserve",
+  "description": "nature reserve in South Africa",
+  "lat": -25.42361,
+  "lon": 29.29833
+ },
+ "Giant's Castle Game Reserve|South Africa": {
+  "qid": "Q31917143",
+  "label": "Giant's Castle Game Reserve",
+  "description": "",
+  "lat": -29.20028,
+  "lon": 29.5275
+ },
+ "Goegap Nature Reserve|South Africa": {
+  "qid": "Q1534032",
+  "label": "Goegap Nature Reserve",
+  "description": "nature reserve in Northern Cape, South Africa",
+  "lat": -29.68333,
+  "lon": 18
+ },
+ "Ithala Game Reserve|South Africa": {
+  "qid": "Q1381580",
+  "label": "Ithala Game Reserve",
+  "description": "game reserve in KwaZulu-Natal, South Africa",
+  "lat": -27.5159,
+  "lon": 31.3313
+ },
+ "Table Mountain National Park|South Africa": {
+  "qid": "Q1818952",
+  "label": "Table Mountain National Park",
+  "description": "national park on Cape Peninsula, South Africa, which protects the natural environment of the Table Mountain Chain",
+  "lat": -34.15,
+  "lon": 18.37778
+ },
+ "Mountain Zebra National Park|South Africa": {
+  "qid": "Q206508",
+  "label": "Mountain Zebra National Park",
+  "description": "national park of South Africa",
+  "lat": -32.25318,
+  "lon": 25.45297
+ },
+ "Augrabies Falls National Park|South Africa": {
+  "qid": "Q760459",
+  "label": "Augrabies Falls National Park",
+  "description": "national park in the Northern Cape, South Africa",
+  "lat": -28.59111,
+  "lon": 20.33833
+ },
+ "Hluhluwe–Imfolozi Park|South Africa": {
+  "qid": "Q129867",
+  "label": "Hluhluwe–iMfolozi Park",
+  "description": "game reserve in KwaZulu-Natal, South Africa",
+  "lat": -28.24861,
+  "lon": 31.98926
+ },
+ "Ha Makotoko|Lesotho": null,
+ "Tsaobis Leopard Nature Park|Namibia": null,
+ "Waterberg Plateau Park|Namibia": {
+  "qid": "Q1691293",
+  "label": "Waterberg Plateau Park",
+  "description": "National Park of Namibia",
+  "lat": -20.41667,
+  "lon": 17.21667
+ },
+ "Spreetshoogte Pass|Namibia": {
+  "qid": "Q7580315",
+  "label": "Spreetshoogte Pass",
+  "description": "mountain pass in Namibia",
+  "lat": -23.65774,
+  "lon": 16.18588
+ },
+ "Hakos|Namibia": null,
+ "Moremi Game Reserve|Botswana": {
+  "qid": "Q353112",
+  "label": "Moremi Game Reserve",
+  "description": "game reserve",
+  "lat": -19.16667,
+  "lon": 23.16667
+ },
+ "Nyanga National Park|Zimbabwe": {
+  "qid": "Q478677",
+  "label": "Nyanga National Park",
+  "description": "national park",
+  "lat": -18.21667,
+  "lon": 32.75
+ },
+ "Vumba Mountains|Zimbabwe": {
+  "qid": "Q31541083",
+  "label": "Vumba Mountains",
+  "description": "",
+  "lat": -19.08333,
+  "lon": 32.75
+ },
+ "Bindura|Zimbabwe": {
+  "qid": "Q863727",
+  "label": "Bindura",
+  "description": "city in Zimbabwe",
+  "lat": -17.3,
+  "lon": 31.33333
+ },
+ "Serra da Leba|Angola": {
+  "qid": "Q5481535",
+  "label": "Serra da Leba",
+  "description": "mountain in Angola",
+  "lat": -15.07108,
+  "lon": 13.24864
+ },
+ "Niokolo-Koba National Park|Senegal": {
+  "qid": "Q679891",
+  "label": "Niokolo-Koba National Park",
+  "description": "national park of Senegal and UNESCO World Heritage Site",
+  "lat": 13.07417,
+  "lon": -12.72222
+ },
+ "Kédougou|Senegal": {
+  "qid": "Q586498",
+  "label": "Kédougou",
+  "description": "commune of Senegal",
+  "lat": 12.55558,
+  "lon": -12.18075
+ },
+ "Upper Niger National Park|Guinea": {
+  "qid": "Q2944459",
+  "label": "National Park of Upper Niger",
+  "description": "protected area in Guinea Conakri",
+  "lat": 10.5,
+  "lon": -10.2
+ },
+ "Cantanhez National Park|Guinea-Bissau": null,
+ "Lagoas de Cufada Natural Park|Guinea-Bissau": null,
+ "Boé National Park|Guinea-Bissau": null,
+ "Comoé National Park|Côte d'Ivoire": {
+  "qid": "Q501344",
+  "label": "Comoé National Park",
+  "description": "protected areas of Côte d'Ivoire",
+  "lat": 9.16361,
+  "lon": -3.7725
+ },
+ "Gashaka Gumti National Park|Nigeria": {
+  "qid": "Q108921089",
+  "label": "Gashaka-Gumti National Park",
+  "description": "National Park",
+  "lat": 7.54242,
+  "lon": 11.61583
+ },
+ "Bukavu|DR Congo": {
+  "qid": "Q222279",
+  "label": "Bukavu",
+  "description": "provincial capital and city in South Kivu, DR Congo",
+  "lat": -2.5,
+  "lon": 28.86667
+ },
+ "Abha|Saudi Arabia": {
+  "qid": "Q190948",
+  "label": "Abha",
+  "description": "city in Saudi Arabia",
+  "lat": 18.21667,
+  "lon": 42.5
+ },
+ "Al Bahah|Saudi Arabia": {
+  "qid": "Q27176",
+  "label": "Al Bahah",
+  "description": "city in Saudi Arabia",
+  "lat": 20.01288,
+  "lon": 41.46767
+ },
+ "Taif|Saudi Arabia": {
+  "qid": "Q182640",
+  "label": "Ta'if",
+  "description": "city in Saudi Arabia",
+  "lat": 21.26667,
+  "lon": 40.41667
+ },
+ "Jabal Bura|Yemen": {
+  "qid": "Q12241377",
+  "label": "Jabal Bura",
+  "description": "nature reserve in Yemen",
+  "lat": 14.917,
+  "lon": 43.417
+ },
+ "Shabelle River|Somalia": null,
+ "Wadi el-Qurud|Egypt": null,
+ "Southwest National Primate Research Center|United States": null,
+ "Washington National Primate Research Center|United States": null,
+ "Aïr Mountains|Niger": {
+  "qid": "Q170383",
+  "label": "Aïr Mountains",
+  "description": "mountain range in Niger",
+  "lat": 18.28001,
+  "lon": 8.0
+ },
+ "Tibesti Mountains|Chad": {
+  "qid": "Q309104",
+  "label": "Tibesti Mountains",
+  "description": "mountain range in the Sahara desert of Africa",
+  "lat": 20.78084,
+  "lon": 18.04983
+ },
+ "Maasai Mara|Kenya": {
+  "qid": "Q207724",
+  "label": "Masai Mara",
+  "description": "National Reserve in Narok County, Kenya",
+  "lat": -1.49,
+  "lon": 35.14
+ },
+ "Menagesha|Ethiopia": null,
+ "Mosi-oa-Tunya|Zambia": {
+  "qid": "Q43278",
+  "label": "Victoria Falls",
+  "description": "waterfall on the Zambezi River in Zambia and Zimbabwe",
+  "lat": -17.92478,
+  "lon": 25.85806
+ },
+ "Shiwa Ngandu|Zambia": {
+  "qid": "Q7499441",
+  "label": "Shiwa Ngandu",
+  "description": "English-style country house and estate in Zambia",
+  "lat": -11.2,
+  "lon": 31.73333
+ },
+ "Gorongosa|Mozambique": {
+  "qid": "Q14216746",
+  "label": "Gorongosa",
+  "description": "Town in Mozambique",
+  "lat": -18.68333,
+  "lon": 34.06667
+ },
+ "Tsaobis|Namibia": {
+  "qid": "Q35381405",
+  "label": "Tsaobis",
+  "description": "",
+  "lat": -22.43333,
+  "lon": 15.68333
+ },
+ "Cantanhez|Guinea-Bissau": {
+  "qid": "Q5033548",
+  "label": "Cantanhez Forest National Park",
+  "description": "protected area in Guinea-Bissau",
+  "lat": 11.26461,
+  "lon": -15.0293
+ },
+ "Cufada|Guinea-Bissau": null,
+ "Boé|Guinea-Bissau": null,
+ "Shebelle River|Somalia": {
+  "qid": "Q141915",
+  "label": "Shebelle River",
+  "description": "river in the Horn of Africa",
+  "lat": -0.0326,
+  "lon": 42.6041
+ },
+ "Theban Necropolis|Egypt": {
+  "qid": "Q29223",
+  "label": "Theban Necropolis",
+  "description": "area in Egypt, west of the Nile near Thebes",
+  "lat": 25.73333,
+  "lon": 32.6
+ },
+ "Texas Biomedical Research Institute|United States": {
+  "qid": "Q3985377",
+  "label": "Texas Biomedical Research Institute",
+  "description": "Medical research institute in San Antonio",
+  "lat": 29.4367,
+  "lon": -98.6372
+ }
+}

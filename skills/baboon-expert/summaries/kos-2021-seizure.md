@@ -4,6 +4,7 @@
 - **DOI:** 10.3389/fgene.2021.714282
 - **Species:** P. anubis and olive × yellow hybrids (captive).
 - **Population / site:** SNPRC pedigreed colony, San Antonio. The same WGS archive as kendall-2024-colony-ancestry and robinson-2019-colony (BioProject PRJNA433868).
+- **Sites:** `US-snprc`
 - **Data:**
   - Veterinary records for 1,528 baboons: 3,389 seizure events in 1,098 animals.
   - Archived WGS (791 SRA runs, 788 animals downloaded). 90 animals had clinical histories, and 53 of them had scalp EEG.

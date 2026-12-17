@@ -25,6 +25,16 @@ question rather than filling in from memory.
 - TODO **Glossary.** Species, subspecies, populations, study sites and
   synonyms (references/glossary.md).
 
+## Localities, names and distances
+
+Study sites appear under many names and codes (Chunga = Kafue NP HQ;
+Kib1 in one paper is Kb2 in another; "Segera" is two places). Before
+saying two papers sampled the same or different populations, or giving
+any distance, resolve the names with `scripts/geo.py` and read
+[references/localities.md](references/localities.md) (usage, precision
+classes, known name traps and coordinate errors). Every summary has a
+`Sites:` line with locality ids. Never estimate distances from memory.
+
 ## Paper summaries
 
 One structured summary per paper in `summaries/`, named
@@ -35,3 +45,5 @@ user's own structured summaries go here, never full texts.
 
 - TODO references/overview.md: genus overview.
 - TODO references/glossary.md: species and population glossary.
+- references/localities.md, localities.tsv, locality-mentions.tsv:
+  gazetteer of study localities (done; see above).

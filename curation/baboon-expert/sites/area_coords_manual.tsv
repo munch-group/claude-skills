@@ -1,0 +1,7 @@
+id	lat	lon	precision	source
+ET-gog	7.57754	34.50256	area	OpenStreetMap node 1150961735 (Gog, Gambela)
+LS-ha-makotoko	-29.36230	27.62847	area	OpenStreetMap node 6571030638 (Ha Makotoko, Maseru District; western Lesotho as in mathieson-2020-ancient)
+GW-cufada	11.690603	-15.044428	centroid	midpoint of study-area limits in ferreira-da-silva-2018-guinea
+GW-boe	12.016327	-13.934427	centroid	midpoint of study-area limits in ferreira-da-silva-2018-guinea
+MZ-gorongosa	-18.97727	34.35140	area	Chitengo, park headquarters (santander-2022-gorongosa); Wikidata "Gorongosa" is the town ~40 km away
+SO-webi-shebelli	2.42083	45.43333	centroid	museum specimen locality (zinner-2009-phylogeography); Wikidata point is the river centre

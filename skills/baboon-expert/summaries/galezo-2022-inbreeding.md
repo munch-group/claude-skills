@@ -6,6 +6,7 @@
 - **Population / site:** Amboseli, Kenya, using census, behaviour and pedigree data from 1971 to 2019.
   - Wild-feeding groups.
   - The semi-provisioned "Lodge group", which fed partly at a tourist-lodge refuse pit and was monitored 1984–1997. Its members were 50% heavier and their male dispersal was reduced.
+- **Sites:** `KE-amboseli`
 - **Data:**
   - Pedigree: 1,624 individuals with known mothers and 652 with known fathers. Maternal lineages go up to 9 generations deep. Paternity was assigned with microsatellites (Cervus); no extra-group paternity has ever been found.
   - Mating: consortships during each female's 5-day fertile window. Main model: 1,700 windows of 178 adult females, with 208 males.

@@ -6,6 +6,7 @@
   - Captive: P. anubis and hybrids (6 SNPRC animals).
   - Wild Zambian baboons: P. kindae × P. cynocephalus, P. ursinus griseipes, and P. kindae × P. ursinus griseipes.
 - **Population / site:** 46 wild baboons in Zambia, faeces collected 2006–2015 from the Luangwa Valley, Lower Zambezi NP, Choma and Kafue NP. Plus 6 SNPRC animals, each with paired blood and faeces.
+- **Sites:** `US-snprc`, `ZM-choma`, `ZM-kafue`, `ZM-lower-zambezi`, `ZM-luangwa`
 - **Data:** ddRADseq libraries from MBD-enriched faecal DNA and from matched blood DNA; Illumina.
 - **Methods:**
   - FecalSeq: an MBD2-Fc fusion protein bound to protein-A magnetic beads captures CpG-methylated vertebrate DNA, leaving bacterial DNA behind.

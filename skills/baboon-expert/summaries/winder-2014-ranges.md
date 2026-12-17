@@ -4,6 +4,7 @@
 - **DOI:** 10.1159/000362545
 - **Species:** P. papio, P. hamadryas (African range only), P. anubis, P. cynocephalus, P. kindae, P. ursinus.
 - **Population / site:** Whole species ranges from IUCN Red List maps (2012), checked against literature maps. Arabian hamadryas excluded because the environmental data were not comparable.
+- **Sites:** none (no field locality)
 - **Data:** GIS layers:
   - Climate: annual mean temperature, rainfall, and temperature and rainfall seasonality.
   - Altitude and terrain roughness.

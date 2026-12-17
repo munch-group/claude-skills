@@ -1,0 +1,93 @@
+id	qid	label	description	lat	lon
+KE-amboseli	Q458423	Amboseli National Park	Game reserve park in Kajiado South Constituency, Kenya	-2.65	37.25
+KE-masai-mara	Q207724	Masai Mara	National Reserve in Narok County, Kenya	-1.49	35.14
+KE-aberdares	Q319371	Aberdare Range	mountain range in Kenya	-0.41667	36.63333
+KE-gilgil	Q3499651	Gilgil	A town in Nakuru County, Kenya.	-0.49889	36.32694
+KE-laikipia	Q1800699	Laikipia County	county in Kenya	0.08333	36.66667
+KE-diani	Q1209035	Diani Beach	beach on the Indian Ocean coast of Kenya	-4.32222	39.575
+KE-darajani	Q5222053	Darajani	town in Kenya	-2.58333	38.11667
+KE-kibwezi	Q11228563	Kibwezi	village in Kenya	-2.42	37.97
+KE-archers-post	Q4785992	Archers Post	place in Samburu County, Kenya	0.65	37.68
+TZ-mikumi	Q1124728	Mikumi National Park	national park in Tanzania	-7.35	37.15
+TZ-serengeti	Q11812902	Serengeti National Park	national park in Tanzania	-2.4	34.6
+TZ-ngorongoro	Q1217726	Ngorongoro Conservation Area	World Heritage Site	-3.21	35.46
+TZ-manyara	Q607533	Lake Manyara National Park	national park in Tanzania	-3.5	35.83333
+TZ-tarangire	Q1432744	Tarangire National Park	national park in Tanzania	-4	35.97861
+TZ-arusha	Q716801	Arusha National Park	national park in Tanzania	-3.25	36.83333
+TZ-gombe	Q856665	Gombe National Park	national park in Tanzania	-4.66667	29.63333
+TZ-mahale	Q1478367	Mahale Mountains National Park	national park in Tanzania	-6.26667	29.93333
+TZ-katavi	Q1422525	Katavi National Park	national park in Tanzania	-6.91667	31.33333
+TZ-issa					
+TZ-ruaha	Q656363	Ruaha National Park	national park in Tanzania	-7.53111	34.63694
+TZ-selous	Q2268839	Selous Game Reserve	game reserve and World Heritage Site in Tanzania	-9	37.4
+TZ-udzungwa	Q1294175	Udzungwa Mountains National Park	national park	-7.8	36.68333
+TZ-ndundulu					
+TZ-rungwe	Q546537	Mount Rungwe	mountain in Tanzania	-9.135	33.66806
+TZ-rukwa	Q1143935	Lake Rukwa	lake in Songwe, Katavi and Rukwa Regions, Tanzania	-8	32.35
+UG-kibale	Q1740785	Kibale National Park	national park in Uganda	0.43333	30.38333
+ET-awash	Q791635	Awash National Park	national park in Ethiopia	9	40
+ET-filoha					
+ET-bale	Q804881	Bale Mountains National Park	national park in Ethiopia	6.66667	39.6667
+ET-managasha					
+ET-erer-gota	Q1350024	Erer	town in central Ethiopia	9.56667	41.3833
+ET-bonga	Q977149	Bonga	town in Ethiopia	7.28333	36.23333
+ET-gog					
+ET-addis	Q3624	Addis Ababa	capital city of Ethiopia	9.03583	38.7525
+ER-gash-barka	Q873012	Gash-Barka Region	region of Eritrea	15.25	37.5
+ZM-kafue	Q1721097	Kafue National Park	national park in Zambia	-15.28	25.7
+ZM-kasanka	Q1734819	Kasanka National Park	national Park in Zambia’s Central Province	-12.5	30.5
+ZM-luangwa	Q1973215	South Luangwa National Park	national park in Zambia	-13	31.5
+ZM-lower-zambezi	Q503518	Lower Zambezi National Park	national park of Zambia	-15.75	29.33333
+ZM-lochinvar	Q503514	Lochinvar National Park	national park of Zambia	-15.66667	27.25
+ZM-mosi-oa-tunya	Q43278	Victoria Falls	waterfall on the Zambezi River in Zambia and Zimbabwe	-17.92478	25.85806
+ZM-shiwa	Q7499441	Shiwa Ngandu	English-style country house and estate in Zambia	-11.2	31.73333
+ZM-choma	Q1076003	Choma	human settlement in Zambia	-16.81667	26.975
+MZ-gorongosa	Q14216746	Gorongosa	Town in Mozambique	-18.68333	34.06667
+MZ-catapu					
+MW-liwonde	Q2739189	Liwonde National Park	national park in Malawi	-14.83333	35.33333
+MW-mulanje	Q1510436	Mulanje Massif	mountain in Malawi	-15.9	35.65
+MW-michiru	Q16895079	Michiru Mountain	mountain in Malawi	-15.75	34.9667
+MW-nkhotakota	Q11302185	Nkhotakota Wildlife Reserve	wildlife reserve in Central Region, Malawi	-12	34.01667
+MW-senga					
+ZA-kruger	Q24451	Kruger National Park	national park in South Africa	-24.01139	31.48528
+ZA-blyde	Q886892	Blyde River Canyon	South Africa	-24.56389	30.8075
+ZA-dehoop	Q1180030	De Hoop Nature Reserve	nature reserve in the Western Cape, South Africa	-34.4342	20.5478
+ZA-pilanesberg	Q1424093	Pilanesberg National Park	Wildlife reserve in an extinct volcano in the North West Province, South Africa	-25.2611	27.1008
+ZA-loskop	Q15242910	Loskop Dam Nature Reserve	nature reserve in South Africa	-25.42361	29.29833
+ZA-giants-castle	Q31917143	Giant's Castle Game Reserve		-29.20028	29.5275
+ZA-goegap	Q1534032	Goegap Nature Reserve	nature reserve in Northern Cape, South Africa	-29.68333	18
+ZA-ithala	Q1381580	Ithala Game Reserve	game reserve in KwaZulu-Natal, South Africa	-27.5159	31.3313
+ZA-cape-peninsula	Q1818952	Table Mountain National Park	national park on Cape Peninsula, South Africa, which protects the natural environment of the Table Mountain Chain	-34.15	18.37778
+ZA-mountain-zebra	Q206508	Mountain Zebra National Park	national park of South Africa	-32.25318	25.45297
+ZA-augrabies	Q760459	Augrabies Falls National Park	national park in the Northern Cape, South Africa	-28.59111	20.33833
+ZA-imfolozi	Q129867	Hluhluwe–iMfolozi Park	game reserve in KwaZulu-Natal, South Africa	-28.24861	31.98926
+LS-ha-makotoko					
+NA-tsaobis	Q35381405	Tsaobis		-22.43333	15.68333
+NA-waterberg	Q1691293	Waterberg Plateau Park	National Park of Namibia	-20.41667	17.21667
+NA-spreetshoogte	Q7580315	Spreetshoogte Pass	mountain pass in Namibia	-23.65774	16.18588
+NA-hakos					
+BW-moremi	Q353112	Moremi Game Reserve	game reserve	-19.16667	23.16667
+ZW-nyanga	Q478677	Nyanga National Park	national park	-18.21667	32.75
+ZW-vumba	Q31541083	Vumba Mountains		-19.08333	32.75
+ZW-bindura	Q863727	Bindura	city in Zimbabwe	-17.3	31.33333
+AO-lubango	Q5481535	Serra da Leba	mountain in Angola	-15.07108	13.24864
+SN-niokolo-koba	Q679891	Niokolo-Koba National Park	national park of Senegal and UNESCO World Heritage Site	13.07417	-12.72222
+SN-kedougou	Q586498	Kédougou	commune of Senegal	12.55558	-12.18075
+GN-haute-niger	Q2944459	National Park of Upper Niger	protected area in Guinea Conakri	10.5	-10.2
+GW-cantanhez	Q5033548	Cantanhez Forest National Park	protected area in Guinea-Bissau	11.26461	-15.0293
+GW-cufada					
+GW-boe					
+CI-comoe	Q501344	Comoé National Park	protected areas of Côte d'Ivoire	9.16361	-3.7725
+NG-gashaka	Q108921089	Gashaka-Gumti National Park	National Park	7.54242	11.61583
+CD-bukavu	Q222279	Bukavu	provincial capital and city in South Kivu, DR Congo	-2.5	28.86667
+SA-abha	Q190948	Abha	city in Saudi Arabia	18.21667	42.5
+SA-baha	Q27176	Al Bahah	city in Saudi Arabia	20.01288	41.46767
+SA-taif	Q182640	Ta'if	city in Saudi Arabia	21.26667	40.41667
+SA-al-akhal					
+YE-buraa	Q12241377	Jabal Bura	nature reserve in Yemen	14.917	43.417
+SO-webi-shebelli	Q141915	Shebelle River	river in the Horn of Africa	-0.0326	42.6041
+EG-thebes	Q29223	Theban Necropolis	area in Egypt, west of the Nile near Thebes	25.73333	32.6
+US-snprc	Q3985377	Texas Biomedical Research Institute	Medical research institute in San Antonio	29.4367	-98.6372
+US-wanprc					
+NE-air	Q170383	Aïr Mountains	mountain range in Niger	18.28001	8.0
+TD-tibesti	Q309104	Tibesti Mountains	mountain range in the Sahara desert of Africa	20.78084	18.04983

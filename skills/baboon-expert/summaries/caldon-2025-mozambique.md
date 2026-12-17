@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.70082
 - **Species:** P. ursinus (Mozambique; Dendro Park, Zambia; South Africa), P. cynocephalus (eastern and western Tanzania), P. kindae, plus reference Papio.
 - **Population / site:** Gorongosa National Park and Catapù Forest Reserve (~150 km north of the park), central Mozambique. Compared against the Sørensen et al. 2023 genomes.
+- **Sites:** `MZ-catapu`, `MZ-gorongosa`
 - **Data:**
   - Five new ultra-low-coverage genomes (0.006–0.057×; 0.6–5.6% of the genome covered) from faeces, enriched for host DNA with FecalSeq. They were selected from ~200 faecal samples using a microsatellite quality index.
   - Previously published Gorongosa genomes: bf186 (36.8×, male) and BB1 (0.03×).

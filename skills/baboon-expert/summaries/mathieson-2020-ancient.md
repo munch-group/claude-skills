@@ -4,6 +4,7 @@
 - **DOI:** 10.1093/gbe/evaa019
 - **Species:** P. ursinus (ancient). Comparisons with all six Papio species and T. gelada.
 - **Population / site:** Ha Makotoko rock shelter, western Lesotho, near the present Cape/grey-footed chacma (ursinus/griseipes) contact zone. A proximal phalanx directly dated to ~5,800 cal BP.
+- **Sites:** `LS-ha-makotoko`
 - **Data:**
   - 13 shotgun libraries (9 USER-treated). Endogenous DNA ~8.5%.
   - Autosomal coverage 0.93× (on Panu_2.0); mitochondrial coverage 36.6×.

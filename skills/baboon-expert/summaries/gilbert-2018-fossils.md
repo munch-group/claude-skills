@@ -6,6 +6,7 @@
 - **Population / site:** Fossil collections reviewed 2012–2016 in South African, East African and European museums.
   - South Africa: mainly the Cradle of Humankind sites (Sterkfontein, Swartkrans, Kromdraai, Haasgat, Malapa, Gladysvale, Drimolen, Cooper's, Bolt's Farm), plus Taung.
   - East Africa: Olduvai, Middle Awash, Asbole.
+- **Sites:** none (no field locality)
 - **Data:** Craniodental and postcranial fossil specimens, compared with extant baboon samples.
 - **Methods:** Qualitative morphology, morphometrics, analysis of dental size variation, and cladistic analyses.
 - **Main findings:**

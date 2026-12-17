@@ -4,6 +4,7 @@
 - **DOI:** 10.1126/sciadv.aau6947
 - **Species:** All six: P. anubis, P. hamadryas, P. papio (northern clade); P. cynocephalus, P. ursinus, P. kindae (southern clade); Theropithecus gelada as outgroup.
 - **Population / site:** Reference animal: female olive baboon of Kenyan ancestry from the SNPRC colony (ID 1X1155). Diversity panel: 15 baboons (2–4 per species; 9 wild-sampled, rest captive) plus 1 gelada. Includes two P. anubis from the Aberdare region, Kenya.
+- **Sites:** `KE-aberdares`, `US-snprc`
 - **Data:** Reference assembly Panu_3.0 (GCA_000264685.2; Sanger, 454, Illumina 85×, PacBio 12×; contig N50 149.8 kb; chromosomes placed using the rhesus macaque genome). Diversity panel sequenced at ~30.7× (Illumina); >54.6 M SNVs, >42.4 M variable within Papio. Lineage-specific Alu insertions.
 - **Methods:** ML and Bayesian trees on concatenated SNVs (IQ-TREE, MrBayes); polymorphism-aware phylogenetics (PoMo); f4-statistics and admixture-graph fitting (own R package `admixture_graph`); CoalHMM for divergence and admixture times; PSMC; haplotype-block sharing for recent admixture; Bayesian concordance analysis (BUCKy) on 808 gene-free regions; Dollo parsimony on Alu insertions; gene-tree clustering of 2,201 genic regions with GO enrichment. Dating: mutation rate 0.9 × 10⁻⁸ per bp per generation, generation time 11 years; alternatively calibrated with a 2.0 Ma north-south split taken from mtDNA.
 - **Main findings:**

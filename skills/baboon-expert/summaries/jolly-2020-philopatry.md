@@ -4,6 +4,7 @@
 - **DOI:** 10.1016/j.jhevol.2020.102819
 - **Species:** All Papio. The focus is on hamadryas and Guinea (male-philopatric) vs the "COKY" species (chacma, olive, Kinda, yellow; male-dispersing).
 - **Population / site:** Theoretical synthesis. Draws on fossils, mtDNA phylogeography, hybrid zones and field behaviour.
+- **Sites:** none (no field locality)
 - **Data:** None new. A synthesis of published evidence.
 - **Methods:** Verbal evolutionary scenario based on socioecology, dispersal theory and range-expansion ("frontier") population genetics.
 - **Main findings:** The paper argues for the following claims, presented explicitly as a speculative hypothesis.

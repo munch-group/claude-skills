@@ -7,6 +7,7 @@
   - Arabian hamadryas: Yemen (wild hair/liver, zoo and pet animals) and Saudi Arabia (Abha, Baha, Taif).
   - Ethiopian hamadryas and anubis from the Awash National Park Baboon Research Project, plus highland Ethiopian anubis.
   - Kenyan anubis (incl. SWF/SNPRC Gilgil animals).
+- **Sites:** `ET-awash` (1 site), `KE-gilgil` (1 site), `KE-masai-mara` (1 site), `SA-abha`, `SA-baha`, `SA-taif`, `TZ-mikumi`, 6 further sites outside named areas — 9 sampling sites in all: `scripts/geo.py paper wildman-2004-hamadryas`
 - **Data:** mtDNA "Brown region" (~896 bp: 3′ ND4, tRNA-His/Ser/Leu, 5′ ND5) from 47 Papio individuals: 31 haplotypes, 27 hamadryas with 15 haplotypes.
 - **Methods:** MP/ME/ML trees in PAUP*. HKY+Γ distances with a molecular clock (not rejected), calibrated with a Papio–Theropithecus split of 4 Ma. Numt checks; mismatch distribution.
 - **Main findings:**

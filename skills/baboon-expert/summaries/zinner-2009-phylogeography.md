@@ -4,6 +4,7 @@
 - **DOI:** 10.1186/1471-2148-9-83
 - **Species:** All Papio taxa (chacma, Kinda, yellow, olive, hamadryas, Guinea); gelada and other primates as outgroups/calibrations.
 - **Population / site:** 67 specimens (mostly faecal or museum) from 53 sites across Africa and Yemen.
+- **Sites:** range-wide, 54 localities in 21 countries (Angola, Botswana, Cameroon, Côte d'Ivoire, DR Congo, Eritrea, Ethiopia, Guinea, Kenya, Malawi, Mozambique, Namibia, Nigeria, Senegal, Somalia, South Africa, Tanzania, Uganda, Yemen, Zambia, Zimbabwe) — `scripts/geo.py paper zinner-2009-phylogeography`
 - **Data:** mtDNA "Brown region" (896 bp) + complete cytb (1,140 bp), concatenated 2,036 bp: 54 haplotypes.
 - **Methods:** Bayesian and ML trees. BEAST dating on 2,023 bp with three calibrations (Homo–Pan, Pongo–African apes, Macaca–Papio). The authors give 27 primate individuals in the text and 18 Papio individuals in the Fig. 4 legend.
 - **Main findings:**

@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.22618
 - **Species:** P. anubis, P. hamadryas, P. cynocephalus, P. papio, P. ursinus (Kinda not sampled). Outgroup: rhesus macaque.
 - **Population / site:** 45 baboons. 35 come from the SNPRC colony (olive, yellow, hamadryas, Guinea); their origins were inferred from mtDNA ("Brown" region): the olive and yellow animals fall in the east olive–north yellow clade, so they are East African (Kenya/Tanzania). 10 wild chacma come from the Cape region of South Africa (south chacma mtDNA clade).
+- **Sites:** `US-snprc`, `ZA-cape-peninsula`
 - **Data:** 12 non-coding autosomal loci (~6.3 kb) plus 3 concatenated segments at Xq13.3 (~1.2 kb); 86 SNPs and 4 indels in ~7.5 kb. 18 polymorphic transposable-element insertions (12 L1, 6 Alu) found in the papAnu2 draft genome. L1 loci were chosen using a diagnostic 3′ mutation of the active baboon-specific L1 family.
 - **Methods:** DnaSP diversity statistics, Tajima's D, multilocus HKA, FST/Dxy, STRUCTURE (best K = 5), NJ trees on distances and FST, *BEAST species tree, and G-PHoCS for Ne, divergence times and migration under two alternative northern topologies. Calibration used a human–baboon split at ~30 Ma (the per-year mutation rate in the PDF text is garbled; the paper calls it lower than the Old World monkey average) and a generation time of 8 years.
 - **Main findings:**

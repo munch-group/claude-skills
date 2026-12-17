@@ -1,0 +1,7 @@
+paper	code	name	action	note
+kopp-2014-social-mtdna	Bin	Bindura	exclude_coords	Table S1 gives Bindura (Zimbabwe) the coordinates of South Luangwa NP, Zambia (31.63793, -13.26840); keller-2010 and zinner-2011 give -17.21172, 31.39892.
+zinner-2011-voyagers	Mic	Michiru Mts. CA	exclude_coords	Table 7.1 longitude 34.56667 differs from zinner-2009 and kopp-2014 (34.91667) by 38 km and lies west of the Michiru Mountains; probably a typo.
+zinner-2009-phylogeography	Nya	Nyanga	unparent	The Nyanga (Nya) coordinates (-19.05781, 32.81283) lie 7 km from the Vumba Mountains and ~95 km south of Nyanga NP, while the Vumba (Vum) coordinates lie between Vumba and Nyanga; the two labels may be swapped. Same values in keller-2010, kopp-2014, zinner-2011.
+zinner-2011-voyagers	Vum	Vumba	unparent	See Nyanga (Nya): Vumba (Vum) coordinates (-18.52769, 32.66133) lie 62 km north of the Vumba Mountains; labels Nya/Vum may be swapped.
+sithaldeen-2015-aridification	28	Choma	unparent	S2 Table coordinates (-17.8535, 25.8553) lie ~150 km SW of Choma town (near Livingstone), not at Choma.
+sithaldeen-2015-aridification	22	Loskop Dam Nature Reserve	unparent	S2 Table coordinates (-24.4351, 28.2108) lie ~150 km NW of Loskop Dam Nature Reserve.

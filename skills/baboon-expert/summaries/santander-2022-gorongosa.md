@@ -4,6 +4,7 @@
 - **DOI:** 10.1186/s12862-022-01999-7
 - **Species:** Gorongosa baboons (traditionally P. ursinus griseipes), compared with all six Papio species.
 - **Population / site:** Gorongosa National Park, central Mozambique (>200 troops). Morphology suggests a mix of ursinus and cynocephalus traits (martinez-2019-gorongosa).
+- **Sites:** `MZ-gorongosa` (2 sites)
 - **Data:**
   - One high-coverage male genome (GNP, 36.7×) and one very-low-coverage genome (BB1, 0.03×).
   - Compared with the Baboon Genome Diversity Panel (rogers-2019-genomes), a male Amboseli yellow genome (wall-2016-amboseli) and the mitogenomes of zinner-2013-mitogenomes.

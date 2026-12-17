@@ -4,6 +4,7 @@
 - **DOI:** 10.1371/journal.pone.0305157
 - **Species:** P. anubis, P. cynocephalus and their crosses (captive).
 - **Population / site:** Southwest National Primate Research Center (SNPRC), Texas. The colony was founded in the 1960s from 384 presumed-purebred Kenyan olive and yellow founders. The pedigree has >16,000 individuals over seven generations.
+- **Sites:** `US-snprc`
 - **Data:**
   - WGS of 881 animals (olive, yellow or cross; from 901 sequenced) mapped to Panubis1.0. BioProject PRJNA433868.
   - 756 low-coverage (~5×) and 145 high-coverage (~35×) genomes.

@@ -6,6 +6,7 @@
 - **Population / site:** 43 sites:
   - Arabia: Saudi Arabia (Abha, Al Akhal, Baha, Dhilafa, Taif) and Yemen.
   - Africa: Eritrea (including Dada on the coast near Bab-el-Mandab) and Ethiopia (Awash, Gerba Luku, Mieso and others).
+- **Sites:** `ER-gash-barka` (5 sites), `ET-awash` (2 sites), `ET-erer-gota` (1 site), `ET-managasha` (2 sites), `SA-abha` (1 site), `SA-al-akhal` (1 site), `SA-baha` (1 site), `SA-taif` (1 site), `SO-webi-shebelli` (1 site), `YE-buraa` (2 sites), 26 further sites outside named areas — 43 sampling sites in all: `scripts/geo.py paper kopp-2014-outofafrica`
 - **Data:**
   - 294 mostly faecal samples sequenced for mtDNA HVRI (338 bp): 109 haplotypes.
   - A subset of 73 also sequenced for the Brown region + cyt b + HVRI (2,373 bp concatenated): 52 haplotypes.

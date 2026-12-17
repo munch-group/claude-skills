@@ -10,6 +10,7 @@
   - Mali: Mal
   - Mauritania: MauE, MauN, MauS
   - Senegal: SenN, SenS
+- **Sites:** none (no field locality)
 - **Data:**
   - Faecal microsatellite genotypes at 11 human-derived loci.
   - 527 new samples from Mauritania and Gambia (2019–2022); 70 genotyped to fill gaps. Merged with published data (Ferreira da Silva et al. 2014, Kopp 2015, Teixeira 2016) for 779 genotypes.

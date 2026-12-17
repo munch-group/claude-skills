@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.22185
 - **Species:** All six Papio species: 10 individuals covering the seven mtDNA haplogroups A–G of zinner-2009-phylogeography. Outgroups give 18 sequences in total.
 - **Population / site:** Faecal samples from earlier studies (zinner-2009-phylogeography, keller-2010-southern), chosen at random within each haplogroup and identified by morphology and provenance.
+- **Sites:** none (no field locality)
 - **Data:** Complete mitogenomes amplified from faecal DNA in 5–25 overlapping nested PCR fragments (Sanger). Two datasets:
   - mtDNA1: 16,055 bp, whole genome minus poorly aligned sites.
   - mtDNA2: 10,854 bp, the 12 heavy-strand protein-coding genes.

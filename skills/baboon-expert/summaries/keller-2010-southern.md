@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.21209
 - **Species:** P. ursinus, P. cynocephalus (southern populations), P. kindae. Comparison sequences: one P. hamadryas and one P. papio. Outgroup: T. gelada.
 - **Population / site:** 99 locations in Namibia, Botswana, Zambia, Zimbabwe, Mozambique, Angola, Malawi, Tanzania and South Africa.
+- **Sites:** range-wide, 98 localities in 11 countries (Angola, Botswana, Ethiopia, Guinea, Malawi, Mozambique, Namibia, South Africa, Tanzania, Zambia, Zimbabwe) — `scripts/geo.py paper keller-2010-southern`
 - **Data:** 109 southern sequences of complete mtDNA cytochrome b (1,140 bp): 86 new faecal samples plus GenBank sequences. 54 unique haplotypes. Field morphotype was recorded as chacma, Kinda or yellow.
 - **Methods:** NJ, ML (GARLI) and Bayesian trees; KH and SH topology tests; AMOVA; Mantel test.
 - **Main findings:**

@@ -7,6 +7,7 @@
   - Mikumi NP, Tanzania: 30 wild yellow baboons from 7 troops (4–5 each).
   - SFBR/SNPRC colony: 12 "yellow" baboons, probably descended from Amboseli-area founders.
   - Chunga, Kafue NP, Zambia: 15 Kinda baboons trapped at two sites ~1.5 km apart, each mostly used by one troop (the two troops' ranges overlap).
+- **Sites:** `KE-amboseli`, `TZ-mikumi`, `US-snprc`, `ZM-kafue`
 - **Data:**
   - 494 Alu insertion polymorphisms, PCR-genotyped (gel).
   - The insertions were ascertained from the Panu_2.0 reference and from the Baboon Genome Analysis Consortium genomes (rogers-2019-genomes). Some were ascertained in Mikumi and Kinda individuals, an ascertainment bias.

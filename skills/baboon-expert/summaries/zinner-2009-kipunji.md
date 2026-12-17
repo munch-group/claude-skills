@@ -4,6 +4,7 @@
 - **DOI:** 10.1371/journal.pone.0004859
 - **Species:** Rungwecebus kipunji (the single published voucher specimen, Southern Highlands of Tanzania). 25 Papio from known locations (all five then-recognised species, with Kinda among the "cynocephalus"). Other papionin genera from zoo blood samples.
 - **Population / site:** Baboon faecal samples range-wide, especially SE Africa (S Tanzania, Malawi, Zambia, Zimbabwe, N Namibia, N RSA), plus a 1902 museum skin from Lake Rukwa.
+- **Sites:** none (no field locality)
 - **Data:**
   - mtDNA: COI, COII and 12S rRNA concatenated (1,486 bp), matching the loci published for the kipunji.
   - Nuclear: α1,3-GT, TSPY, LPA, CD4 and Xq13.3 concatenated (4,486 bp; 11 sequences, one per Papio species).

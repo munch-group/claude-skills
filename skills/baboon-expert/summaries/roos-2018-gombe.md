@@ -4,6 +4,7 @@
 - **DOI:** 10.1080/23802359.2018.1437813
 - **Species:** P. anubis.
 - **Population / site:** Gombe NP, western Tanzania (S04°40′, E29°37′), at the south-eastern edge of the olive range. One skin sample, originally collected for Treponema pallidum screening.
+- **Sites:** `TZ-gombe` (1 site)
 - **Data:** One complete mitogenome: 16,490 bp, GenBank MG787545, A+T 56.32%, standard mammalian gene order.
 - **Methods:** PCR amplification and assembly following zinner-2013-mitogenomes; IQ-TREE ML (TrN+I+G, 10,000 ultrafast bootstraps) with mitogenomes of all Papio species and clades; gelada outgroup.
 - **Main findings:**

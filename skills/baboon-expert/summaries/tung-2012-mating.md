@@ -4,6 +4,7 @@
 - **DOI:** 10.1086/665993
 - **Species:** P. cynocephalus with recent P. anubis admixture.
 - **Population / site:** Amboseli Baboon Research Project, Kenya. 236 genotyped reproductive adults in 8 social groups, 78 group-years.
+- **Sites:** `KE-amboseli`
 - **Data:**
   - Observed sexual consortships (mate-guarding of oestrous females), which predict paternity in this population.
   - 12,141 potential male–female pair opportunities.

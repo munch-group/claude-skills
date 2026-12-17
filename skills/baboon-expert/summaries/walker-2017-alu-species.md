@@ -6,6 +6,7 @@
 - **Population / site:** The 79-animal Baboon Genome Analysis Consortium Alu panel:
   - 15 olive, 2 hamadryas (Awash males), 2 Guinea, 3 chacma, 15 Kinda (Chunga, Zambia), 30 yellow (Mikumi).
   - 12 SFBR/SNPRC "yellow" colony animals (SFBR-Y).
+- **Sites:** `ET-awash`, `TZ-mikumi`, `US-snprc`, `ZM-kafue`
 - **Data:** 48 Alu insertions chosen from ~494 Papio-specific insertion polymorphisms (rogers-2019-genomes), PCR-genotyped. Each insertion is ascertained in one species and present at high frequency (often fixed) only in that species.
   - Olive: 11 loci, including the LPL Alu previously used in the Awash anubis–hamadryas hybrid zone.
   - Hamadryas: 7, fixed in the two hamadryas and absent from 77 other genomes.

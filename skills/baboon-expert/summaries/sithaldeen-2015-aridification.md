@@ -4,6 +4,7 @@
 - **DOI:** 10.1371/journal.pone.0123207
 - **Species:** P. ursinus sensu lato: the ursinus (PU) and griseipes (PG) mitochondrial lineages. P. cynocephalus and P. kindae used for context.
 - **Population / site:** 29 localities in southern Africa (South Africa, Namibia, Botswana and others).
+- **Sites:** `BW-moremi` (1 site), `ZA-augrabies` (1 site), `ZA-blyde` (1 site), `ZA-cape-peninsula` (1 site), `ZA-imfolozi` (1 site), `ZA-kruger` (1 site), 22 further sites outside named areas — 28 sampling sites in all: `scripts/geo.py paper sithaldeen-2015-aridification`
 - **Data:**
   - Faecal mtDNA from 135 individuals.
   - D-loop (520 bp) at fine spatial scale.

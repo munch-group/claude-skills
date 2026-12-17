@@ -4,6 +4,7 @@
 - **DOI:** 10.1016/j.jhevol.2016.02.007
 - **Species:** P. anubis, P. cynocephalus and their F1 hybrids (captive).
 - **Population / site:** Known-pedigree skulls from the SNPRC colony, the same collection as Ackermann et al. 2006 and 2014. Sample: 79 olive (52 F, 27 M), 5 yellow (4 F, 1 M) and 54 F1 (41 F, 13 M).
+- **Sites:** `US-snprc`
 - **Data:** 45 measurements taken from CT scans: volume, lengths, and areas and linear distances at five coronal slices from the rhinion to the nasopharynx. Also 7 non-metric nasal traits.
 - **Methods:** MANOVA and ANOVA, with Dunnett's C post hoc tests. Bootstrap comparisons against the small yellow sample. Sex-corrected and sex-specific analyses. Welch's t-tests of sexual dimorphism. PCA and canonical discriminant analysis on 31 linear traits. Fisher's exact tests on non-metric traits.
 - **Main findings:**

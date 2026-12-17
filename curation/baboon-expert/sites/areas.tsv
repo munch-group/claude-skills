@@ -1,0 +1,93 @@
+id	name	kind	country	query	match	aliases	note
+KE-amboseli	Amboseli basin (Amboseli National Park)	area	Kenya	Amboseli National Park	amboseli	Amboseli Baboon Research Project; ABRP; Amboseli NP	Long-term study population (ABRP, since 1971) lives in the basin around the park; yellow baboons with anubis admixture.
+KE-masai-mara	Maasai Mara National Reserve	area	Kenya	Maasai Mara	ma[a]?sai mara	Mara; Masai Mara	Source of unadmixed anubis reference samples (Tung, Wall, Vilgalys).
+KE-aberdares	Aberdare Range	area	Kenya	Aberdare Range	aberdare	Aberdares; Aberdare region	Anubis genomes in rogers-2019-genomes and vilgalys-2022-selection.
+KE-gilgil	Gilgil	area	Kenya	Gilgil	gilgil		Kenyan anubis samples (Wildman 2004; SWF animals).
+KE-laikipia	Laikipia ranches (Segera, Lolldaiga, Chololo)	area	Kenya	Laikipia County	segera ranch|lolldaiga|chololo	Laikipia	Not the Tanzanian village Segera (TZ, code Sgr).
+KE-diani	Diani Beach	area	Kenya	Diani Beach	diani		Coastal yellow baboons.
+KE-darajani	Darajani	area	Kenya	Darajani	darajani		SNPRC/WaNPRC founders were trapped in the Darajani/Kibwezi region (olive–yellow hybrid zone).
+KE-kibwezi	Kibwezi	area	Kenya	Kibwezi	kibwezi		SNPRC/WaNPRC founder origin.
+KE-archers-post	Archers Post	area	Kenya	Archers Post	archers post		
+TZ-mikumi	Mikumi National Park	area	Tanzania	Mikumi National Park	mikumi		Long-term yellow baboon study site (Rogers, Phillips-Conroy, Wall, Vilgalys reference).
+TZ-serengeti	Serengeti National Park	area	Tanzania	Serengeti National Park	serengeti|seronera		
+TZ-ngorongoro	Ngorongoro Conservation Area	area	Tanzania	Ngorongoro Conservation Area	ngorongoro		
+TZ-manyara	Lake Manyara National Park	area	Tanzania	Lake Manyara National Park	manyara		
+TZ-tarangire	Tarangire National Park	area	Tanzania	Tarangire National Park	tarangire		
+TZ-arusha	Arusha National Park	area	Tanzania	Arusha National Park	arusha		
+TZ-gombe	Gombe Stream National Park	area	Tanzania	Gombe Stream National Park	gombe	Gombe NP	
+TZ-mahale	Mahale Mountains National Park	area	Tanzania	Mahale Mountains National Park	mahale		
+TZ-katavi	Katavi National Park	area	Tanzania	Katavi National Park	katavi		
+TZ-issa	Issa Valley	area	Tanzania	Issa Valley	issa valley	Issa	Issa Valley (Ugalla, western Tanzania); western yellow baboons in sorensen-2023-coancestry. No coordinates found in the papers or gazetteers.
+TZ-ruaha	Ruaha National Park	area	Tanzania	Ruaha National Park	ruaha		
+TZ-selous	Selous Game Reserve (incl. Nyerere National Park)	area	Tanzania	Selous Game Reserve	selous|nyerere	Selous	
+TZ-udzungwa	Udzungwa Mountains National Park	area	Tanzania	Udzungwa Mountains National Park	udzungwa mountains national|udzungwa mountains np|udzungwa	Udzungwa	Yellow baboons with kipunji mtDNA (zinner-2018-kipunji).
+TZ-ndundulu	Ndundulu Forest	area	Tanzania	Ndundulu Forest	ndundulu	Ndundulu Forest Reserve	Kipunji population in the Udzungwa Mountains, outside the national park.
+TZ-rungwe	Mt Rungwe–Kitulo (Southern Highlands)	area	Tanzania	Mount Rungwe	rungwe|livingstone forest|kitulo	Kitulo; Mt Rungwe	Southern Highlands kipunji population.
+TZ-rukwa	Lake Rukwa	area	Tanzania	Lake Rukwa	rukwa		
+UG-kibale	Kibale National Park	area	Uganda	Kibale National Park	kibale	Kibale Forest	Kib1/Kib2 (zinner-2011) and Kb1/Kb2 (kopp-2014, zinner-2015) label the same two sites in opposite order.
+ET-awash	Awash National Park	area	Ethiopia	Awash National Park	awash	Awash	Anubis × hamadryas hybrid zone along the Awash River (Phillips-Conroy, Jolly, Bergman).
+ET-filoha	Filoha (Awash National Park, north)	area	Ethiopia	Filwoha	filoha|filwoha	Filoha; Filwoha	Hamadryas study site (Swedell) in the north of Awash National Park; no published coordinates — use ET-awash as a proxy (precision: whole park). Hamadryas genomes in rogers-2019-genomes and sorensen-2023-coancestry.
+ET-bale	Bale Mountains National Park	area	Ethiopia	Bale Mountains National Park	bale|harenna|dinsho		
+ET-managasha	Menagesha Suba State Forest	area	Ethiopia	Menagesha	managasha|managascha	Managasha NP	
+ET-erer-gota	Erer Gota / Gerba Luku	area	Ethiopia	Erer Gota	gerba luku|erer gota		
+ET-bonga	Bonga forests (Kafa)	area	Ethiopia	Bonga	bonga	Bonga	
+ET-gog	Gog (Gambela)	area	Ethiopia	Gog	\bgog\b		Olive baboon locality in sorensen-2023-coancestry.
+ET-addis	Bihere Tsige Park, Addis Ababa	captive	Ethiopia	Addis Ababa	bihere tsige|addis ababa	Addis Ababa	Captive groups; not a wild population.
+ER-gash-barka	Gash-Barka lowlands (Ruba Gash, Ruba Setit)	area	Eritrea	Gash-Barka Region	r\. gash|ruba gash|haykota|haycota|tesseney|griset|hadejemi|shackat|shakata	Ruba Gash	Western Eritrean anubis and hybrids.
+ZM-kafue	Kafue National Park	area	Zambia	Kafue National Park	kafue|chunga|new kalala|kaingu|mokambi|ngoma|musa|malala|mwengwa|nanzhila|dendro|nkala	Kafue NP	Kinda × chacma (griseipes) hybrid zone (Jolly 2011, Chiou 2021); Chunga is the park HQ.
+ZM-kasanka	Kasanka National Park	area	Zambia	Kasanka National Park	kasanka		
+ZM-luangwa	Luangwa Valley (South Luangwa NP, Luambe NP, Mfuwe)	area	Zambia	South Luangwa National Park	luangwa|luambe|mfuwe		
+ZM-lower-zambezi	Lower Zambezi National Park	area	Zambia	Lower Zambezi National Park	lower zambezi(?! \(bridge)		"The Bridge Camp / Great East Road samples (zinner-2015 ""Lower Zambezi (Bridge Camp)"", keller-2010) lie ~100 km north of the park, at the Luangwa bridge; they are kept as separate sites."
+ZM-lochinvar	Lochinvar National Park	area	Zambia	Lochinvar National Park	lochinvar		
+ZM-mosi-oa-tunya	Mosi-oa-Tunya National Park	area	Zambia	Mosi-oa-Tunya	mosi-oa-tunya		
+ZM-shiwa	Shiwa Ng'andu	area	Zambia	Shiwa Ngandu	shiwa		
+ZM-choma	Choma	area	Zambia	Choma	choma		
+MZ-gorongosa	Gorongosa National Park	area	Mozambique	Gorongosa	gorongosa|chitengo	Chitengo	Mixed ursinus/cynocephalus morphology; hybrid ancestry (santander-2022).
+MZ-catapu	Catapù Forest Reserve	area	Mozambique	Catapu	catap		About 150 km north of Gorongosa NP (caldon-2025-mozambique); no published coordinates.
+MW-liwonde	Liwonde National Park	area	Malawi	Liwonde National Park	liwonde		
+MW-mulanje	Mulanje Mountain	area	Malawi	Mulanje Massif	mulanje		
+MW-michiru	Michiru Mountain Conservation Area	area	Malawi	Michiru Mountain	michiru		
+MW-nkhotakota	Nkhotakota Wildlife Reserve	area	Malawi	Nkhotakota Wildlife Reserve	nkhotakota		
+MW-senga	Senga Hills Forest Reserve	area	Malawi	Senga Hills	senga hills		
+ZA-kruger	Kruger National Park	area	South Africa	Kruger National Park	kru[e]?ger		
+ZA-blyde	Blyde River Canyon (Blydepoort, Swadini)	area	South Africa	Blyde River Canyon	blyde		
+ZA-dehoop	De Hoop Nature Reserve	area	South Africa	De Hoop Nature Reserve	de ?hoop		
+ZA-pilanesberg	Pilanesberg Game Reserve	area	South Africa	Pilanesberg National Park	pilanesberg		
+ZA-loskop	Loskop Dam Nature Reserve	area	South Africa	Loskop Dam Nature Reserve	loskop		Two chacma mtDNA clades (eastern and southern) at one site (Keller 2010).
+ZA-giants-castle	Giant's Castle Game Reserve	area	South Africa	Giant's Castle Game Reserve	giant		
+ZA-goegap	Goegap Nature Reserve	area	South Africa	Goegap Nature Reserve	goegap		
+ZA-ithala	Ithala Game Reserve	area	South Africa	Ithala Game Reserve	ithala		
+ZA-cape-peninsula	Cape Peninsula (Table Mountain National Park)	area	South Africa	Table Mountain National Park	table mountain|cape nature reserve|\bcape\b	Cape	
+ZA-mountain-zebra	Mountain Zebra National Park	area	South Africa	Mountain Zebra National Park	mountain zebra		
+ZA-augrabies	Augrabies Falls National Park	area	South Africa	Augrabies Falls National Park	augrabies		
+ZA-imfolozi	Hluhluwe–iMfolozi Park	area	South Africa	Hluhluwe–Imfolozi Park	imfolozi		
+LS-ha-makotoko	Ha Makotoko rock shelter	area	Lesotho	Ha Makotoko	makotoko		Archaeological site; ~5,800 cal BP chacma phalanx (mathieson-2020-ancient).
+NA-tsaobis	Tsaobis Nature Park	area	Namibia	Tsaobis	tsaobis		Long-term chacma field site.
+NA-waterberg	Waterberg Plateau Park	area	Namibia	Waterberg Plateau Park	waterb[eu]rg		
+NA-spreetshoogte	Spreetshoogte Pass (Namib-Naukluft)	area	Namibia	Spreetshoogte Pass	spreetshoogte		
+NA-hakos	Hakos guest farm	area	Namibia	Hakos	hakos		
+BW-moremi	Moremi Game Reserve (Okavango Delta)	area	Botswana	Moremi Game Reserve	moremi	Okavango	Long-term chacma field site.
+ZW-nyanga	Nyanga	area	Zimbabwe	Nyanga National Park	nyanga		
+ZW-vumba	Vumba	area	Zimbabwe	Vumba Mountains	vumba		
+ZW-bindura	Bindura	area	Zimbabwe	Bindura	bindura		
+AO-lubango	Serra da Leba, Lubango	area	Angola	Serra da Leba	lubango|leba		
+SN-niokolo-koba	Niokolo-Koba National Park	area	Senegal	Niokolo-Koba National Park	niokolo|simenti|assirik|camp du lion|gue damantan|lingue kountou|dienoundiala|badi\b|dalaba|gamon	PNNK; NK NP; GD	Guinea baboon field site (CRP Simenti, since 2007).
+SN-kedougou	Kédougou	area	Senegal	Kédougou	kedougou		
+GN-haute-niger	Haute Niger National Park	area	Guinea	Upper Niger National Park	haute niger|bakaria|mare\b|tambo|woyumba|kouroukorodgi		
+GW-cantanhez	Cantanhez National Park	area	Guinea-Bissau	Cantanhez	cantanhez	GB_Cantanhez	
+GW-cufada	Cufada Lagoons Natural Park	area	Guinea-Bissau	Cufada	cufada	GB_Cufada	
+GW-boe	Boé	area	Guinea-Bissau	Boé	bo[eé]\b|boé	GB_Boé	
+CI-comoe	Comoé National Park	area	Côte d'Ivoire	Comoé National Park	komo[eé]|como[eé]		
+NG-gashaka	Gashaka-Gumti National Park	area	Nigeria	Gashaka Gumti National Park	gashaka|kwano		
+CD-bukavu	Bukavu	area	DR Congo	Bukavu	bukavu		
+SA-abha	Abha	area	Saudi Arabia	Abha	abha		
+SA-baha	Al Bahah	area	Saudi Arabia	Al Bahah	baha		
+SA-taif	Taif	area	Saudi Arabia	Taif	taif		
+SA-al-akhal	Al Akhal	area	Saudi Arabia		al[- ]akhal		No gazetteer match; coordinates from kopp-2014.
+YE-buraa	Bura'a Forest	area	Yemen	Jabal Bura	bura		
+SO-webi-shebelli	Webi Shabeelle	area	Somalia	Shebelle River	webi shebelli|shabeelle		Museum specimen locality.
+EG-thebes	Gabbanat el-Qurud (Valley of the Monkeys), Thebes	area	Egypt	Theban Necropolis	gabbanat|qurud		Mummified baboons; ancient-DNA source (grathwol-2023-mummies).
+US-snprc	Southwest National Primate Research Center, San Antonio	captive	United States	Texas Biomedical Research Institute	snprc|sfbr|southwest national primate	SNPRC; SFBR; SFRE; Texas Biomedical Research Institute	Captive pedigreed colony; founders from southern Kenya. Not a wild population: excluded from proximity queries by default.
+US-wanprc	Washington National Primate Research Center	captive	United States	Washington National Primate Research Center	wanprc|wnprc|washington national primate	WaNPRC; WNPRC	Captive colony; anubis founders probably from Darajani/Kibwezi.
+NE-air	Aïr Mountains	area	Niger	Aïr Mountains	\bair\b|aïr		Saharan relict olive baboons (museum specimens; roos-2021-mitolineages).
+TD-tibesti	Tibesti Mountains	area	Chad	Tibesti Mountains	tibesti	Papio doguera tibestianus	Saharan relict population, possibly extinct; holotype of P. doguera tibestianus (roos-2021-mitolineages).

@@ -4,6 +4,7 @@
 - **DOI:** 10.1023/A:1021402730111
 - **Species:** P. anubis and P. hamadryas (wild).
 - **Population / site:** Males live-trapped in Ethiopia, in the Awash National Park region (where the two species hybridize), and nearby.
+- **Sites:** `ET-awash`
 - **Data:** Cross-sectional body mass and testicular volume (calculated as an ovoid) for 258 anubis and 59 hamadryas males. Age classes 2–5 were assigned from dental eruption; adult samples were 135 anubis and 31 hamadryas.
 - **Methods:** LOWESS curves of testis volume against body mass; Mann–Whitney comparisons by age class; residuals from a pooled log–log regression; within-class correlations.
 - **Main findings:**

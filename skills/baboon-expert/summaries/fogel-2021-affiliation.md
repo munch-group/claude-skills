@@ -4,6 +4,7 @@
 - **DOI:** 10.1016/j.anbehav.2021.07.009
 - **Species:** P. cynocephalus × P. anubis (Amboseli hybrids).
 - **Population / site:** Amboseli basin, southern Kenya. 12 social groups observed November 1999 to December 2015. Sample: 136 parous adult females and 160 ranked adult males, forming 3,468 unique male–female dyads.
+- **Sites:** `KE-amboseli`
 - **Data:** Grooming and proximity between males and females outside the mating context (female pregnant or lactating). Genetic ancestry, heterozygosity and relatedness came from earlier microsatellite data (Tung et al. 2008, 2012). Also dominance rank, age and group demography.
 - **Methods:** Two multivariate dyad-level models, one for grooming and one for proximity. Predictors: male and female ancestry, rank and heterozygosity; female reproductive state and age; dyad ancestry assortativity, rank assortativity and relatedness; group composition; days co-resident; observer effort.
 - **Main findings:**

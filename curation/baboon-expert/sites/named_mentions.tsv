@@ -1,0 +1,100 @@
+paper	name	target	note
+ackermann-2014-phenotype	SNPRC pedigreed colony, San Antonio	US-snprc	skulls from colony necropsies
+ackermann-2014-phenotype	Darajani region, southern Kenya	KE-darajani	where many colony founders were trapped
+batra-2020-assembly	SNPRC pedigreed colony	US-snprc
+boissinot-2014-nuclear	SNPRC colony	US-snprc	35 of 45 animals
+boissinot-2014-nuclear	Cape region, South Africa	ZA-cape-peninsula	10 wild chacma; paper says "Cape region" without exact sites
+caldon-2025-mozambique	Gorongosa National Park	MZ-gorongosa
+caldon-2025-mozambique	Catapù Forest Reserve	MZ-catapu	~150 km north of Gorongosa NP
+chiou-2018-fecal-enrichment	Luangwa Valley	ZM-luangwa
+chiou-2018-fecal-enrichment	Lower Zambezi NP	ZM-lower-zambezi
+chiou-2018-fecal-enrichment	Choma	ZM-choma
+chiou-2018-fecal-enrichment	Kafue NP	ZM-kafue
+chiou-2018-fecal-enrichment	SNPRC	US-snprc	6 animals with paired blood and faeces
+eichel-2016-nasal	SNPRC colony skull collection	US-snprc
+fischer-2019-review	Amboseli	KE-amboseli
+fischer-2019-review	Okavango (Moremi)	BW-moremi
+fischer-2019-review	Kafue	ZM-kafue
+fischer-2019-review	Niokolo-Koba	SN-niokolo-koba
+fischer-2019-review	SNPRC colony	US-snprc
+fogel-2021-affiliation	Amboseli basin	KE-amboseli
+fogel-2023-fetalloss	Amboseli	KE-amboseli
+galezo-2022-inbreeding	Amboseli	KE-amboseli
+grathwol-2023-mummies	Gabbanat el-Qurud, Thebes	EG-thebes	mummy assemblage
+jolly-1997-intergeneric	Bihere Tsige Park, Addis Ababa	ET-addis	captive group
+jolly-2003-testis	Awash National Park region	ET-awash
+jolly-2011-kafue	Kafue NP (Ngoma, Musa River, Lake Itezhi-Tezhi)	ZM-kafue
+jolly-2011-kafue	Choma	ZM-choma
+kendall-2024-colony-ancestry	SNPRC	US-snprc
+kopp-2015-guinea-dispersal	Gué Damantan	=Gue Damantan	3 km from Simenti
+kopp-2015-guinea-dispersal	Camp du Lion	=Camp du Lion	6 km from Simenti
+kopp-2015-guinea-dispersal	Lingue Kountou	=Lingue Kountou	23 km from Simenti
+kopp-2015-guinea-dispersal	Niokolo	=Niokolo	62 km from Simenti
+kopp-2015-guinea-dispersal	Niokolo-Koba National Park	SN-niokolo-koba
+ferreira-da-silva-2018-guinea	Gue Damantan	=Gue Damantan
+ferreira-da-silva-2018-guinea	Simenti	=Simenti
+ferreira-da-silva-2018-guinea	Camp Lion	=Camp du Lion
+ferreira-da-silva-2018-guinea	Lingue Kountou	=Lingue Kountou
+ferreira-da-silva-2018-guinea	Niokolo	=Niokolo
+kos-2021-seizure	SNPRC	US-snprc
+mathieson-2020-ancient	Ha Makotoko rock shelter	LS-ha-makotoko
+mercuri-2025-colony-ancestry	SNPRC (formerly SFRE/SFBR)	US-snprc
+mutti-2023-ystr	SNPRC	US-snprc
+mutti-2023-ystr	Amboseli and nearby	KE-amboseli	225 low-coverage males
+phillips-conroy-1986-awash	Awash National Park (troops A–K; group A at Lake Basaka)	ET-awash
+robinson-2019-colony	SNPRC	US-snprc
+rogers-2019-genomes	SNPRC (reference animal 1X1155)	US-snprc
+rogers-2019-genomes	Aberdare region	KE-aberdares	two P. anubis
+roos-2021-mitolineages	Mahale Mountains NP	TZ-mahale
+roos-2021-mitolineages	Udzungwa Mountains NP	TZ-udzungwa
+roos-2021-mitolineages	Aïr Massif, Niger	NE-air	two olive museum specimens
+roos-2021-mitolineages	Tibesti Mountains, Chad	TD-tibesti	holotype of Papio doguera tibestianus
+roos-2021-mitolineages	Kivu, DR Congo	CD-bukavu	two olive museum specimens; province-level locality
+santander-2022-gorongosa	Gorongosa National Park	MZ-gorongosa
+snyder-mackler-2016-noninvasive	Amboseli Baboon Research Project	KE-amboseli
+sorensen-2023-coancestry	Gog	ET-gog	olive
+sorensen-2023-coancestry	Aberdare	KE-aberdares	olive
+sorensen-2023-coancestry	Serengeti	TZ-serengeti	olive
+sorensen-2023-coancestry	Gombe	TZ-gombe	olive
+sorensen-2023-coancestry	Ngorongoro	TZ-ngorongoro	olive
+sorensen-2023-coancestry	Arusha	TZ-arusha	olive
+sorensen-2023-coancestry	Lake Manyara	TZ-manyara	olive
+sorensen-2023-coancestry	Tarangire	TZ-tarangire	olive
+sorensen-2023-coancestry	Mahale	TZ-mahale	yellow (western)
+sorensen-2023-coancestry	Katavi	TZ-katavi	yellow (western)
+sorensen-2023-coancestry	Issa Valley	TZ-issa	yellow (western)
+sorensen-2023-coancestry	Mikumi	TZ-mikumi	yellow (eastern)
+sorensen-2023-coancestry	Selous	TZ-selous	yellow (eastern)
+sorensen-2023-coancestry	Ruaha	TZ-ruaha	yellow (eastern)
+sorensen-2023-coancestry	Udzungwa	TZ-udzungwa	yellow (eastern)
+sorensen-2023-coancestry	Kinda, Zambia	ZM-kafue	Kinda samples; locality inferred from the Kafue sampling of the same consortium
+sorensen-2023-coancestry	Filoha	ET-filoha	hamadryas
+sorensen-2023-coancestry	Niokolo Koba	SN-niokolo-koba	Guinea
+steely-2017-alu-structure	SFBR/SNPRC colony	US-snprc	12 "yellow" animals
+tung-2008-amboseli	Amboseli Baboon Research Project	KE-amboseli
+tung-2008-amboseli	Masai Mara	KE-masai-mara	10 anubis reference animals
+tung-2012-mating	Amboseli Baboon Research Project	KE-amboseli
+vilgalys-2022-selection	Amboseli	KE-amboseli
+vilgalys-2022-selection	Mikumi	TZ-mikumi	yellow reference
+vilgalys-2022-selection	Maasai Mara	KE-masai-mara	anubis reference
+vilgalys-2022-selection	Aberdares	KE-aberdares	anubis reference
+vilgalys-2022-selection	SNPRC	US-snprc	33 animals (31 founders)
+vilgalys-2022-selection	WNPRC	US-wanprc	6 animals
+walker-2017-alu-species	Awash (hamadryas males)	ET-awash
+walker-2017-alu-species	Chunga, Zambia	ZM-kafue	15 Kinda
+walker-2017-alu-species	Mikumi	TZ-mikumi	30 yellow
+walker-2017-alu-species	SFBR/SNPRC	US-snprc	12 "yellow" colony animals
+wall-2016-amboseli	Amboseli	KE-amboseli
+wall-2016-amboseli	Mikumi	TZ-mikumi	9 yellow references
+wall-2016-amboseli	Maasai Mara	KE-masai-mara	7 anubis references
+wall-2016-amboseli	WaNPRC	US-wanprc	6 captive anubis
+wall-2016-amboseli	Darajani/Kibwezi (WaNPRC founder origin)	KE-darajani	probable founder origin
+wall-2016-amboseli	SNPRC	US-snprc	SWY and SWA genomes
+wall-2022-recombination	SNPRC	US-snprc
+winney-2004-redsea	Abha	SA-abha	n = 72
+winney-2004-redsea	Baha	SA-baha	n = 14
+winney-2004-redsea	Taif	SA-taif	n = 15
+winney-2004-redsea	Al-Akhal	SA-al-akhal	n = 6
+wu-2020-mutation	SNPRC	US-snprc
+zinner-2018-kipunji	Udzungwa Mountains National Park	TZ-udzungwa	17 yellow baboons
+kopp-2015-guinea-dispersal	Simenti	=Simenti	CRP Simenti study community

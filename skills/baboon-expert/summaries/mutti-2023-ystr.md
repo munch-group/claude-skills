@@ -7,6 +7,7 @@
   - Screening panel: 55 Papio genomes (mean 26×) from published sources, including the SNPRC colony and the Baboon Genome Project, plus new Y data for one Namibian P. ursinus and two P. papio.
   - Low-coverage set: 225 Amboseli and nearby males (~1×).
   - 68 gelada genomes.
+- **Sites:** `KE-amboseli`, `US-snprc`
 - **Data:**
   - Panubis1.0 Y chromosome (NC_044997.1). It has a single pseudoautosomal region (PAR) of ~1.05 Mb.
   - 292 tandem repeats found on the Y. 92 loci selected (3–6 bp motif, ≥8 repeats, variable region ≤100 bp, outside the PAR).

@@ -6,6 +6,7 @@
 - **Population / site:** The two known kipunji populations in Tanzania, 350 km apart:
   - Southern Highlands: Mt Rungwe and Livingstone Forest (Kitulo NP).
   - Ndundulu Forest, Udzungwa Mountains.
+- **Sites:** `TZ-ndundulu` (1 site), `TZ-rungwe` (2 sites)
 - **Data:**
   - mtDNA from 6 Ndundulu faecal samples (the first Udzungwa kipunji DNA) and 2 new Southern Highlands tissues, plus the original voucher FMNH 187122.
   - Four fragments: COI (600 bp), COII (500 bp), 12S (408 bp) and ND4–tRNAs–ND5 (897 bp).

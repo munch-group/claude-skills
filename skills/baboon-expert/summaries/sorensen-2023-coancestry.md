@@ -7,6 +7,7 @@
   - **Olive:** Gog (Ethiopia), Aberdare, Serengeti, Gombe, Ngorongoro, Arusha, Lake Manyara, Tarangire.
   - **Yellow:** western Tanzania (Mahale, Katavi, Issa Valley) and eastern Tanzania (Mikumi, Selous, Ruaha, Udzungwa).
   - **Other species:** Kinda (Zambia), chacma (gray-footed, P. ursinus griseipes), hamadryas (Filoha) and Guinea (Niokolo Koba).
+- **Sites:** range-wide, 18 localities in 5 countries (Ethiopia, Kenya, Senegal, Tanzania, Zambia) — `scripts/geo.py paper sorensen-2023-coancestry`
 - **Data:** Blood-derived WGS at >30× (NovaSeq 6000) mapped to Panu_3.0 and Mmul_10. Autosomal, X and Y SNVs, complete mitogenomes, and polymorphic Alu and LINE-1 insertions.
 - **Methods:**
   - Phasing: WhatsHap and SHAPEIT.

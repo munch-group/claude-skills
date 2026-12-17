@@ -4,6 +4,7 @@
 - **DOI:** 10.1371/journal.pbio.3000838
 - **Species:** P. anubis (captive), compared with humans.
 - **Population / site:** SNPRC colony, San Antonio (founded in the 1960s from southern Kenya). 29 olive baboons in two 3-generation pedigrees: 12 focal F1 trios, with F2 offspring to verify transmission. Human comparison: 26 individuals in three 3-generation families (10 focal trios).
+- **Sites:** `US-snprc`
 - **Data:** WGS at mean ~45× (baboons) and ~24× (humans). Analyses restricted to ~1.6 Gb of human–baboon orthologous, well-covered sequence.
 - **Methods:**
   - Identical DNM-calling pipelines in both species.

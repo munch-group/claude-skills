@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajp.20896
 - **Species:** P. kindae × P. ursinus griseipes.
 - **Population / site:** Kafue River drainage, central Zambia, including Kafue NP, Ngoma, Lake Itezhi-Tezhi and the Musa River, plus Choma in the Zambezi valley. Dry-season surveys in 1999, 2002, 2004 and 2006–2008.
+- **Sites:** `ZM-choma`, `ZM-kafue`
 - **Data:**
   - Visual phenotype surveys of baboon groups at 48 sites.
   - 164 faecal samples from 29 sites. mtDNA HV1 typed for 148. Molecular sexing for 131 (88 male). Y chromosome typed for 70 males using TSPY SNPs (3 diagnostic sites) and the DYS576 microsatellite. 55 males had both mtDNA and Y.

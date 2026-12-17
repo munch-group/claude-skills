@@ -4,6 +4,7 @@
 - **DOI:** 10.1101/gr.247122.118
 - **Species:** P. anubis, P. cynocephalus and hybrids (captive).
 - **Population / site:** SNPRC, San Antonio. Founded in the 1960s from about 200 wild-caught olive and yellow baboons from southern Kenya, near the olive–yellow admixture zone. The pedigree has 16,973 individuals born 1966–2015 over seven generations.
+- **Sites:** `US-snprc`
 - **Data:**
   - WGS of 100 animals (21–42×, mean 33.5×): 33 founders and 67 captive-born descendants. Mapped to Panu_2.0, with liftOver chains to Panu_3.0.
   - 56.4 M raw SNPs; 20.35 M high-quality biallelic autosomal SNPs, >10.5 M of them common among founders.

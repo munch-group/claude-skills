@@ -8,6 +8,7 @@
   - Mixed groups along the zone: Mwengwa Rapids, Malala Camp, Musa Bridge, Top Musa, North Nkala Road, Ngoma Airstrip.
   - Mostly chacma: Dendro Park, Nanzhila Plains.
   - Pure chacma references: Choma and Lower Zambezi NP, far from the zone.
+- **Sites:** `ZM-choma` (1 site), `ZM-kafue` (9 sites), `ZM-lower-zambezi` (1 site) — 11 sampling sites in all: `scripts/geo.py paper chiou-2021-kafue`
 - **Data:** ddRADseq of 129 animals (123 after QC); faecal DNA enriched with FecalSeq. The final LD-pruned set is 14,642 SNPs in Methods; the abstract and Results say 14,962. Mean depth 41.9×. Mapped to Panu_2.0.
 - **Methods:**
   - Population structure: MDS and ADMIXTURE (best K = 2). The Q value is used as a hybrid index (0 = Kinda, 1 = chacma).

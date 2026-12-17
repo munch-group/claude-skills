@@ -7,6 +7,7 @@
   - Amboseli, Kenya: 442 animals born 1969–2016, about 9 generations of hybrids.
   - Reference/unadmixed: Mikumi (Tanzania) yellow, Maasai Mara anubis, Aberdares (central Kenya).
   - Captive: 33 SNPRC animals (31 founders) and 6 WNPRC animals.
+- **Sites:** `KE-aberdares`, `KE-amboseli`, `KE-masai-mara`, `TZ-mikumi`, `US-snprc`, `US-wanprc`
 - **Data:**
   - New resequencing of 430 wild baboons: 17 high-coverage (mean 22.5×) and 413 low-coverage (mean 1.04×).
   - Plus published genomes from Amboseli (22), Mikumi (5), Maasai Mara (7) and Aberdares (2), and the 39 captive genomes.

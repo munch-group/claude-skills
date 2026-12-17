@@ -4,6 +4,7 @@
 - **DOI:** 10.7554/eLife.50989
 - **Species:** All six Papio species.
 - **Population / site:** Review. Draws on long-term field sites (Amboseli; Okavango and other chacma sites; Kafue for Kinda; Niokolo-Koba for Guinea; hamadryas in Ethiopia) and on the SNPRC colony.
+- **Sites:** `BW-moremi`, `KE-amboseli`, `SN-niokolo-koba`, `US-snprc`, `ZM-kafue`
 - **Data:** None new (review).
 - **Methods:** Narrative review.
 - **Main findings:**

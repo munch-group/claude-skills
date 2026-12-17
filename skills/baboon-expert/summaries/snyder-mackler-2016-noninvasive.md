@@ -4,6 +4,7 @@
 - **DOI:** 10.1534/genetics.116.187492
 - **Species:** P. cynocephalus (Amboseli; admixed yellow), plus 8 P. papio faecal samples as a cross-species test.
 - **Population / site:** Amboseli Baboon Research Project, Kenya. 54 individually known animals: 48 in an independently built extended pedigree, plus two (LIT, HAP) with paired blood DNA.
+- **Sites:** `KE-amboseli`
 - **Data:** Faecal DNA (fDNA) with ~2% endogenous baboon DNA on average (0.19–8.37% by qPCR). Two capture rounds: 24 and 28 samples. Mapped to Pcyn1.0 (33,120 contigs).
 - **Methods:**
   - In-house biotinylated RNA baits transcribed from blood DNA. A duplex-specific nuclease (DSN) step removes repetitive, low-complexity templates (multi-mapping reads fall from 19.2% to 7.5%).

@@ -6,6 +6,7 @@
 - **Population / site:**
   - The mummy assemblage is from Gabbanat el-Qurud ("Valley of the Monkeys"), Thebes, Egypt. One mummy in it is radiocarbon dated to 803–544 cal BCE (25th Dynasty / Late Period); it is now in the Musée des Confluences, Lyon.
   - Historic museum specimens were collected 1855–1978.
+- **Sites:** `EG-thebes`
 - **Data:**
   - Sampled: 10 mummies and 21 historic specimens. Successful complete mitogenomes: 1 mummy (MHNL 51000172) and 14 historic specimens. The mummy's mitogenome came from capture enrichment and shotgun sequencing; the median final depth across the dataset was 37×.
   - Combined with published mitogenomes and georeferenced partial mtDNA: 644 HVRI sequences and cyt b.

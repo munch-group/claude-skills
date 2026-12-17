@@ -4,6 +4,7 @@
 - **DOI:** 10.1002/ajpa.24686
 - **Species:** P. cynocephalus × P. anubis (Amboseli hybrids, majority yellow ancestry).
 - **Population / site:** Amboseli, Kenya. Pregnancies followed November 1976 to December 2021 in 23 social groups (fission and fusion products of two original groups; 3 were semi-provisioned).
+- **Sites:** `KE-amboseli`
 - **Data:** 1,020 pregnancies in 175 females (1–18 per female, mean 6), scored as fetal loss (miscarriage or stillbirth) or live birth. Genome-wide ancestry came from WGS-based estimates (Vilgalys et al. 2022). Also age, rank, group size, rainfall, maximum temperature and habitat quality (before vs after a home-range shift).
 - **Methods:** Binomial mixed-effects models of fetal loss. Ancestry entered as linear and quadratic terms, or as a binary recent vs historic hybrid status.
 - **Main findings:**

@@ -59,3 +59,11 @@ least one, for 'any') and none under Should not load did.
 | B46 | baboon-expert ↔ sex-chromosome-evolution | baboon-expert | sex-chromosome-evolution | none | `baboon-expert` |
 | B47 | baboon-expert ↔ meiosis-spermatogenesis | meiosis-spermatogenesis | none | baboon-expert | `meiosis-spermatogenesis` |
 | B48 | sperm-chromatin | none | none | sperm-chromatin | `sperm-chromatin` |
+
+## Pending
+
+- First full run (2026-12-17, Opus 5.5): 44/48 passed. All failures were
+  tests needing two skills (B06, B19, B30, B43): only one loaded, likely
+  because skill bodies were still stubs. Rerun the nine two-skill tests
+  with `--repeat 3` once skills have content:
+  `scripts/run-boundary-evals.py B06 B09 B16 B19 B25 B30 B40 B43 B45 --repeat 3`

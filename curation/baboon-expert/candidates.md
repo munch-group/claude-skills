@@ -1,6 +1,6 @@
 # Baboon-expert: candidate papers for approval
 
-Approved 2026-12-17: all 55 core and 26 maybe, plus 10 added from Kasper's PDFs (sections C, D, G).
+Approved 2026-12-17: all 55 core and 25 of 26 maybe (Loisel et al. 2006 dropped: functional), plus 10 added from Kasper's PDFs (sections C, D, G).
 Scope: no functional genomics or methylation; fossils, morphology/physiology, ranges and reproductive biology are in.
 Source: PubMed searches, December 2026, plus Kasper's PDF folder.
 "Open": yes = full text in PubMed Central; pdf = supplied by Kasper; blank = needs a PDF or a legal open copy (see needed-pdfs.md).
@@ -146,7 +146,6 @@ Source: PubMed searches, December 2026, plus Kasper's PDF folder.
 | Paper | Journal | Content | Open |
 |---|---|---|---|
 | [Storz et al., 2001](https://doi.org/10.1093/jhered/92.6.497) | J Hered | Ne for loci with different modes of inheritance |  |
-| [Loisel et al., 2006](https://doi.org/10.1073/pnas.0607662103) | Proc Natl Acad Sci U S A | Ancient polymorphism in MHC-DQA1 regulatory region | yes |
 | [Tung et al., 2009](https://doi.org/10.1038/nature08149) | Nature | Selection on DARC (malaria resistance) in wild baboons |  |
 | [Snyder-Mackler et al., 2016](https://doi.org/10.1534/genetics.116.187492) | Genetics | Method: genome-wide sequencing from non-invasive samples | yes |
 | [Städele et al., 2016](https://doi.org/10.1002/ajp.22537) | Am J Primatol | Guinea: maternal kin bias (relatedness) |  |

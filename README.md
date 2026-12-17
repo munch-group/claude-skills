@@ -40,6 +40,7 @@ skills/<name>/
     summaries/               baboon-expert only: one file per paper (see TEMPLATE.md)
 shared/conventions.md        notation and terminology used across skills
 evals/<name>/questions.md    test questions with known answers
+evals/BOUNDARIES.md          index of routing tests between neighbouring skills
 scripts/
     validate.py              check all or selected skills
     package.sh               build dist/<name>.zip
@@ -70,7 +71,9 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
    Claude Code session. Edits show up without reinstalling, since the
    install is a symlink. Remove with `scripts/install-local.sh --uninstall`.
 4. Check it with the questions in `evals/<name>/questions.md`, with and
-   without the skill, and check the boundary questions load the right skill.
+   without the skill. After changing any description, rerun the routing
+   tests in `evals/BOUNDARIES.md`: each prompt lists which skills must,
+   may and must not load. Tests marked ⚠ cover boundaries not yet decided.
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.

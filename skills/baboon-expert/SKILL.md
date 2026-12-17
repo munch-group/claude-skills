@@ -3,7 +3,7 @@ name: baboon-expert
 description: |-
   Literature knowledge base on wild baboons (genus Papio), starting with genomics: the six commonly recognised species (hamadryas, anubis/olive, yellow, chacma, Guinea, Kinda) and their populations and study sites (e.g. Amboseli), hybrid zones and documented admixture history, phylogeny and divergence times, reference genomes and population-genomic datasets, and structured summaries of individual papers (species, population, data, methods, main findings, DOI). Use when the user asks what is known about baboons, which study or dataset to cite, what a specific baboon paper found, or how baboon taxon and population names map onto each other.
   Not for how to run or interpret a method in general, even on baboon data (use the method skill: admixture-introgression, demographic-inference, arg-inference or simulation).
-  Not for sex-chromosome conflict theory (use sex-chromosome-conflict).
+  Not for general sex-chromosome or germline biology (use sex-chromosome-evolution, meiosis-spermatogenesis or sperm-chromatin).
 ---
 
 # Baboon expert

@@ -1,11 +1,12 @@
 ---
 name: coalescent-theory
 description: |-
-  Coalescent and population-genetic theory in the user's notation: Wright-Fisher and Moran models and diffusion limits, the Kingman coalescent, variable population size, the structured coalescent, the coalescent with recombination and ARGs as mathematical objects, SMC and SMC' including analytic derivation of their transition densities, incomplete lineage sorting (ILS) under the multispecies coalescent, and fixation probabilities. Use when the user wants a result derived, checked or explained, a manuscript formula verified, or notation chosen. Theory, not software.
+  Coalescent and population-genetic theory in the user's notation: Wright-Fisher and Moran models and diffusion limits, the Kingman coalescent, variable population size, the structured coalescent, the coalescent with recombination and ARGs as mathematical objects, SMC and SMC' including analytic derivation of their transition densities, ILS under the multispecies coalescent, and fixation probabilities. Use to derive, check or explain a result, verify a manuscript formula, or choose notation. Theory, not software.
   Not for phase-type or subintensity-matrix formulations, including SMC' transition matrices built with matrix methods (use phase-type-coalescent).
-  Not for inferring ARGs from data or using tskit (use arg-inference).
+  Not for inferring ARGs or using tskit (use arg-inference).
   Not for telling ILS from introgression in data (use admixture-introgression).
-  Not for X-linked or meiotic-drive fixation dynamics (use sex-chromosome-conflict).
+  Not for X-linked or drive-specific dynamics (use sex-chromosome-evolution).
+  Not for the cell biology of meiotic recombination (use meiosis-spermatogenesis).
   Not for writing simulations (use simulation).
 ---
 

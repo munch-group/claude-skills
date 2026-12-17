@@ -15,15 +15,20 @@ results, the user's own methods), not textbook material.
 | `coalescent-theory` | WF/Moran, coalescent, structured coalescent, ARGs, SMC/SMC', ILS, fixation probabilities. Derivations and notation, not software. |
 | `phase-type-coalescent` | Subintensity matrices, moments, Laplace transforms, SVGD inference, Phasic conventions. |
 | `arg-inference` | Relate, tsinfer/tsdate, SINGER, ARGweaver, Threads, tskit, accuracy benchmarks. |
-| `demographic-inference` | PSMC/MSMC2, SMC++, moments/dadi, fastsimcoal2. |
-| `admixture-introgression` | f-statistics/qpAdm, local ancestry (incl. the tree-sequence LAI method), archaic segments, sex-biased introgression from X vs autosomes. |
+| `demographic-inference` | PSMC/MSMC2, SMC++, moments/dadi, fastsimcoal2; recombination maps from population or pedigree data. |
+| `admixture-introgression` | f-statistics/qpAdm, local ancestry (incl. the tree-sequence LAI method), archaic segments; methods only, including running them on X data. |
 | `simulation` | msprime, SLiM, stdpopsim. |
-| `sex-chromosome-conflict` | Meiotic drive, X/Y conflict, spermatogenesis genes, X-linked sweeps. |
+| `sex-chromosome-evolution` | Drive and X/Y conflict as evolution, ampliconic gene family evolution, X-linked sweeps, X/A diversity and ancestry (incl. sex-biased introgression). |
+| `meiosis-spermatogenesis` | Cell biology of meiosis and male germline development: recombination mechanism, MSCI/PSCR, stage-specific expression, testis atlases. |
+| `sperm-chromatin` | Histone-to-protamine transition, protamines, retained histones, sperm nuclear organisation, protamine evolution. |
 | `baboon-expert` | Literature base on wild baboons (Papio): overview, glossary, one structured summary per paper. |
 
 The `description` in each `SKILL.md` decides when Claude loads the skill.
 Each ends with "Not for X (use other-skill)" lines where skills border on
-each other.
+each other. The boundaries follow one rule: what is known or why it
+happens goes to the subject skill (biology, taxon); how to compute or
+derive it goes to the method or theory skill. Germline gene families each
+have one owning skill, listed in `shared/conventions.md`.
 
 ## Layout
 

@@ -4,7 +4,7 @@ description: |-
   Simulating genomic data with msprime, SLiM and stdpopsim: current APIs and changes between versions, msprime Demography objects and the demography debugger, recombination and mutation maps, selection and sweeps in SLiM, tree-sequence recording, recapitation and mutation overlay via pyslim, stdpopsim species, models, genetic maps and DFEs (and adding new ones), and performance and scaling. Use whenever the main task is writing, fixing, checking or speeding up a simulation, including simulations made to test methods covered by the other skills.
   Not for the theory a simulation is meant to check (use coalescent-theory or phase-type-coalescent).
   Not for running a specific inference method on simulated output (use that method's skill: arg-inference, demographic-inference or admixture-introgression).
-  Not for the biology of meiotic drive or X-linked sweeps being modelled (use sex-chromosome-conflict).
+  Not for the biology of meiotic drive or X-linked sweeps being modelled (use sex-chromosome-evolution).
 ---
 
 # Simulation

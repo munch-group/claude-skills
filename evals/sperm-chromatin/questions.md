@@ -1,4 +1,4 @@
-# Evals: sex-chromosome-conflict
+# Evals: sperm-chromatin
 
 > Status: scaffold. Questions are TODO.
 
@@ -18,7 +18,7 @@ Format:
 - Kind: knowledge | trigger | boundary
 - Prompt: the question as the user would ask it
 - Expected answer: the key facts a correct answer must contain
-- Should load: sex-chromosome-conflict (or the neighbouring skill, for boundary questions)
+- Should load: sperm-chromatin (or the neighbouring skill, for boundary questions)
 - Source: paper DOI, doc URL or "user"
 ```
 

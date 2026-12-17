@@ -27,7 +27,7 @@ Not in PubMed Central and no legal open copy found.
 | [Szmulewicz et al., 1999](https://doi.org/10.1002/(SICI)1096-8644(199905)109:1<1::AID-AJPA1>3.0.CO;2-X) | `szmulewicz-1999-awash-alu.pdf` |
 | [Tung et al., 2009](https://doi.org/10.1038/nature08149) | `tung-2009-darc.pdf` |
 
-## Free, but the site blocks automated downloads (9)
+## Free, but the site blocks automated downloads (11)
 
 These are open (publisher open access or repository copies); a browser download works.
 
@@ -42,3 +42,7 @@ These are open (publisher open access or repository copies); a browser download 
 | [Storz et al., 2001](https://doi.org/10.1093/jhered/92.6.497) | `storz-2001-inheritance.pdf` |
 | [Storz et al., 2002](https://doi.org/10.1093/oxfordjournals.molbev.a004022) | `storz-2002-decline.pdf` |
 | [Storz et al., 2002](https://doi.org/10.1111/j.0014-3820.2002.tb01392.x) | `storz-2002-ne.pdf` |
+| [Bergey et al., 2016](https://doi.org/10.1073/pnas.1525530113) | `bergey-2016-dopamine.pdf` |
+| [Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257) | `hammond-2006-dispersal.pdf` |
+
+Bergey 2016 and Hammond 2006 are in PubMed Central (PMC4896724, PMC1560213), but PMC returned server errors and its API serves only their abstracts.

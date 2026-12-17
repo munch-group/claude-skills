@@ -1,6 +1,6 @@
 # Jordan et al. 2018: whole-genome Alu insertion phylogeny of Papio
 
-- **Citation:** [Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3). A computational reconstruction of Papio phylogeny using Alu insertion polymorphisms. *Mobile DNA* 9: 13.
+- **Citation:** [Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3). A computational reconstruction of Papio phylogeny using Alu insertion polymorphisms. *Mobile DNA* 9.
 - **DOI:** 10.1186/s13100-018-0118-3
 - **Species:** All six Papio species, two individuals each. Outgroup: rhesus macaque (the Mmul8.0.1 reference animal).
 - **Population / site:** Baboon Genome Analysis Consortium WGS panel (the same animals as rogers-2019-genomes), downloaded from SRA.

@@ -1,6 +1,6 @@
 # Kopp et al. 2014: social systems and mtDNA structure across baboon species
 
-- **Citation:** [Kopp et al., 2014](https://doi.org/10.1007/s10764-013-9725-5). The influence of social systems on patterns of mitochondrial DNA variation in baboons. *International Journal of Primatology* 35: 210–225.
+- **Citation:** [Kopp et al., 2014](https://doi.org/10.1007/s10764-013-9725-5). The influence of social systems on patterns of mitochondrial DNA variation in baboons. *International Journal of Primatology* 35.
 - **DOI:** 10.1007/s10764-013-9725-5
 - **Species:** P. papio, P. hamadryas, P. anubis, P. cynocephalus, P. ursinus.
 - **Population / site:** Range-wide georeferenced samples. The sampling location ("deme") is used as a proxy for social group.

@@ -1,6 +1,6 @@
 # Mathieson et al. 2020: a 5,800-year-old chacma baboon genome from Lesotho
 
-- **Citation:** [Mathieson et al., 2020](https://doi.org/10.1093/gbe/evaa019). An ancient baboon genome demonstrates long-term population continuity in southern Africa. *Genome Biology and Evolution* 12: 407–412.
+- **Citation:** [Mathieson et al., 2020](https://doi.org/10.1093/gbe/evaa019). An ancient baboon genome demonstrates long-term population continuity in southern Africa. *Genome Biology and Evolution* 12.
 - **DOI:** 10.1093/gbe/evaa019
 - **Species:** P. ursinus (ancient). Comparisons with all six Papio species and T. gelada.
 - **Population / site:** Ha Makotoko rock shelter, western Lesotho, near the present Cape/grey-footed chacma (ursinus/griseipes) contact zone. A proximal phalanx directly dated to ~5,800 cal BP.

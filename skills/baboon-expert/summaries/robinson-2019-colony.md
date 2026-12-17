@@ -1,6 +1,6 @@
 # Robinson et al. 2019: 100 high-coverage genomes from the SNPRC baboon colony
 
-- **Citation:** [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118). Analysis of 100 high-coverage genomes from a pedigreed captive baboon colony. *Genome Research* 29: 848–856.
+- **Citation:** [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118). Analysis of 100 high-coverage genomes from a pedigreed captive baboon colony. *Genome Research* 29.
 - **DOI:** 10.1101/gr.247122.118
 - **Species:** P. anubis, P. cynocephalus and hybrids (captive).
 - **Population / site:** SNPRC, San Antonio. Founded in the 1960s from about 200 wild-caught olive and yellow baboons from southern Kenya, near the olive–yellow admixture zone. The pedigree has 16,973 individuals born 1966–2015 over seven generations.

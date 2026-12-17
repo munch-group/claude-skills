@@ -27,8 +27,10 @@ Usage:
 
 Results go to evals/results/boundaries-<time>.json (git-ignored) and a
 summary is printed. Exit status is 1 if any test failed or errored.
-Cost: about $0.35 per prompt on Opus (measured December 2026); the run prints
-the total.
+Usage: sessions run on whatever Claude Code is signed in with; on a
+subscription they count toward usage limits. The printed dollar figure is
+Claude Code's API-equivalent estimate (about $0.35 per prompt on Opus,
+measured December 2026), not a charge.
 """
 from __future__ import annotations
 
@@ -287,14 +289,14 @@ def main() -> int:
         print("| " + " | ".join(r) + " |")
     n_runs = sum(len(v) for v in runs.values())
     print(f"\n{n_runs - n_fail - n_err}/{n_runs} runs passed, {n_fail} failed, "
-          f"{n_err} errors; cost ${total_cost:.2f}; {time.time() - started:.0f}s")
+          f"{n_err} errors; API-equivalent ${total_cost:.2f}; {time.time() - started:.0f}s")
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     out = RESULTS_DIR / f"boundaries-{datetime.now():%Y%m%d-%H%M%S}.json"
     out.write_text(json.dumps({
         "run_at": datetime.now().isoformat(timespec="seconds"),
         "model": args.model or "default", "repeat": args.repeat,
-        "answer_hint": ANSWER_HINT, "total_cost_usd": round(total_cost, 4),
+        "answer_hint": ANSWER_HINT, "api_equivalent_usd": round(total_cost, 4),
         "results": records}, indent=2, ensure_ascii=False))
     print(f"results: {out.relative_to(REPO)}")
     return 1 if (n_fail or n_err) else 0

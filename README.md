@@ -80,7 +80,10 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
    Each prompt is a fresh `claude -p` session that sees all skills in
    `skills/` and may use only the Skill tool; the runner records which
    skills loaded and judges them. Results go to `evals/results/`
-   (git-ignored). A full run costs about $15–20 on Opus.
+   (git-ignored). Sessions run on whatever Claude Code is signed in with;
+   on a subscription they count toward usage limits. The dollar figure the
+   runner prints is Claude Code's API-equivalent estimate, not a charge
+   (a full run is roughly $15–20 equivalent on Opus).
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.

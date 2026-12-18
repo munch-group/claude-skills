@@ -95,8 +95,10 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.
-6. Upload the ZIP in Claude (Settings → Capabilities → Skills). Uploading
-   a new version replaces the old one.
+6. Upload the ZIP in Claude: Plugins in the sidebar (or claude.ai/plugins)
+   → Add → Upload plugin. The skill then appears under Your plugins.
+   Skills that run scripts need code execution on (Settings →
+   Capabilities, "Create and edit files").
 
 ### What validate.py checks
 

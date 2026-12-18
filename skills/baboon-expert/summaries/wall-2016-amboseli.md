@@ -24,7 +24,7 @@
      - HAP is 19% anubis: 67.6% pure yellow, 26.1% mixed, 6.3% pure anubis. His ancestors predate the 1982 immigration wave.
      - FST checks confirm the tract calls, and heterozygosity is elevated in mixed tracts.
   4. Ancestry tracts are short:
-     - The two halves of each 200-kb window disagree in 17–31% of cases.
+     - The two halves of each 200-kb window disagree in 17–31% of regions per individual (mean agreement 77.6%).
      - Mean tract length is 233–421 kb on scaffolds >4 Mb.
      - This fits admixture hundreds of generations ago.
   5. S/(S+F) has the expected mean (0.369) but far greater variance than isolation–migration or equilibrium island models (0.100 vs 0.043/0.049). Secondary-contact models can fit; the interpretation is intermittent contact repeated many times.
@@ -32,6 +32,8 @@
      - The 1980s hybridisation wave is one episode in a recurrent process.
      - The narrow hybrid zone coexists with gene flow despite no known hybrid fitness costs and no clear barriers.
      - This rejects a purely recent-contact (recent anubis range expansion) explanation.
+     - The non-Amboseli SNPRC pair (SWY vs SWA) shows a similar signal, so historical gene flow is not confined to Amboseli.
+     - The data support an origin of the "ibean" yellow morphotype through ancient anubis × yellow admixture.
 - **Caveats / notes:**
   - The fragmented assembly and lack of a genetic map prevent dating tracts in generations. Later done with DATES (vilgalys-2022-selection: ~283 generations) using the map in wall-2022-recombination.
   - Small sample. Coverage figures in the PDF text extraction are partly garbled (read here as ~47×, ~19.6× and ~2×).

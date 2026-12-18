@@ -22,7 +22,7 @@
   3. Divergence times:
      - Clade Z: Ethiopian vs (Arabian + coastal Eritrean) 150.4 kya (95% CI 221.8–87.5). Arabian vs coastal Eritrean 77.2 kya (119.1–41.4). First split within Arab_Z 54.7 kya.
      - Clade Y: Arabian vs Eritrean 61.6 kya (96.4–28.1). First split within Arab_Y 30.6 kya.
-     - The colonisation window is therefore ~150–31 kya (Late Pleistocene). This spans sea-level lowstands around 130 kya (MIS 6) and 65 kya (MIS 4).
+     - The colonisation window is therefore ~150–31 kya (mostly Late Pleistocene; the abstract says 130–12 kya). This spans sea-level lowstands around 130 kya (MIS 6) and 65 kya (MIS 4).
   4. Interpretation:
      - The two Arabian clades are best explained by two colonisations, with Arab_Z first.
      - Arab_Z haplotypes at Dada, the Eritrean coast nearest Bab-el-Mandab, indicate a southern-route crossing and possibly back-migration to Africa.

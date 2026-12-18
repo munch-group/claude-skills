@@ -14,10 +14,10 @@
   4. Tree: chacma is sister to all others; yellow is sister to an unresolved northern clade (olive, Guinea, hamadryas). The olive+hamadryas node has posterior 46%.
   5. G-PHoCS dates the root (chacma split) at 1.3–1.5 Ma, yellow vs north at 0.9–1.2 Ma, and the olive/Guinea/hamadryas split within the last 0.5 Ma (possibly 0.19 Ma).
   6. Ancestral Ne is about 37,000–73,000. Modern Ne: olive ~40,000, hamadryas ~31,000, yellow up to ~94,000, Guinea ~11,000, chacma ~7,000.
-  7. Gene flow is highest between olive and yellow and runs mainly from olive into neighbouring forms (Guinea, hamadryas, yellow).
+  7. Gene flow is highest between olive and yellow and is estimated to run mainly from olive into neighbouring forms; only olive→yellow has a 95% HPD excluding zero (Table 7).
 - **Caveats / notes:**
   - Few loci. Most samples are captive animals of uncertain wild origin.
-  - Chacma come from a single southern population, and Kinda, northern chacma, southern yellow and western olive are missing. The chacma-basal topology therefore probably reflects which populations were sampled. Whole-genome studies (rogers-2019-genomes, sorensen-2023-coancestry) instead find a north–south first split.
+  - Chacma come from two Cape populations (South Africa), nearly monomorphic for mtDNA, and Kinda, northern chacma, southern yellow and western olive are missing. Our note (not the paper's): the chacma-basal topology may reflect which populations were sampled. The authors' own caveat is that ancient olive–yellow gene flow could distort the tree, and yellow's position needs southern samples. Whole-genome studies (rogers-2019-genomes, sorensen-2023-coancestry) instead find a north–south first split.
   - Transposable-element FST is biased upward for olive, because the insertions were found in an olive-derived genome.
 - **Topics:** nuclear loci, multilocus coalescent, G-PHoCS, *BEAST, species tree, effective population size, divergence times, L1, Alu, SNPRC colony, captive samples
 - **Source read:** full text (published version)

@@ -7,7 +7,7 @@
 - **Sites:** none (no field locality)
 - **Data:**
   - mtDNA: COI, COII and 12S rRNA concatenated (1,486 bp), matching the loci published for the kipunji.
-  - Nuclear: α1,3-GT, TSPY, LPA, CD4 and Xq13.3 concatenated (4,486 bp; 11 sequences, one per Papio species).
+  - Nuclear: α1,3-GT, TSPY, LPA, CD4 and Xq13.3 concatenated (4,486 bp; 11 sequences: one per Papio species (5) and 6 from other papionin genera, including the kipunji).
 - **Methods:** NJ/MP/ML/Bayesian trees; KH and SH topology tests; Bayesian dating on mtDNA only.
 - **Main findings:**
   1. mtDNA: the kipunji is **nested within Papio**. It clusters with southern yellow (S Tanzania, Malawi, Zambia) and northern chacma (Zimbabwe, N Namibia, N RSA) haplotypes, the populations geographically nearest to it.

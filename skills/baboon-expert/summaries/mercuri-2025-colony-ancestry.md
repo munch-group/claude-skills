@@ -1,6 +1,6 @@
 # Mercuri et al. 2025: hamadryas and other unexpected ancestry in the SNPRC colony
 
-- **Citation:** [Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096). A reassessment of the genomic ancestry of the world's largest captive baboon colony. *American Journal of Primatology*.
+- **Citation:** [Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096). A reassessment of the genomic ancestry of the world's largest captive baboon colony. *American Journal of Primatology* 87: e70096.
 - **DOI:** 10.1002/ajp.70096
 - **Species:** Captive P. anubis × P. cynocephalus colony, compared with all six Papio species.
 - **Population / site:** SNPRC, San Antonio. Colony history:
@@ -12,7 +12,7 @@
 - **Data:**
   - WGS of 881 colony animals (kendall-2024-colony-ancestry), including the 33 high-coverage founders of robinson-2019-colony.
   - 812 assembled mitogenomes.
-  - A Papio diversity panel (PDP) drawn from rogers-2019-genomes, sorensen-2023-coancestry and others.
+  - A Papio diversity panel (PDP) of 13 genomes from sorensen-2023-coancestry (10), wall-2016-amboseli (1) and Chiou et al. 2022 (2 hamadryas); reference mitogenomes from Zinner, Rogers 2019, Roos 2021 and others.
 - **Methods:**
   - Mitogenome phylogeny.
   - ADMIXTURE with K = 5 as the working level, plus projection of non-founders.

@@ -1,6 +1,6 @@
 # Santander et al. 2022: genome of a Gorongosa (Mozambique) baboon; complex ursinus–cynocephalus relationships
 
-- **Citation:** [Santander et al., 2022](https://doi.org/10.1186/s12862-022-01999-7). Genomic variation in baboons from central Mozambique unveils complex evolutionary relationships with other Papio species. *BMC Ecology and Evolution* 22.
+- **Citation:** [Santander et al., 2022](https://doi.org/10.1186/s12862-022-01999-7). Genomic variation in baboons from central Mozambique unveils complex evolutionary relationships with other Papio species. *BMC Ecology and Evolution* 22: 44.
 - **DOI:** 10.1186/s12862-022-01999-7
 - **Species:** Gorongosa baboons (traditionally P. ursinus griseipes), compared with all six Papio species.
 - **Population / site:** Gorongosa National Park, central Mozambique (>200 troops). Morphology suggests a mix of ursinus and cynocephalus traits (martinez-2019-gorongosa).
@@ -27,7 +27,7 @@
   5. PSMC: GNP and chacma Ne curves diverge ~500 kya, and GNP fluctuates between 500 and 100 kya. These fluctuations could reflect admixture or ancient structure.
   6. Interpretation: complex, possibly male-biased, old gene flow between Gorongosa baboons and cynocephalus-related lineages, with indirect northern input, plus population structure within P. ursinus. The autosome–X imbalance would imply cynocephalus → Gorongosa male introgression, the opposite direction to the nuclear-swamping model for northern chacma.
 - **Caveats / notes:**
-  - One high-coverage individual, and the chacma references are captive animals of unknown origin.
+  - One high-coverage individual, and the chacma references were sampled in captivity. The authors note that the X-vs-autosome imbalance could alternatively reflect male hybrid sterility (not reported in Papio hybrid zones), and that the young Y dates may partly reflect sparse Y sampling.
   - Admixture signals conflict across methods.
   - Followed by caldon-2025-mozambique (more Mozambique genomes) and contrasted with sorensen-2023-coancestry.
 - **Topics:** Gorongosa, Mozambique, chacma baboon, yellow baboon, admixture, D statistics, f4 ratio, qpGraph, Y chromosome, mtDNA, PSMC, male-biased gene flow, X chromosome, population structure

@@ -18,6 +18,8 @@
   5. Proposed signature for recognising hybrid zones in fossil samples (including hominins): high variation, novel morphologies, and frequent dental and sutural anomalies, rather than simple intermediacy.
 - **Caveats / notes:**
   - Very few purebred yellow skulls; sexes pooled for heterosis tests.
+  - The authors find the nonmetric anomalies a more sensitive signal of hybridization than heterosis, and caution against rejecting hybrid status for lack of heterosis. Whether the anomalies persist past F1 is left open (no B1 had supernumerary teeth).
+  - Of the four museum natural hybrids, TM 4078 spent much of its adult life in a zoo; the other three were wild-shot.
   - Divergence time of olive and yellow taken as about 160 ka from newman-2004-mtdna (or 0.5–1 Ma).
   - Colony animals are olive-dominated and include hybrids of known pedigree (see robinson-2019-colony, kendall-2024-colony-ancestry). Wild hybrid morphology: ackermann-2014-phenotype; Awash hybrid zone: phillips-conroy-1986-awash.
 - **Topics:** hybridization, hybrid phenotype, heterosis, supernumerary teeth, dental anomalies, skull morphology, SFBR, SNPRC, colony, pedigree, olive baboon, yellow baboon, chacma baboon, Malawi, Zimbabwe, hominin evolution, fossil record

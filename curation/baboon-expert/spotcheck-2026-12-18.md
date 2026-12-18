@@ -53,3 +53,40 @@ Tables S1–S2 (not available).
 Implication for the other 66 summaries: about a quarter may hold one
 misattribution-type error. Worth a second pass if the skill is to be
 shared widely.
+
+## Second pass: the other 66 summaries
+
+Eight more independent checkers covered the remaining 66 summaries with
+the same brief (8–9 papers each, balanced by text length). Every flagged
+quote was confirmed in the paper text before fixing.
+
+Result: 2 factual errors, both in descriptive fields
+(boissinot-2014-nuclear said chacma came from one population, not two
+Cape populations; burrell-2009-kipunji said no field localities, but
+Table 1 gives seven, now in the gazetteer). Four more items were
+unsupported statements: an invented "78%" in cox-2006-linkage; "small
+testes" listed as a hamadryas-only trait in jolly-2020-philopatry;
+fischer-2019-review site list naming sites the review never mentions;
+a cross-reference to Rogers 2019 presented as Jordan 2018's own claim.
+Clean: 13 summaries. The other 51 had minor issues: dropped hedges
+("suggests", "likely", "weakly"), wrong denominators or sample framing,
+missing secondary results, and incomplete citations (11 now have pages
+or article numbers). Every number in the main findings matched.
+
+Synthesis fixes: overview (Boissinot is 12 autosomal loci, not 15, and the
+chacma-first explanation was ours; Elton agrees rather than contrasts;
+colony "persist past F1" split by paper; Steely founders vs descendants;
+Städele "only weakly"; Lawson Handley low Y variation is low male Ne, not
+gene flow; Santander Y dates hedged). Glossary: 13 rows (allotaxon is
+Grubb's term; Nagel's MHI had eight characters; abduction at Awash
+undemonstrated; consortship vs paternity; heuglini not clade J per Zinner
+2011; P. izodi stem P/L/R/T; Disotell gives no dates; LCLAE naming; SNPRC
+origin; griseipes species proposal; colony name trap; invasive anubis).
+
+Not applied: Roos 2021 and Mathieson 2020 volume/pages (not in the texts),
+Chamafumba GMA (no coordinates in the gazetteer), and optional extra
+results listed in the reports (e.g. Jolly 2001 "Seedeaters" analogy,
+Gilbert 2018 sample counts, Cox 2006 PHA17 coverage).
+
+Across all 87: 9 factual errors in 8 summaries, about 4 unsupported
+statements, and many hedging and completeness issues, all fixed.

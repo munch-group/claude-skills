@@ -23,9 +23,9 @@
      - All clades coalesce 316–443 kyr ago. Within clades: 85–119 kyr (clade 1), 156–219 kyr (clade 2), 86–120 kyr (clade 3).
      - Arabia–Africa divergence: ~316–443 kyr for clade 1 and ~156–219 kyr for clade 2 (minimum 85–120 kyr).
   4. Interpretation:
-     - Hamadryas have been in Arabia far longer than 10 kyr, so human transport or recent colonisation is rejected.
+     - Hamadryas have been in Arabia far longer than 10 kyr, which argues against human transport or recent colonisation, though the authors are cautious given the lack of Yemeni and southern/eastern African samples. Clade 2 probably reached Arabia in a later crossing than clade 1.
      - A northern (Sinai) route is not supported: northern Saudi and Eritrean samples are distinct.
-     - Colonisation was via Bab el-Mandeb land bridges during glacial low stands (~18, 130, 270, 340 and 440 ka).
+     - A southern route via Bab el-Mandeb land bridges (formed during glacial low stands ~18, 130, 270, 340 and 440 ka) is most probable; 18 ka is unlikely, and matching the clade 1 MRCA to the ~130 ka low stand is tentative.
      - Clade 1 is star-like with a smooth mismatch: a recent expansion after a glacial bottleneck. Hamadryas are absent where rainfall is <100 mm/yr.
      - Arabian populations deserve higher conservation status.
   5. AMOVA: ~44% of variation lies between Eritrea and Saudi Arabia (41% when clades are nested).

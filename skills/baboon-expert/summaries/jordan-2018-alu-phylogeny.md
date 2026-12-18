@@ -1,6 +1,6 @@
 # Jordan et al. 2018: whole-genome Alu insertion phylogeny of Papio
 
-- **Citation:** [Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3). A computational reconstruction of Papio phylogeny using Alu insertion polymorphisms. *Mobile DNA* 9.
+- **Citation:** [Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3). A computational reconstruction of Papio phylogeny using Alu insertion polymorphisms. *Mobile DNA* 9: 13.
 - **DOI:** 10.1186/s13100-018-0118-3
 - **Species:** All six Papio species, two individuals each. Outgroup: rhesus macaque (the Mmul8.0.1 reference animal).
 - **Population / site:** Baboon Genome Analysis Consortium WGS panel (the same animals as rogers-2019-genomes), downloaded from SRA.
@@ -18,7 +18,7 @@
      - North: anubis+papio 52% (1,613 loci), anubis+hamadryas 34%, papio+hamadryas 14%.
      - South: ursinus+kindae 43% (1,766), cynocephalus+ursinus 36%, kindae+cynocephalus 28% (as printed; the percentages sum to more than 100).
   4. Species-indicative insertions (present in both animals of a species and in no other): kindae 12,891, papio 10,873, ursinus 9,545, hamadryas 8,060, anubis 4,645, cynocephalus 2,794. The authors use the Kinda count to support species status.
-  5. Kinda shares the most insertions with the northern clade of any southern species (11,286 elements). Every northern species shares more low-frequency insertions with Kinda than with yellow and chacma combined. This reticulation signal is consistent with the Kinda admixture reported by Rogers et al. 2019.
+  5. Kinda shares the most insertions with the northern clade of any southern species (11,286 elements). Every northern species shares more low-frequency insertions with Kinda than with yellow and chacma combined. The authors attribute discordant insertions to incomplete lineage sorting or hybridisation without separating them (our note: consistent with the Kinda admixture in rogers-2019-genomes, which this paper does not cite).
   6. The largest single cluster, 32,156 insertions, is shared by all six species.
 - **Caveats / notes:**
   - Only two animals per species, all from the 2019 consortium panel. The discordant third of insertions could reflect ILS or admixture and was not resolved.

@@ -21,13 +21,13 @@
   1. The mtDNA belongs to haplogroup U13/U14, within the southern (Cape) chacma P. u. ursinus clade. Its closest relatives are from Giant's Castle and Goegap.
   2. In nuclear PCA the specimen falls with present-day P. ursinus. Heterozygosity is similar to present-day chacma (8.5% vs 8.7% at sites polymorphic in yellow), suggesting stable diversity.
   3. Reference bias: D(gelada, anubis; ursinus, Ancient) is Z = 12.1, an apparent signal of northern ancestry. It is explained by attraction to the anubis reference: D(gelada, Ancient; anubis, papAnu2) is Z = 18.6. TreeMix and qpGraph model it as "gene flow" with the reference lineage. qpGraph's suggested 2% yellow-related ancestry in present-day chacma is not supported by ADMIXTURE or f3.
-  4. The TSPY haplotype resembles that of grey-footed chacma (P. u. griseipes) from the Zambian hybrid zone (jolly-2011-kafue). It differs from at least one other P. u. ursinus, consistent with mito–Y discordance under male dispersal.
+  4. The TSPY haplotype resembles that of grey-footed chacma (P. u. griseipes) from the Zambian hybrid zone (jolly-2011-kafue). It differs from at least one other P. u. ursinus, which the authors say raises the possibility of mito–Y discordance, consistent with male dispersal (few TSPY sequences to compare).
   5. The phalanx base is more robust than in modern males, possibly an altitude effect. Isotopes (δ13C −17.0‰, δ15N 4.5‰) indicate a C3, largely vegetarian diet.
   6. Conclusion: P. u. ursinus has persisted in the Maloti-Drakensberg foothills for ~6,000 years despite mid-Holocene aridity. This continuity is rare in recent human populations.
 - **Caveats / notes:**
   - A single low-coverage genome.
   - A worked example of reference-mapping bias when an anubis reference is used for other species: relevant whenever D statistics involve the reference species.
-  - At the time this was the oldest shotgun genome from southern Africa, older than any human genome from the region.
+  - The genome is ~3,500 years older than the oldest human shotgun genome from the region.
 - **Topics:** ancient DNA, chacma baboon, Lesotho, Holocene, population continuity, reference bias, D statistics, qpGraph, mtDNA haplogroup, TSPY, Y chromosome, isotopes
 - **Source read:** full text (PMC, published version; OA)
 - **Summary written:** 2026-12-17

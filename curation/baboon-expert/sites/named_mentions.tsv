@@ -13,9 +13,7 @@ chiou-2018-fecal-enrichment	Kafue NP	ZM-kafue
 chiou-2018-fecal-enrichment	SNPRC	US-snprc	6 animals with paired blood and faeces
 eichel-2016-nasal	SNPRC colony skull collection	US-snprc
 fischer-2019-review	Amboseli	KE-amboseli
-fischer-2019-review	Okavango (Moremi)	BW-moremi
-fischer-2019-review	Kafue	ZM-kafue
-fischer-2019-review	Niokolo-Koba	SN-niokolo-koba
+fischer-2019-review	Okavango Delta	BW-moremi
 fischer-2019-review	SNPRC colony	US-snprc
 fogel-2021-affiliation	Amboseli basin	KE-amboseli
 fogel-2023-fetalloss	Amboseli	KE-amboseli
@@ -149,3 +147,9 @@ rogers-2019-genomes	Mikumi Nat. Park, Tanzania	TZ-mikumi	2 P. cynocephalus (Tabl
 rogers-2019-genomes	Awash Nat. Park, Ethiopia	ET-awash	2 P. hamadryas (Table S3)
 rogers-2019-genomes	Kafue Nat. Park, Zambia	ZM-kafue	3 P. kindae (Table S3)
 sorensen-2023-coancestry	Dendro Park	ZM-kafue.dendro-park	chacma (P. ursinus griseipes)
+burrell-2009-kipunji	Mt Rungwe	TZ-rungwe	kipunji (Table 1)
+burrell-2009-kipunji	Ruaha	TZ-ruaha	P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji	Mikumi NP	TZ-mikumi	P. cynocephalus 5022, blood (Table 1)
+burrell-2009-kipunji	Mahale NP	TZ-mahale	P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji	Kasanka NP	ZM-kasanka	P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji	North and South Luangwa NP	ZM-luangwa	P. cynocephalus faeces (Table 1); Chamafumba GMA not in gazetteer

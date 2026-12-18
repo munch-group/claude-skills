@@ -8,7 +8,7 @@
 - **Data:**
   - Photographs of trapped adult males from 1973: 126 scored (99 on all seven characters). Dental age from tooth casts.
   - Comparison with Nagel's 1968 survey and the Kyoto expeditions of 1975–76 and 1979.
-- **Methods:** Nagel's male hybrid index (MHI), using 7 external characters each scored 0 (hamadryas) to 2 (anubis), for a total of 0–14: facial skin, cheek-tuft colour and shape, mane, tail carriage, rump skin colour and shape. Group hybrid indices; age-by-phenotype comparison.
+- **Methods:** Nagel's male hybrid index (MHI), originally 8 characters; this paper drops facial shape and uses 7 external characters each scored 0 (hamadryas) to 2 (anubis), for a total of 0–14: facial skin, cheek-tuft colour and shape, mane, tail carriage, rump skin colour and shape. Group hybrid indices (multiplied by 8/7 to compare with Nagel's); age-by-phenotype comparison.
 - **Main findings:**
   1. The zone changed between 1968 and 1973. Nagel had described a narrow, static "genetic sink" of hybridised hamadryas troops below the Falls. By 1973:
      - Above-Falls "anubis" troops contained many young anubis-like hybrid males.
@@ -19,7 +19,7 @@
   2. Hybrid index scores:
      - The distribution is nearly continuous but bimodal: 49 anubis-like (7–13) and 47 hamadryas-like (1–5).
      - 10 males scored as pure hamadryas and 20 as pure anubis. No troop was phenotypically pure.
-     - 51 distinct phenotype combinations were found, 39 of them seen only once. Most hybrids are therefore later-generation, not F1.
+     - 51 distinct phenotype combinations were found, 49 of them hybrid; 39 of the 49 hybrid combinations were seen only once. Most hybrids are therefore later-generation, not F1.
      - Group indices form a cline along the valley.
   3. Age: pure-phenotype males are older than hybrids (above-Falls anubis mean 165 months vs 119 months for all adult males). 65 of 99 aged males entered adulthood between 1968 and 1973. The change reflects a cohort of successful hybrid males maturing.
   4. Mechanism: male migration between troops changes the hybrid index much faster than female abduction. A migrant male counts immediately and can sire a whole cohort; a female's effect appears only after ≥7 years. The authors question how important abduction is, since it had not been demonstrated.

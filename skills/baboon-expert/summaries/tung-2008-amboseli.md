@@ -14,13 +14,13 @@
   - Wright's isolation-by-distance dispersal model.
 - **Main findings:**
   1. 99 of 450 animals have detectable anubis ancestry.
-     - Genetic scores agree with morphology (r = 0.484). Many genetic hybrids look yellow ("cryptic hybrids"), so the genetic score is more sensitive at low admixture.
+     - Genetic scores agree with morphology (r = 0.484). Many genetic hybrids look yellow ("cryptic hybrids"), suggesting the genetic score may be more sensitive at low admixture.
      - Offspring scores match parental midpoints closely (r = 0.905, vs 0.588 for morphology).
   2. Hybrid share by birth cohort: none in 1968–1979, 12.8% in the 1980s, 25.1% in the 1990s and 31.3% in 2000–2004. The increase slowed after 2000.
   3. Mean anubis ancestry among hybrids fell from 0.522 (1980s) to 0.467 (2000s), with growing variance: increasingly backcrosses and hybrid × hybrid offspring rather than F1s. The score distribution shifted lower between the 1980s and 2000s (K–S D = 0.196, P = 0.012).
   4. Interpretation:
-     - Hybrids are not selected against. Hybrid males mature and disperse earlier, possibly an advantage.
-     - The falling ancestry fraction reflects rare, stochastic anubis male immigration: ~1 every 6 years, ~6 over 30 years, ~2.5% of immigrants.
+     - The rise in hybrids despite little anubis immigration suggests hybrids are not selected against. Hybrid males mature and disperse earlier, possibly an advantage.
+     - The authors hypothesise that rare, stochastic anubis male immigration together with a hybrid advantage explains more hybrids but falling anubis ancestry among them. Immigration: ~1 every 6 years, ~6 over 30 years, ~2.5% of immigrants.
      - Wright's model: two-thirds of Amboseli males disperse <10.5–19.1 km (using Ne 1,037–3,456 from Storz et al. 2002). Anubis immigrants would need to travel ~20.6–37.5 km across dry, inhospitable land.
 - **Caveats / notes:**
   - Only 14 loci and a small anubis reference panel; credible intervals are wide for intermediate scores.

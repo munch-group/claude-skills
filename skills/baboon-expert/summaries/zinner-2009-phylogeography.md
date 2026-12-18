@@ -3,12 +3,12 @@
 - **Citation:** [Zinner et al., 2009](https://doi.org/10.1186/1471-2148-9-83). Mitochondrial phylogeography of baboons (*Papio* spp.): indication for introgressive hybridization? *BMC Evolutionary Biology* 9: 83.
 - **DOI:** 10.1186/1471-2148-9-83
 - **Species:** All Papio taxa (chacma, Kinda, yellow, olive, hamadryas, Guinea); gelada and other primates as outgroups/calibrations.
-- **Population / site:** 67 specimens (mostly faecal or museum) from 53 sites across Africa and Yemen.
+- **Population / site:** 67 specimens (64 faecal, 2 museum, 1 from a wildlife centre) from 53 sites across Africa and Yemen.
 - **Sites:** range-wide, 54 localities in 21 countries (Angola, Botswana, Cameroon, Côte d'Ivoire, DR Congo, Eritrea, Ethiopia, Guinea, Kenya, Malawi, Mozambique, Namibia, Nigeria, Senegal, Somalia, South Africa, Tanzania, Uganda, Yemen, Zambia, Zimbabwe) — `scripts/geo.py paper zinner-2009-phylogeography`
 - **Data:** mtDNA "Brown region" (896 bp) + complete cytb (1,140 bp), concatenated 2,036 bp: 54 haplotypes.
 - **Methods:** Bayesian and ML trees. BEAST dating on 2,023 bp with three calibrations (Homo–Pan, Pongo–African apes, Macaca–Papio). The authors give 27 primate individuals in the text and 18 Papio individuals in the Fig. 4 legend.
 - **Main findings:**
-  1. mtDNA clades follow geography, not species. Only Guinea baboons are monophyletic; every other species is mitochondrially paraphyletic.
+  1. mtDNA clades follow geography, not species. Of the five then-recognised species, only Guinea baboons are monophyletic; the others are mitochondrially para- or polyphyletic. Kinda (then lumped with yellow) form their own clade, which the authors take as support for P. kindae.
   2. Seven major haplogroups (A–G) in a southern and a northern clade (each weakly supported, so the split was rapid):
      - A: southern chacma (Cape, Drakensberg, western RSA, S/W Namibia, SW Angola). Has an ND5 triplet deletion, a unique autapomorphy.
      - B: northern chacma (Mozambique, N RSA, Zimbabwe, Botswana, S-central Zambia, NE Namibia) **mixed with southern yellow** (Malawi, E Zambia, SE Tanzania).

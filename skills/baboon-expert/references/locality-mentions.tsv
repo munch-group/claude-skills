@@ -10,6 +10,12 @@ batra-2020-assembly		SNPRC pedigreed colony				none	text			US-snprc
 bergey-2016-dopamine		Awash National Park (trapping area)	Ethiopia	8.86	40.06	approx	text (Methods)	P. anubis x P. hamadryas		ET-awash	16.9	single coordinate for the study area; animals trapped 1984-1998
 boissinot-2014-nuclear		SNPRC colony				none	text			US-snprc		35 of 45 animals
 boissinot-2014-nuclear		Cape region, South Africa				none	text			ZA-cape-peninsula		"10 wild chacma; paper says ""Cape region"" without exact sites"
+burrell-2009-kipunji		Mahale NP				none	text			TZ-mahale		P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji		Mikumi NP				none	text			TZ-mikumi		P. cynocephalus 5022, blood (Table 1)
+burrell-2009-kipunji		Ruaha				none	text			TZ-ruaha		P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji		Mt Rungwe				none	text			TZ-rungwe		kipunji (Table 1)
+burrell-2009-kipunji		Kasanka NP				none	text			ZM-kasanka		P. cynocephalus faeces (Table 1)
+burrell-2009-kipunji		North and South Luangwa NP				none	text			ZM-luangwa		P. cynocephalus faeces (Table 1); Chamafumba GMA not in gazetteer
 caldon-2025-mozambique		Catapù Forest Reserve				none	text			MZ-catapu		~150 km north of Gorongosa NP
 caldon-2025-mozambique		Gorongosa National Park				none	text			MZ-gorongosa		
 charpentier-2008-maturity		Amboseli basin (wild-feeding study groups; Lodge Group excluded)				none	text			KE-amboseli		n = 242 (152 females, 90 males)
@@ -84,11 +90,9 @@ ferreira-da-silva-2018-guinea		Simenti				none	text			SN-niokolo-koba.simenti
 ferreira-da-silva-2026-mozambique		Catapu Forest Reserve (CFR)	Mozambique	-16.848364	34.18665	approx	text (Methods)	P. ursinus griseipes	64	MZ-catapu	0.0	reference point for a 250 km2 reserve
 ferreira-da-silva-2026-mozambique		Gorongosa National Park (GNP)	Mozambique	-18.732372	34.275439	approx	text (Methods)	P. ursinus griseipes	198	MZ-gorongosa	28.4	reference point for a 3,770 km2 park; sample GPS points not given
 ferreira-da-silva-2026-mozambique		near Johannesburg, South Africa				none	text			ZA-johannesburg		n = 20 faecal samples
-fischer-2019-review		Okavango (Moremi)				none	text			BW-moremi		
+fischer-2019-review		Okavango Delta				none	text			BW-moremi		
 fischer-2019-review		Amboseli				none	text			KE-amboseli		
-fischer-2019-review		Niokolo-Koba				none	text			SN-niokolo-koba		
 fischer-2019-review		SNPRC colony				none	text			US-snprc		
-fischer-2019-review		Kafue				none	text			ZM-kafue		
 fogel-2021-affiliation		Amboseli basin				none	text			KE-amboseli		
 fogel-2023-fetalloss		Amboseli				none	text			KE-amboseli		
 galezo-2022-inbreeding		Amboseli				none	text			KE-amboseli		

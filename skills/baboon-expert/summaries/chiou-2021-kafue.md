@@ -5,7 +5,7 @@
 - **Species:** P. kindae × P. ursinus griseipes (grey-footed chacma).
 - **Population / site:** Kafue River Valley, central Zambia, sampled 2006–2015.
   - Pure Kinda: Chunga (n = 71, blood), 20–30 km north of the nearest admixed animals.
-  - Mixed groups along the zone: Mwengwa Rapids, Malala Camp, Musa Bridge, Top Musa, North Nkala Road, Ngoma Airstrip.
+  - Mwengwa Rapids (mostly Kinda phenotype); mixed groups along the zone: Malala Camp, Musa Bridge, Top Musa, North Nkala Road, Ngoma Airstrip.
   - Mostly chacma: Dendro Park, Nanzhila Plains.
   - Pure chacma references: Choma and Lower Zambezi NP, far from the zone.
 - **Sites:** `ZM-choma` (1 site), `ZM-kafue` (9 sites), `ZM-lower-zambezi` (1 site) — 11 sampling sites in all: `scripts/geo.py paper chiou-2021-kafue`
@@ -17,7 +17,7 @@
   - Enrichment: GO (topGO) and PANTHER pathways.
 - **Main findings:**
   1. The ancestry cline is wide, spanning at least 100 km north–south. The midpoint is near Malala Camp by Lake Itezhi-Tezhi, where baboons are phenotypically intermediate but look more Kinda. South of the lake, groups mix pure and admixed chacma.
-  2. Autosomal ancestry matches mtDNA ancestry. Y ancestry differs significantly from both (it is more Kinda), meaning the Kinda Y chromosome has spread further across the species boundary than mtDNA or autosomes. This is consistent with Kinda-male-biased reproductive success in hybridization.
+  2. Autosomal ancestry matches mtDNA ancestry. Y ancestry differs significantly from both (it is more Kinda), meaning the Kinda Y chromosome has spread further across the species boundary than mtDNA or autosomes. This is consistent with Kinda-male-biased reproductive success in hybridization. The authors also offer a neutral explanation: higher male reproductive variance lowers Y Ne, so drift can shift Y frequencies a lot; and the Y excess may mean too little time has passed for nuclear swamping.
   3. Genomic clines: 3 genes show excess Kinda ancestry (negative α): AMPH, KMT2E and LY96. 52 genes show excess chacma ancestry (positive α), but this count may be inflated by bgc's lower hybrid-index estimates. 5 genes show steep clines (positive β).
   4. The JAK/STAT pathway shows restricted introgression overall. Immune-related sets (toll-like receptor pathway, blood coagulation, LY96) show enhanced or directional introgression, echoing findings in humans and other species.
   5. The sperm-tail gene ODF2 shows enhanced introgression with excess chacma ancestry.

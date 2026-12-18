@@ -3,8 +3,8 @@
 - **Citation:** [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989). Insights into the evolution of social systems and species from baboon studies. *eLife* 8: e50989. (A "Natural History of Model Organisms" review by about 25 baboon field researchers, including Alberts, Jolly, Rogers, Roos, Zinner and Kopp.)
 - **DOI:** 10.7554/eLife.50989
 - **Species:** All six Papio species.
-- **Population / site:** Review. Draws on long-term field sites (Amboseli; Okavango and other chacma sites; Kafue for Kinda; Niokolo-Koba for Guinea; hamadryas in Ethiopia) and on the SNPRC colony.
-- **Sites:** `BW-moremi`, `KE-amboseli`, `SN-niokolo-koba`, `US-snprc`, `ZM-kafue`
+- **Population / site:** Review. Draws on the literature; the only field sites it names are the Amboseli Baboon Project and the Okavango Delta (chacma). Also the SNPRC colony.
+- **Sites:** `BW-moremi`, `KE-amboseli`, `US-snprc`
 - **Data:** None new (review).
 - **Methods:** Narrative review.
 - **Main findings:**

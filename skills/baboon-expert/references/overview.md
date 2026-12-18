@@ -42,7 +42,7 @@ baboons, at the far end, have the lowest heterozygosity
 ([Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)). Most authors place the origin in southern
 Africa ([Newman et al., 2004](https://doi.org/10.1002/ajpa.10340); [Zinner et al., 2009b](https://doi.org/10.1186/1471-2148-9-83); [Zinner et al., 2013](https://doi.org/10.1002/ajpa.22185)), more precisely in tropical southern Africa
 ([Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)) or between southern Tanzania and northern
-South Africa ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614)). A biogeographic reconstruction from modern ranges instead puts
+South Africa ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614)). A biogeographic reconstruction from modern ranges agrees, putting
 the ancestor in South Tropical Africa with a wide early range and calls
 this in conflict with the South-African-only fossil record
 ([Elton and Dunn, 2020](https://doi.org/10.1016/j.jhevol.2020.102799)).
@@ -51,7 +51,7 @@ this in conflict with the South-African-only fossil record
 older: north vs south 2.09 Ma ([Zinner et al., 2009b](https://doi.org/10.1186/1471-2148-9-83)), radiation
 from 1.96–2.21 Ma ([Zinner et al., 2013](https://doi.org/10.1002/ajpa.22185)), southern chacma 2.45 Ma and
 north–south 2.29 Ma ([Roos et al., 2021](https://doi.org/10.1002/ajpa.24186)). Nuclear data give younger
-dates: 1.3–1.5 Ma from 15 loci ([Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618)), a shared PSMC
+dates: 1.3–1.5 Ma for the root from 12 autosomal loci ([Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618)), a shared PSMC
 trajectory until ~1.4 Ma ([Rogers et al., 2019](https://doi.org/10.1126/sciadv.aau6947)). Kopp et al. read the gap
 (~2.5 vs ~1.4 Ma) as the result of prolonged male-mediated gene flow
 after the maternal lineages separated ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614)). Genus-level
@@ -79,9 +79,10 @@ rogers-2019-genomes, kopp-2023-review, jolly-2020-philopatry.
 
 - **North vs south** is the deepest nuclear split in whole genomes
   ([Rogers et al., 2019](https://doi.org/10.1126/sciadv.aau6947); [Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)) and in 187,379 Alu
-  insertions ([Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3)). An earlier 15-locus study put
-  chacma first ([Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618)), probably because only Cape chacma
-  were sampled.
+  insertions ([Jordan et al., 2018](https://doi.org/10.1186/s13100-018-0118-3)). An earlier study of 12 autosomal loci and
+  transposable-element insertions put chacma first
+  ([Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618)); it sampled only Cape chacma and lacked Kinda
+  and southern yellow.
 - **Within each clade the order is unstable.** Rogers et al. get
   kindae-(cynocephalus, ursinus) from ML but cynocephalus-(kindae,
   ursinus) from PoMo and f-statistics ([Rogers et al., 2019](https://doi.org/10.1126/sciadv.aau6947)). Alu and
@@ -199,10 +200,16 @@ Zambian chacma ([Caldon et al., 2025](https://doi.org/10.1002/ajpa.70082)); mtDN
 entering yellow-like populations ([Ferreira da Silva et al., 2026](https://doi.org/10.1007/s10329-026-01309-5)).
 
 **Colony hybrids.** The SNPRC colony is mainly olive × yellow. Its
-"yellow" founders carry olive ancestry ([Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917); [Steely et al., 2017](https://doi.org/10.1093/gbe/evx184)) and ~5% of animals carry unexpected
+"yellow" founders carry ~17% olive ancestry ([Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917));
+colony "yellow" animals typed with Alu markers also carry olive-like
+ancestry, whether from the wild or captivity is unresolved
+([Steely et al., 2017](https://doi.org/10.1093/gbe/evx184)); and ~5% of animals carry unexpected
 (mainly hamadryas) ancestry ([Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096)). Hybrid skulls
-show heterosis and dental anomalies that persist past F1
-([Ackermann et al., 2006](https://doi.org/10.1016/j.jhevol.2006.07.009); [Ackermann et al., 2014](https://doi.org/10.1016/j.jhevol.2014.05.004); [Eichel and Ackermann, 2016](https://doi.org/10.1016/j.jhevol.2016.02.007)).
+show heterosis ([Ackermann et al., 2006](https://doi.org/10.1016/j.jhevol.2006.07.009); [Eichel and Ackermann, 2016](https://doi.org/10.1016/j.jhevol.2016.02.007)) and
+dental and sutural anomalies, first found in F1s
+([Ackermann et al., 2006](https://doi.org/10.1016/j.jhevol.2006.07.009)) and later also in backcrosses
+([Ackermann et al., 2014](https://doi.org/10.1016/j.jhevol.2014.05.004)); nasal nonmetric traits do not differ in F1s
+([Eichel and Ackermann, 2016](https://doi.org/10.1016/j.jhevol.2016.02.007)).
 
 Summaries: all papers in section 6 of [papers.md](papers.md), plus
 rogers-2019-genomes, walker-2017-alu-species and the colony papers.
@@ -229,9 +236,10 @@ zinner-2018-kipunji, liedigk-2014-papionini, disotell-1992-papionini.
 Chacma, olive, Kinda and yellow (COKY) live in multi-male–multi-female
 groups with male dispersal; hamadryas and Guinea live in multilevel
 societies with male philopatry and female dispersal
-([Fischer et al., 2019](https://doi.org/10.7554/eLife.50989)). Genetics confirms the female bias in hamadryas,
-between Saudi populations ([Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257)) and within one
-Ethiopian population ([Städele et al., 2015](https://doi.org/10.1016/j.jhevol.2014.10.019)), and in Guinea
+([Fischer et al., 2019](https://doi.org/10.7554/eLife.50989)). Genetics confirms the female bias in hamadryas
+between Saudi populations ([Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257)) and, only weakly,
+within one Ethiopian population, where both sexes are largely
+philopatric at band level ([Städele et al., 2015](https://doi.org/10.1016/j.jhevol.2014.10.019)), and in Guinea
 ([Kopp et al., 2014b](https://doi.org/10.1007/s10764-013-9725-5); [Kopp et al., 2015](https://doi.org/10.1002/ajp.22415)). Hamadryas
 leader–follower males and females in the same unit are maternal kin
 more often than chance predicts
@@ -241,10 +249,12 @@ patterns ([Ferreira da Silva et al., 2018](https://doi.org/10.1371/journal.pone.
 reduced male dispersal and ten times more inbred offspring
 ([Galezo et al., 2022](https://doi.org/10.1016/j.cub.2022.01.082)).
 
-Male-biased gene flow shapes the sex chromosomes and mtDNA:
-hamadryas Y shows almost no variation ([Lawson Handley et al., 2006](https://doi.org/10.1038/sj.hdy.6800803)), Y
-lineages coalesce much more recently than mtDNA (0.61 vs 1.55 Ma)
-([Santander et al., 2022](https://doi.org/10.1186/s12862-022-01999-7)), and X vs autosome ancestry differs in several
+Sex-biased processes shape the sex chromosomes and mtDNA. Saudi
+hamadryas Y shows almost no intron sequence variation, which the authors
+put down to low male effective size under polygyny
+([Lawson Handley et al., 2006](https://doi.org/10.1038/sj.hdy.6800803)); Y lineages coalesce much more recently than
+mtDNA (0.61 vs 1.55 Ma), possibly reflecting male-biased dispersal though
+Y sampling is sparse ([Santander et al., 2022](https://doi.org/10.1186/s12862-022-01999-7)); and X vs autosome ancestry differs in several
 admixed populations ([Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)). Jolly's hypothesis is that
 male philopatry evolved at the expanding northern frontier and was later
 swamped by dispersing COKY males ([Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819)); a missense
@@ -281,7 +291,7 @@ number.
 |---|---|---|---|
 | Ancestral Ne, whole genus | ~100,000 until ~1.0–1.2 Ma | MSMC2 | [Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153) |
 | Heterozygosity range across species | 0.0006–0.0026 per bp (Guinea lowest) | WGS | [Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153) |
-| Ne per species | olive ~40,000; hamadryas ~31,000; yellow up to ~94,000; Guinea ~11,000; chacma ~7,000 | G-PHoCS, 15 loci | [Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618) |
+| Ne per species | olive ~40,000; hamadryas ~31,000; yellow up to ~94,000; Guinea ~11,000; chacma ~7,000 | G-PHoCS, 12 autosomal loci | [Boissinot et al., 2014](https://doi.org/10.1002/ajpa.22618) |
 | Mikumi yellow Ne | ~14,000 | Nuclear RFLPs | [Rogers and Kidd, 1996](https://doi.org/10.1002/(SICI)1098-2345(1996)38:2%3C157::AID-AJP4%3E3.0.CO;2-Y) |
 | Amboseli Ne/N | 0.33 (variance Ne) | Life tables | [Storz et al., 2001](https://doi.org/10.1093/jhered/92.6.497); [Storz et al., 2002b](https://doi.org/10.1111/j.0014-3820.2002.tb01392.x) |
 | Amboseli long-term Ne | 1,037–3,456 (inbreeding Ne) | Microsatellites | [Storz et al., 2002b](https://doi.org/10.1111/j.0014-3820.2002.tb01392.x) |

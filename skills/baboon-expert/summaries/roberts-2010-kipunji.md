@@ -2,7 +2,7 @@
 
 - **Citation:** [Roberts et al., 2010](https://doi.org/10.1098/rsbl.2009.0741). The biogeography of introgression in the critically endangered African monkey Rungwecebus kipunji. *Biology Letters* 6: 233–237.
 - **DOI:** 10.1098/rsbl.2009.0741
-- **Species:** Rungwecebus kipunji; Papio (all species via GenBank); Lophocebus and Theropithecus as outgroups.
+- **Species:** Rungwecebus kipunji; Papio (five species via GenBank; Kinda not distinguished); Lophocebus and Theropithecus as outgroups.
 - **Population / site:** The two known kipunji populations in Tanzania, 350 km apart:
   - Southern Highlands: Mt Rungwe and Livingstone Forest (Kitulo NP).
   - Ndundulu Forest, Udzungwa Mountains.

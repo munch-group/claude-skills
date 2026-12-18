@@ -14,7 +14,7 @@
   4. Demographic parameters do not vary among loci, but mutation rates do (10- to 20-fold range between slowest and fastest loci).
   5. So these baboons did not share the late-Pleistocene expansion inferred for African humans and chimpanzees from mtDNA.
 - **Caveats / notes:**
-  - Single sample treated as a closed population; immigration and structure (hybrid zone, male dispersal) could mimic or mask demographic signals.
+  - Single sample treated as a closed population; immigration and structure (hybrid zone, male dispersal) could mimic or mask demographic signals (our caveat; the authors argue against subdivision: no Wahlund effect, f = 0.011, and an onset well over 1,000 years ago).
   - Convergence was imperfect for N0 and time (Gelman–Rubin up to 1.15).
   - Timescale depends on assumed mutation rates and generation time.
   - Same microsatellite data as storz-2002-ne (which found NeI 2.2–7.2 times the current census). Genome-wide PSMC and ancestry results for yellow baboons came later (rogers-2019-genomes, wall-2016-amboseli).

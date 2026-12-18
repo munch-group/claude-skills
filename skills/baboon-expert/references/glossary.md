@@ -36,8 +36,9 @@ mtDNA does not follow species boundaries (see the clade labels below).
 - "*Papio hamadryas*" in colony and older papers (e.g. the linkage maps of
   [Rogers et al., 2000](https://doi.org/10.1006/geno.2000.6245) and
   [Cox et al., 2006](https://doi.org/10.1016/j.ygeno.2006.03.020)) means
-  baboons in general, here mostly olive colony animals, not hamadryas
-  baboons.
+  baboons in general, here SNPRC colony animals (mostly olive and yellow
+  and their crosses, per [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118)),
+  not hamadryas baboons.
 - "Savannah baboon" ([Storz et al., 2002a](https://doi.org/10.1093/oxfordjournals.molbev.a004022))
   is a non-specific name; that study population is Amboseli yellow.
 - Older papers with five species have no Kinda: Kinda samples, if any,
@@ -57,28 +58,28 @@ mtDNA does not follow species boundaries (see the clade labels below).
 | Cape chacma; *P. u. ursinus* | Southern chacma. mtDNA clade A. | [Keller et al., 2010](https://doi.org/10.1002/ajpa.21209); [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207) |
 | ruacana; *P. u. ruacana* | Chacma of Namibia and SW Angola. [Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038) finds a Namibian subclade; [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) finds no support for a separate form. | [Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038); [Keller et al., 2010](https://doi.org/10.1002/ajpa.21209); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
 | *P. u. orientalis* / *occidentalis* | Tentatively matched to Keller's "eastern chacma" clade. | [Keller et al., 2010](https://doi.org/10.1002/ajpa.21209) |
-| *P. griseipes* (as a species) | Proposed if the ursinus and griseipes lineages were ranked as species; conflicts with nuclear data. | [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207) |
+| *P. griseipes* (as a species) | Proposed if the ursinus and griseipes mtDNA lineages were ranked as species; the authors say nuclear data are needed to test this. | [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207) |
 | *P. c. jubilaeus*, "dwarf chacma" | Keller matches it to the Luangwa yellow clade as *P. u. jubilaeus*; Martinez and [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) treat jubilaeus as a southern yellow form. The genus assignment differs between papers. | [Keller et al., 2010](https://doi.org/10.1002/ajpa.21209); [Martinez et al., 2019](https://doi.org/10.1016/j.jhevol.2019.01.007); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
 | *P. c. strepitus* | A southern yellow form. | [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
 | *P. c. ibeanus*, "Ibean" | Northern yellow with northern mtDNA and wavier manes; Amboseli yellow baboons resemble it. | [Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819); [Alberts and Altmann, 2001](https://doi.org/10.1002/ajp.1); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
-| *P. a. tesselatum*, *P. a. heuglini* | Olive forms; mtDNA clade J matches them. | [Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
+| *P. a. tesselatum*, *P. a. heuglini* | Olive forms; mtDNA clade J matches them ([Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513)). [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) uses tesselatum for central olive (DRC/Uganda) but heuglini for olive from Eritrea to northern Tanzania. | [Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) |
 | *P. doguera tibestianus* | Holotype from the Tibesti Mountains, Chad; possibly extinct Saharan relict; mtDNA clade K. | [Roos et al., 2021](https://doi.org/10.1002/ajpa.24186) |
 | Gorongosa baboons | Central Mozambique; traditionally *P. u. griseipes*; mosaic of chacma and yellow traits. | [Martinez et al., 2019](https://doi.org/10.1016/j.jhevol.2019.01.007); [Santander et al., 2022](https://doi.org/10.1186/s12862-022-01999-7) |
 | western yellow | Yellow baboons of western Tanzania (Mahale, Katavi) with Kinda, eastern yellow and southern olive ancestry. | [Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153) |
-| allotaxon | Jolly's neutral term for a parapatric, diagnosable baboon form, avoiding the species debate. | [Jolly, 2001](https://doi.org/10.1002/ajpa.10021) |
+| allotaxon | Grubb's (1999) neutral term, applied to Papio by Jolly, for a parapatric, diagnosable baboon form, avoiding the species debate. | [Jolly, 2001](https://doi.org/10.1002/ajpa.10021) |
 | COKY | Chacma, olive, Kinda and yellow: the male-dispersing, multi-male–multi-female species. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989); [Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819) |
 
 ## Fossil and related taxa
 
 | Taxon | Note | Source |
 |---|---|---|
-| *P. izodi* | Primitive; maybe a stem papionin rather than true Papio. | [Gilbert et al., 2018](https://doi.org/10.1016/j.jhevol.2018.04.012) |
+| *P. izodi* | Primitive; in cladistic analysis a stem member of the Papio–Lophocebus–Rungwecebus–Theropithecus clade, so maybe not true Papio. | [Gilbert et al., 2018](https://doi.org/10.1016/j.jhevol.2018.04.012) |
 | *P. robinsoni* | South African Plio-Pleistocene; resembles anubis/hamadryas. | [Gilbert et al., 2018](https://doi.org/10.1016/j.jhevol.2018.04.012) |
 | *P. (hamadryas) angusticeps* | Earliest modern Papio (~2.4–2.0 Ma, Malapa, Haasgat); resembles yellow/Kinda. | [Gilbert et al., 2018](https://doi.org/10.1016/j.jhevol.2018.04.012); [Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819) |
 | *P. h. botswanae* | Fossil form reviewed by Gilbert. | [Gilbert et al., 2018](https://doi.org/10.1016/j.jhevol.2018.04.012) |
 | *Theropithecus gelada* | Gelada; sister genus used as outgroup. Hybridises with Papio in captivity; shares Alu polymorphisms with Papio, most with Kinda. | [Jolly et al., 1997](https://doi.org/10.1023/A:1026367307470); [Walker et al., 2019](https://doi.org/10.1186/s13100-019-0187-y) |
 | *Rungwecebus kipunji* | Kipunji, Tanzania. Rungwe population carries baboon mtDNA; Ndundulu population carries its own. Some Udzungwa yellow baboons carry kipunji mtDNA. | [Zinner et al., 2009a](https://doi.org/10.1371/journal.pone.0004859); [Burrell et al., 2009](https://doi.org/10.1016/j.ympev.2009.02.004); [Roberts et al., 2010](https://doi.org/10.1098/rsbl.2009.0741); [Zinner et al., 2018](https://doi.org/10.1098/rsbl.2017.0729) |
-| *Lophocebus*, *Cercocebus*, *Mandrillus*, *Macaca* | Other papionins; context for genus-level dates. | [Disotell et al., 1992](https://doi.org/10.1093/oxfordjournals.molbev.a040700); [Liedigk et al., 2014](https://doi.org/10.1186/s12862-014-0176-1); [Raaum et al., 2005](https://doi.org/10.1016/j.jhevol.2004.11.007) |
+| *Lophocebus*, *Cercocebus*, *Mandrillus*, *Macaca* | Other papionins. Disotell et al. give genus relationships (Papio + Theropithecus; Cercocebus + Mandrillus); Liedigk et al. and Raaum et al. give genus-level dates. | [Disotell et al., 1992](https://doi.org/10.1093/oxfordjournals.molbev.a040700); [Liedigk et al., 2014](https://doi.org/10.1186/s12862-014-0176-1); [Raaum et al., 2005](https://doi.org/10.1016/j.jhevol.2004.11.007) |
 
 ## mtDNA clade labels
 
@@ -138,20 +139,20 @@ PG1–PG2.
 | unit, party, gang, community | Guinea baboon levels. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989); [Kopp et al., 2015](https://doi.org/10.1002/ajp.22415) |
 | multi-male–multi-female group | The COKY social system: female philopatry, male natal dispersal. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989) |
 | philopatry | Staying in the natal group or area; male philopatry in hamadryas and Guinea. | [Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819) |
-| consortship | Male mate-guarding of an oestrous female; used as a proxy for paternity in Amboseli. | [Tung et al., 2012](https://doi.org/10.1086/665993); [Galezo et al., 2022](https://doi.org/10.1016/j.cub.2022.01.082) |
-| herding, abduction | Hamadryas males control females; abduction between units moves females. | [Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309); [Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257) |
+| consortship | Male mate-guarding of an oestrous female; in Amboseli, most copulations occur in consortships, and consortship time predicts paternity (Tung et al.). Galezo et al. use it as a measure of mating, with paternity assigned genetically. | [Tung et al., 2012](https://doi.org/10.1086/665993); [Galezo et al., 2022](https://doi.org/10.1016/j.cub.2022.01.082) |
+| herding, abduction | Hamadryas males control females; abduction between units moves females ([Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257)). At Awash, abduction had not been conclusively demonstrated ([Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309)). | [Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257); [Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309) |
 
 ## Hybridisation terms
 
 | Term | Meaning | Source |
 |---|---|---|
 | nuclear swamping | Immigrant males of one taxon breed into another over generations, so the population ends up with the immigrants' nuclear genome and phenotype but keeps its original mtDNA. Main explanation for mito–nuclear discordance in Papio. | [Zinner et al., 2009b](https://doi.org/10.1186/1471-2148-9-83); [Keller et al., 2010](https://doi.org/10.1002/ajpa.21209); [Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153) |
-| male hybrid index (MHI) | Nagel's score of seven external characters, 0 (hamadryas) to 14 (anubis), at Awash. | [Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309) |
+| male hybrid index (MHI) | Nagel's score of external characters at Awash (originally eight; Phillips-Conroy and Jolly used seven, 0 (hamadryas) to 14 (anubis), rescaling group indices by 8/7). | [Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309) |
 | hybrid score (genetic) | Proportion of anubis ancestry from STRUCTURE on microsatellites (Amboseli). | [Tung et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03723.x) |
 | recent vs historical hybrid | Amboseli: recent = an anubis-like immigrant ancestor within 7 generations; historical = admixed without one. | [Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917) |
 | cryptic hybrid | Genetically admixed but yellow-looking animal. | [Tung et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03723.x) |
 | F1, B1, B2, F2 | Colony cross classes (B = backcross). | [Ackermann et al., 2006](https://doi.org/10.1016/j.jhevol.2006.07.009); [Ackermann et al., 2014](https://doi.org/10.1016/j.jhevol.2014.05.004) |
-| invasive anubis | Jolly's idea that anubis males repeatedly invade neighbouring taxa. | [Jolly, 2001](https://doi.org/10.1002/ajpa.10021); [Charpentier et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03724.x) |
+| invasive anubis | Anubis expanding into neighbouring ranges by displacement and genetic infiltration (Jolly, 2001); at Amboseli, anubis males immigrate into yellow groups (Charpentier et al., 2008). | [Jolly, 2001](https://doi.org/10.1002/ajpa.10021); [Charpentier et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03724.x) |
 
 ## Genome assemblies and resources
 
@@ -163,11 +164,11 @@ PG1–PG2.
 | Pcyn1.0 | Fragmented yellow assembly (SNPRC animal SWY). | [Wall et al., 2016](https://doi.org/10.1111/mec.13684) |
 | Baboon Genome Analysis Consortium / diversity panel | 15 baboons + 1 gelada at ~30×. | [Rogers et al., 2019](https://doi.org/10.1126/sciadv.aau6947) |
 | PRJNA433868 | SNPRC colony WGS BioProject (901 animals sequenced; 881 olive, yellow or cross analysed by Kendall et al.). | [Kendall et al., 2024](https://doi.org/10.1371/journal.pone.0305157); [Kos et al., 2021](https://doi.org/10.3389/fgene.2021.714282) |
-| SNPRC (= SFBR, Southwest Foundation) | Southwest National Primate Research Center, San Antonio; pedigreed olive/yellow colony, founders from southern Kenya. | [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118); [Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096) |
+| SNPRC (= SFBR, Southwest Foundation) | Southwest National Primate Research Center, San Antonio; pedigreed olive/yellow colony, founders from southern Kenya (Robinson et al.; Mercuri et al. say East Africa, often Kenya, possibly other countries). | [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118); [Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096) |
 | WaNPRC, WNPRC | Other US colonies supplying reference animals. | [Wall et al., 2016](https://doi.org/10.1111/mec.13684); [Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917) |
 | ABRP, BABASE | Amboseli Baboon Research Project (since 1971) and its database. | [Alberts and Altmann, 2001](https://doi.org/10.1002/ajp.1); [Charpentier et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03724.x) |
 | FecalSeq | Methylation-based host-DNA enrichment of faecal DNA. | [Chiou and Bergey, 2018](https://doi.org/10.1038/s41598-018-20427-9) |
-| LCLAE | Local ancestry from low-coverage genotype likelihoods. | [Wall et al., 2016](https://doi.org/10.1111/mec.13684); [Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917) |
+| LCLAE | Local ancestry from low-coverage genotype likelihoods (named in Vilgalys et al.; the precursor method is in Wall et al., 2016). | [Wall et al., 2016](https://doi.org/10.1111/mec.13684); [Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917) |
 | TYpeSTeR | Y-STR genotyping pipeline for short reads. | [Mutti et al., 2023](https://doi.org/10.1038/s41598-023-40931-x) |
 
 Full citations and DOIs for every source named above are in

@@ -1,6 +1,6 @@
 # Roos et al. 2018: mitogenome of an olive baboon from Gombe, Tanzania
 
-- **Citation:** [Roos et al., 2018](https://doi.org/10.1080/23802359.2018.1437813). Complete mitochondrial genome of an olive baboon (Papio anubis) from Gombe National Park, Tanzania. *Mitochondrial DNA Part B: Resources* 3.
+- **Citation:** [Roos et al., 2018](https://doi.org/10.1080/23802359.2018.1437813). Complete mitochondrial genome of an olive baboon (Papio anubis) from Gombe National Park, Tanzania. *Mitochondrial DNA Part B: Resources* 3(1): 177–178.
 - **DOI:** 10.1080/23802359.2018.1437813
 - **Species:** P. anubis.
 - **Population / site:** Gombe NP, western Tanzania (S04°40′, E29°37′), at the south-eastern edge of the olive range. One skin sample, originally collected for Treponema pallidum screening.

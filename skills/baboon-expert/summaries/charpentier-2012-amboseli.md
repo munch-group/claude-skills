@@ -3,7 +3,7 @@
 - **Citation:** [Charpentier et al., 2012](https://doi.org/10.1111/j.1365-294X.2011.05302.x). Genetic structure in a dynamic baboon hybrid zone corroborates behavioural observations in a hybrid population. *Molecular Ecology* 21: 715–731.
 - **DOI:** 10.1111/j.1365-294X.2011.05302.x
 - **Species:** P. anubis, P. cynocephalus and their hybrids.
-- **Population / site:** 15 populations on a north-west to south-east transect across southern Kenya, plus Mikumi (Tanzania) as a distant yellow reference: Nakuru, Maasai Mara, Nairobi, Olorgesailie, Magadi, Sultan Hamud, Emali, Bissil, Kiboko, Namanga, Kibwezi, Amboseli, Oloitoktok, Taveta and Mikumi. Coordinates are only in the supplement (Table S1); the gazetteer places these at town or park level.
+- **Population / site:** 15 populations: 14 on a north-west to south-east transect across southern Kenya, plus Mikumi (Tanzania) as a distant yellow reference: Nakuru, Maasai Mara, Nairobi, Olorgesailie, Magadi, Sultan Hamud, Emali, Bissil, Kiboko, Namanga, Kibwezi, Amboseli, Oloitoktok, Taveta and Mikumi. Coordinates are only in the supplement (Table S1); the gazetteer places these at town or park level.
 - **Sites:** range-wide, 15 localities in 2 countries (Kenya, Tanzania) — `scripts/geo.py paper charpentier-2012-amboseli`
 - **Data:**
   - 658 baboons genotyped at 12 microsatellites (10 tetra-, 2 dinucleotide).

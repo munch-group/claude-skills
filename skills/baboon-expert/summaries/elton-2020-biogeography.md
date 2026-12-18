@@ -6,7 +6,7 @@
 - **Population / site:** Continent-wide. The diet–skull analysis links museum skulls to 10 field diet sites (Mt Assirik, Erer-Gota, Comoé, Gombe, Masai Mara, Chololo, Gilgil, Amboseli, Mikumi, Giant's Castle); specimen coordinates are given in Table 4.
 - **Sites:** 26 further sites outside named areas — 26 sampling sites in all: `scripts/geo.py paper elton-2020-biogeography`
 - **Data:**
-  - Modern papionin ranges (IUCN) coded into 7 African regions plus Arabia; time tree from TimeTree.
+  - Modern papionin ranges (IUCN) coded into 6 African regions (after Brummitt) plus Arabia (7 areas); time tree from TimeTree.
   - 45 provenanced, masculinized skulls (geometric morphometric data from Dunn et al. 2013) matched to diet composition, environment (temperature, seasonality, NDVI, altitude), geography and mtDNA phylogeny (Zinner et al. 2009).
   - Body masses for 111 male and 110 female cercopithecids; fossil Papio masses estimated from M2 length.
 - **Methods:** BioGeoBEARS model choice (DEC best) for ancestral ranges; two-block partial least squares (PLS) between skull shape (raw and size-controlled) and each factor block; BayesTraits ancestral body mass and variable-rates (reversible-jump) models.

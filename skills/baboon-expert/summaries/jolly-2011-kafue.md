@@ -13,8 +13,8 @@
   1. Contrary to Ansell's earlier view that the two coexist without interbreeding, groups near Ngoma and Lake Itezhi-Tezhi are phenotypically mixed, consistent with multigenerational hybridization. The authors describe three zones: Kinda (north of ~15.5°S), Transition, and Grey-foot (south of ~16.0°S).
   2. Kinda zone: all 38 males carried Kinda Y, and 53 of 54 samples had Kinda mtDNA.
   3. Grey-foot zone: all mtDNA was grey-foot, but 5 of 15 males carried Kinda Y. Two such males came from Choma, far south of any known Kinda range or visible hybrids.
-  4. Transition zone: mixed-phenotype groups. At sites 88/89, 17 of 18 samples had grey-foot mtDNA, but 10 of 13 Y chromosomes were Kinda.
-  5. Kinda Y is significantly over-represented relative to Kinda mtDNA (p = 0.0008 in the transition groups; p = 0.0006 in grey-foot groups). All 15 discordant males combine Kinda Y with grey-foot mtDNA; none show the reverse. Hybrid ancestry therefore comes mostly from Kinda male × chacma female matings.
+  4. Transition zone: mixed-phenotype groups. At sites 88/89, 17 of 18 samples had grey-foot mtDNA, but 10 of 13 Y chromosomes were Kinda. At site 97 (near Ngoma) a grey-foot-like group had Kinda mtDNA in 9 of 10 samples, which the authors read as the expected outcome of nuclear swamping.
+  5. Kinda Y is significantly over-represented relative to Kinda mtDNA (p = 0.0008 in the transition groups; p = 0.0006 in grey-foot groups). All 15 discordant males combine Kinda Y with grey-foot mtDNA; none show the reverse. The authors conclude that, unexpectedly, Kinda male × chacma female matings are much more common than the reciprocal cross (no reverse discordance: χ² = 6, P = 0.014 even counting only the 6 haplotypes as independent).
   6. Contrast in phenotype and size:
      - Kinda males weigh ~16 kg and grey-foot males ~30 kg. Male:female dimorphism is ~1.7 in Kinda and ~2.0 in grey-foot.
      - Kinda are gracile and long-limbed, with pink circumorbital "spectacles", a "mohawk" crest and white natal coats in many infants.

@@ -1,6 +1,6 @@
 # Steely et al. 2018: lineage-specific Alu subfamilies in the olive baboon genome
 
-- **Citation:** [Steely et al., 2018](https://doi.org/10.1186/s13100-018-0115-6). Analysis of lineage-specific Alu subfamilies in the genome of the olive baboon, *Papio anubis*. *Mobile DNA* 9.
+- **Citation:** [Steely et al., 2018](https://doi.org/10.1186/s13100-018-0115-6). Analysis of lineage-specific Alu subfamilies in the genome of the olive baboon, *Papio anubis*. *Mobile DNA* 9: 10.
 - **DOI:** 10.1186/s13100-018-0115-6
 - **Species:** P. anubis reference genome. PCR panel across Papio species, with gelada, human and other outgroups.
 - **Population / site:** Not population-based; reference genome (Panu_2.0) plus a small DNA panel.

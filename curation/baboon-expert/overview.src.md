@@ -42,7 +42,7 @@ baboons, at the far end, have the lowest heterozygosity
 Africa {newman-2004-mtdna} {zinner-2009-phylogeography}
 {zinner-2013-mitogenomes}, more precisely in tropical southern Africa
 {sorensen-2023-coancestry} or between southern Tanzania and northern
-South Africa {kopp-2023-review}. A biogeographic reconstruction from modern ranges instead puts
+South Africa {kopp-2023-review}. A biogeographic reconstruction from modern ranges agrees, putting
 the ancestor in South Tropical Africa with a wide early range and calls
 this in conflict with the South-African-only fossil record
 {elton-2020-biogeography}.
@@ -51,7 +51,7 @@ this in conflict with the South-African-only fossil record
 older: north vs south 2.09 Ma {zinner-2009-phylogeography}, radiation
 from 1.96–2.21 Ma {zinner-2013-mitogenomes}, southern chacma 2.45 Ma and
 north–south 2.29 Ma {roos-2021-mitolineages}. Nuclear data give younger
-dates: 1.3–1.5 Ma from 15 loci {boissinot-2014-nuclear}, a shared PSMC
+dates: 1.3–1.5 Ma for the root from 12 autosomal loci {boissinot-2014-nuclear}, a shared PSMC
 trajectory until ~1.4 Ma {rogers-2019-genomes}. Kopp et al. read the gap
 (~2.5 vs ~1.4 Ma) as the result of prolonged male-mediated gene flow
 after the maternal lineages separated {kopp-2023-review}. Genus-level
@@ -80,9 +80,10 @@ rogers-2019-genomes, kopp-2023-review, jolly-2020-philopatry.
 
 - **North vs south** is the deepest nuclear split in whole genomes
   {rogers-2019-genomes} {sorensen-2023-coancestry} and in 187,379 Alu
-  insertions {jordan-2018-alu-phylogeny}. An earlier 15-locus study put
-  chacma first {boissinot-2014-nuclear}, probably because only Cape chacma
-  were sampled.
+  insertions {jordan-2018-alu-phylogeny}. An earlier study of 12 autosomal loci and
+  transposable-element insertions put chacma first
+  {boissinot-2014-nuclear}; it sampled only Cape chacma and lacked Kinda
+  and southern yellow.
 - **Within each clade the order is unstable.** Rogers et al. get
   kindae-(cynocephalus, ursinus) from ML but cynocephalus-(kindae,
   ursinus) from PoMo and f-statistics {rogers-2019-genomes}. Alu and
@@ -203,11 +204,15 @@ Zambian chacma {caldon-2025-mozambique}; mtDNA and Y fit chacma males
 entering yellow-like populations {ferreira-da-silva-2026-mozambique}.
 
 **Colony hybrids.** The SNPRC colony is mainly olive × yellow. Its
-"yellow" founders carry olive ancestry {vilgalys-2022-selection}
-{steely-2017-alu-structure} and ~5% of animals carry unexpected
+"yellow" founders carry ~17% olive ancestry {vilgalys-2022-selection};
+colony "yellow" animals typed with Alu markers also carry olive-like
+ancestry, whether from the wild or captivity is unresolved
+{steely-2017-alu-structure}; and ~5% of animals carry unexpected
 (mainly hamadryas) ancestry {mercuri-2025-colony-ancestry}. Hybrid skulls
-show heterosis and dental anomalies that persist past F1
-{ackermann-2006-morphology} {ackermann-2014-phenotype}
+show heterosis {ackermann-2006-morphology} {eichel-2016-nasal} and
+dental and sutural anomalies, first found in F1s
+{ackermann-2006-morphology} and later also in backcrosses
+{ackermann-2014-phenotype}; nasal nonmetric traits do not differ in F1s
 {eichel-2016-nasal}.
 
 Summaries: all papers in section 6 of [papers.md](papers.md), plus
@@ -236,9 +241,10 @@ zinner-2018-kipunji, liedigk-2014-papionini, disotell-1992-papionini.
 Chacma, olive, Kinda and yellow (COKY) live in multi-male–multi-female
 groups with male dispersal; hamadryas and Guinea live in multilevel
 societies with male philopatry and female dispersal
-{fischer-2019-review}. Genetics confirms the female bias in hamadryas,
-between Saudi populations {hammond-2006-dispersal} and within one
-Ethiopian population {stadele-2015-hamadryas-dispersal}, and in Guinea
+{fischer-2019-review}. Genetics confirms the female bias in hamadryas
+between Saudi populations {hammond-2006-dispersal} and, only weakly,
+within one Ethiopian population, where both sexes are largely
+philopatric at band level {stadele-2015-hamadryas-dispersal}, and in Guinea
 {kopp-2014-social-mtdna} {kopp-2015-guinea-dispersal}. Hamadryas
 leader–follower males and females in the same unit are maternal kin
 more often than chance predicts
@@ -248,10 +254,12 @@ patterns {ferreira-da-silva-2018-guinea} and connectivity
 reduced male dispersal and ten times more inbred offspring
 {galezo-2022-inbreeding}.
 
-Male-biased gene flow shapes the sex chromosomes and mtDNA:
-hamadryas Y shows almost no variation {lawson-handley-2006-ychrom}, Y
-lineages coalesce much more recently than mtDNA (0.61 vs 1.55 Ma)
-{santander-2022-gorongosa}, and X vs autosome ancestry differs in several
+Sex-biased processes shape the sex chromosomes and mtDNA. Saudi
+hamadryas Y shows almost no intron sequence variation, which the authors
+put down to low male effective size under polygyny
+{lawson-handley-2006-ychrom}; Y lineages coalesce much more recently than
+mtDNA (0.61 vs 1.55 Ma), possibly reflecting male-biased dispersal though
+Y sampling is sparse {santander-2022-gorongosa}; and X vs autosome ancestry differs in several
 admixed populations {sorensen-2023-coancestry}. Jolly's hypothesis is that
 male philopatry evolved at the expanding northern frontier and was later
 swamped by dispersing COKY males {jolly-2020-philopatry}; a missense
@@ -289,7 +297,7 @@ number.
 |---|---|---|---|
 | Ancestral Ne, whole genus | ~100,000 until ~1.0–1.2 Ma | MSMC2 | {sorensen-2023-coancestry} |
 | Heterozygosity range across species | 0.0006–0.0026 per bp (Guinea lowest) | WGS | {sorensen-2023-coancestry} |
-| Ne per species | olive ~40,000; hamadryas ~31,000; yellow up to ~94,000; Guinea ~11,000; chacma ~7,000 | G-PHoCS, 15 loci | {boissinot-2014-nuclear} |
+| Ne per species | olive ~40,000; hamadryas ~31,000; yellow up to ~94,000; Guinea ~11,000; chacma ~7,000 | G-PHoCS, 12 autosomal loci | {boissinot-2014-nuclear} |
 | Mikumi yellow Ne | ~14,000 | Nuclear RFLPs | {rogers-1996-mikumi} |
 | Amboseli Ne/N | 0.33 (variance Ne) | Life tables | {storz-2001-inheritance} {storz-2002-ne} |
 | Amboseli long-term Ne | 1,037–3,456 (inbreeding Ne) | Microsatellites | {storz-2002-ne} |

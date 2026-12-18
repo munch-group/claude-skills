@@ -1,6 +1,6 @@
 # Sithaldeen et al. 2015: Pleistocene aridification and chacma baboon mtDNA structure
 
-- **Citation:** [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207). Pleistocene aridification cycles shaped the contemporary genetic architecture of southern African baboons. *PLoS ONE* 10.
+- **Citation:** [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207). Pleistocene aridification cycles shaped the contemporary genetic architecture of southern African baboons. *PLoS ONE* 10(5): e0123207.
 - **DOI:** 10.1371/journal.pone.0123207
 - **Species:** P. ursinus sensu lato: the ursinus (PU) and griseipes (PG) mitochondrial lineages. P. cynocephalus and P. kindae used for context.
 - **Population / site:** 29 localities in southern Africa (South Africa, Namibia, Botswana and others).
@@ -11,7 +11,7 @@
   - "Brown" region (896 bp: ND4–tRNAs–ND5), previously reported in Sithaldeen et al. 2009.
 - **Methods:** Coalescent isolation-with-migration analysis (PU vs PG); Bayesian skyline plots of female Ne; NeighbourNet; BAPS spatial clustering; AMOVA; Alleles in Space landscape plots; neutrality tests (Tajima's D, R2).
 - **Main findings:**
-  1. PU and PG diverged without detectable migration since. The posterior for migration peaks at zero in both directions.
+  1. PU and PG diverged with minimal, if any, migration since: the text says the migration posterior peaks at zero in both directions, though the Fig. 3 caption calls the PU→PG estimate equivocal.
      - TMRCA 1.39 Ma (HPD 0.43–2.48).
      - Female Ne: PU 261,000, PG 317,000.
   2. The authors propose that expansion of the arid Kalahari during intense aridification (~2.5–1.7 Ma) split the chacma lineages, which now encircle the south-central Kalahari to the SW (ursinus) and NE (griseipes). Baboons need perennial water and sleeping cliffs, so the Kalahari interior excludes them.

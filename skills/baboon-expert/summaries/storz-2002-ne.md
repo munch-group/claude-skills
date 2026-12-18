@@ -15,9 +15,9 @@
 - **Main findings:**
   1. Variance in lifetime reproductive success: males 11.4 (SD 5.2), females 8.4 (SD 3.4).
   2. NeV/N = 0.329 (95% CI 0.172–0.537); NeV relative to breeding adults 0.508 (0.274–0.854), lower than the median of 10 other mammals (0.66). Departure from a stable age distribution after the bottleneck barely changes this (0.332).
-  3. No genetic signal of the recent bottleneck: 6 of 14 loci show heterozygosity excess (sign test P ≈ 0.16), no allele-frequency mode shift; f = −0.016.
+  3. No genetic signal of the recent bottleneck: 6 of 14 loci show heterozygosity excess (sign test P ≈ 0.16), no allele-frequency mode shift; f = −0.016. The authors note the tests probably lacked power only 3–4 generations after the bottleneck (Wilcoxon P = 0.068 at q = 0.05).
   4. Mean θ = 8.29 (12 loci), giving historical NeI 1,037–3,456, 2.2–7.2 times the present census.
-  5. So NeV < N < NeI. Present diversity mainly reflects the large pre-bottleneck population and male immigration; the drop in census has not yet shown up in diversity because of the time lag.
+  5. So NeV < N < NeI. Present diversity probably mainly reflects the large pre-bottleneck population and male immigration; the drop in census has not yet shown up in diversity because of the time lag.
 - **Caveats / notes:**
   - NeI depends strongly on the assumed microsatellite mutation rate.
   - The model ignores heritable fitness and population substructure, which would lower NeV further.

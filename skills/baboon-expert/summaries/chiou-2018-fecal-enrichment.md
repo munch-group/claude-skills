@@ -18,7 +18,7 @@
   3. There is no significant enrichment bias. Unique-allele proportions were 2.3% in both blood and faeces (p = 0.97). Inbreeding coefficients F did not differ significantly (0.63 blood vs 0.71 faeces, p = 0.47). RAD-tag length, GC and CpG density were unchanged. Faeces and blood from the same animal sit together in MDS.
   4. After standard filtering, only 0.2% of SNPs associate with sample type, and none show significant missingness.
   5. The marginal cost is about US$2 per sample, roughly ten times cheaper than sequence capture (cf. snyder-mackler-2016-noninvasive at US$29–60 per sample). The method works with RADseq and other library preparations.
-- **Caveats / notes:** Wild samples could not be assigned to known individuals. Enrichment success varies widely and tracks the starting host fraction. Validation used RADseq, not whole-genome shotgun. The method was later used for Kafue genomics (chiou-2021-kafue) and for Mozambique faecal genomes (caldon-2025-mozambique).
+- **Caveats / notes:** FecalSeq does not enrich (hypomethylated) host mtDNA and may co-enrich nuclear DNA of other eukaryotes; small samples limit power for small effects. Wild samples could not be assigned to known individuals. Enrichment success varies widely and tracks the starting host fraction. Validation used RADseq, not whole-genome shotgun. The method was later used for Kafue genomics (chiou-2021-kafue) and for Mozambique faecal genomes (caldon-2025-mozambique).
 - **Topics:** non-invasive genomics, faecal DNA, FecalSeq, MBD enrichment, CpG methylation, ddRADseq, Zambia, Kafue, Kinda, chacma, method
 - **Source read:** full text (PMC, published version)
 - **Summary written:** 2026-12-17

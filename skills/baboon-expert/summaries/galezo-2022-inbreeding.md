@@ -23,7 +23,7 @@
   2. When kin co-reside, mate choice avoids inbreeding for r ≥ 0.25. Relative to unrelated pairs, the odds of a consortship are 97.7% lower for mother–son, 83.8% lower for father–daughter, 96.2% lower for maternal half-siblings and 73.2% lower for paternal half-siblings. Maternal kin therefore avoid each other more than paternal kin with the same r, pointing to limits on recognising paternal kin.
   3. Natal males are half as likely to consort as immigrants. There is no clear avoidance between half-aunt/uncle–nephew/niece (r = 0.125) or half-first cousins.
   4. Adolescent subfertile females are ~70% less likely to consort. Paternal siblings consort about twice as often during the female's adolescence, but father–daughter avoidance is not relaxed.
-  5. Inbred offspring are rare: 6 of 607 (1%) in wild-feeding groups. In the Lodge group the rate is 4 of 45 (9%), about 10 times higher (χ² = 17.3, p = 0.003); all four were sired by one male with his paternal half-sisters. Disrupted dispersal caused by human food sources therefore raises inbreeding.
+  5. Inbred offspring are rare: 6 of 607 (1%) in wild-feeding groups. In the Lodge group the rate is 4 of 45 (9%), about 10 times higher (χ² = 17.3, p = 0.003); all four were sired by one male with his paternal half-sisters. Kin avoidance in mating was not relaxed in the Lodge group; its excess comes from more and longer co-residence of kin with reduced male dispersal. The authors say provisioned groups are potentially at greater risk, but this rests on one group and few inbred individuals.
 - **Caveats / notes:**
   - Undetected kin make the estimates conservative.
   - Inbred-offspring counts are minimums, because only genotyped offspring are counted.

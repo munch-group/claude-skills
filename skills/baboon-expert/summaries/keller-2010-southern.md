@@ -10,7 +10,7 @@
 - **Main findings:**
   1. Southern baboons fall into six mtDNA clades: southern chacma, northern chacma, eastern chacma, Kinda, southern yellow and Luangwa yellow. 92% of variation lies between clades. Pairwise distances are 0.26–7.02% between clades and 0.00–2.11% within.
   2. These form three deep lineages: (a) southern chacma; (b) Kinda; (c) a mixed clade of northern chacma, eastern chacma, southern yellow and Luangwa yellow. Southern chacma comes out basal, but only weakly, and alternative arrangements of the three cannot be rejected. Short internal branches suggest a rapid radiation soon after the north–south split.
-  3. Chacma and yellow baboons are mitochondrially paraphyletic. Northern and eastern chacma mtDNA is closer to yellow and Kinda mtDNA than to southern chacma mtDNA. The authors explain this by chacma-morphotype males from the south invading yellow-morphotype populations: the populations became chacma-like in phenotype and nuclear genome while keeping yellow-type mtDNA (nuclear swamping).
+  3. Chacma and yellow baboons are mitochondrially paraphyletic. Northern and eastern chacma mtDNA is closer to yellow and Kinda mtDNA than to southern chacma mtDNA. The authors favour (over incomplete lineage sorting or mitochondrial capture) chacma-morphotype males from the south invading yellow-morphotype populations: the populations became chacma-like in phenotype and nuclear genome while keeping yellow-type mtDNA (nuclear swamping).
   4. Kinda baboons show no mtDNA–morphotype discordance, which supports treating them as a distinct taxon.
   5. Clade geography:
      - Southern chacma: from the Cape to Johannesburg and SW Angola.
@@ -18,7 +18,7 @@
      - Northern chacma: southern Zambia to northern South Africa.
      - Southern yellow: southern Tanzania to southern Malawi.
      - Luangwa yellow: upper Luangwa valley, flanked by Kinda.
-     - Kinda and northern chacma clades meet within a few km in southern Zambia.
+     - Kinda and northern chacma clades were sampled <50 km apart in southern Zambia (the morphotypes have been seen within a few km); no mixed troops or intermediates were found.
   6. Northern and southern chacma clades overlap in northern and central Namibia, for example both occur at Tsaobis Leopard Park, with no visible morphotype difference. The three chacma clades meet in NE South Africa.
   7. The authors tentatively match clades to described subspecies: northern chacma = P. u. griseipes; southern = P. u. ursinus; eastern = P. u. orientalis or occidentalis; Luangwa yellow = "dwarf chacma" P. u. jubilaeus. An SW Angolan haplotype may represent P. u. ruacana.
 - **Caveats / notes:** One mtDNA gene only, and morphotypes were assigned from a distance. The nuclear-swamping interpretation was later supported by genomic data (sorensen-2023-coancestry: male-biased chacma admixture into the southern yellow range).

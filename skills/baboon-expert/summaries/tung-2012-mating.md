@@ -1,6 +1,6 @@
 # Tung et al. 2012: admixture-related genetic background affects mating success and partner choice in Amboseli
 
-- **Citation:** [Tung et al., 2012](https://doi.org/10.1086/665993). Genetic effects on mating success and partner choice in a social mammal. *American Naturalist* 180.
+- **Citation:** [Tung et al., 2012](https://doi.org/10.1086/665993). Genetic effects on mating success and partner choice in a social mammal. *American Naturalist* 180(1): 113–129.
 - **DOI:** 10.1086/665993
 - **Species:** P. cynocephalus with recent P. anubis admixture.
 - **Population / site:** Amboseli Baboon Research Project, Kenya. 236 genotyped reproductive adults in 8 social groups, 78 group-years.
@@ -30,7 +30,7 @@
      - Male hybrid score and rank effects are consistent across groups.
      - Genetic distance and diversity effects vary in direction between groups: social context mediates genetic effects.
   4. Implications:
-     - The anubis-male mating advantage supports male-mediated anubis range expansion and "nuclear swamping" into yellow range, explaining the rising hybrid frequency (tung-2008-amboseli).
+     - The anubis-male mating advantage supports male-mediated anubis range expansion and "nuclear swamping" into yellow range, which likely explains, at least in part, the rising hybrid frequency (tung-2008-amboseli).
      - Assortative mating is the first reported potential isolating barrier between anubis and yellow baboons. It may keep hybrid zones narrow and slow introgression.
 - **Caveats / notes:**
   - Consortships are a proxy for, not a measure of, reproductive success.

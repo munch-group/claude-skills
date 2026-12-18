@@ -1,6 +1,6 @@
 # Wall et al. 2022: pedigree-based crossover and noncrossover recombination in SNPRC olive baboons
 
-- **Citation:** [Wall et al., 2022](https://doi.org/10.1093/gbe/evac040). High-resolution estimates of crossover and noncrossover recombination from a captive baboon colony. *Genome Biology and Evolution* 14.
+- **Citation:** [Wall et al., 2022](https://doi.org/10.1093/gbe/evac040). High-resolution estimates of crossover and noncrossover recombination from a captive baboon colony. *Genome Biology and Evolution* 14(4): evac040.
 - **DOI:** 10.1093/gbe/evac040
 - **Species:** P. anubis (captive).
 - **Population / site:** SNPRC colony, San Antonio: two pedigrees with large sibships (20 paternal + 17 maternal meioses), plus 36 unrelated olive baboons for LD.

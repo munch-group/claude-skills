@@ -1,6 +1,6 @@
 # Steely et al. 2017: Alu insertion polymorphisms reveal population structure in yellow and Kinda baboons
 
-- **Citation:** [Steely et al., 2017](https://doi.org/10.1093/gbe/evx184). Alu insertion polymorphisms as evidence for population structure in baboons. *Genome Biology and Evolution* 9.
+- **Citation:** [Steely et al., 2017](https://doi.org/10.1093/gbe/evx184). Alu insertion polymorphisms as evidence for population structure in baboons. *Genome Biology and Evolution* 9: 2418–2427.
 - **DOI:** 10.1093/gbe/evx184
 - **Species:** P. cynocephalus, P. kindae, P. anubis (3 Kenyan reference animals).
 - **Population / site:**
@@ -10,7 +10,7 @@
 - **Sites:** `KE-amboseli`, `TZ-mikumi`, `US-snprc`, `ZM-kafue`
 - **Data:**
   - 494 Alu insertion polymorphisms, PCR-genotyped (gel).
-  - The insertions were ascertained from the Panu_2.0 reference and from the Baboon Genome Analysis Consortium genomes (rogers-2019-genomes). Some were ascertained in Mikumi and Kinda individuals, an ascertainment bias.
+  - The insertions were ascertained from the Panu_2.0 reference and from the Baboon Genome Analysis Consortium genomes (rogers-2019-genomes). Some were ascertained in single individuals (115 loci from Mikumi animal 5026; 97 from two Chunga School Kinda); our note: a possible ascertainment bias.
 - **Methods:** STRUCTURE (admixture model); PCA (473 loci); Kruskal–Wallis and Mann–Whitney tests on cluster scores.
 - **Main findings:**
   1. Colony admixture: Mikumi yellow baboons are 99.2–99.9% "yellow" cluster. SFBR "yellow" animals carry 26.8–71.5% of the olive cluster, revealing olive admixture. Whether it arose in the wild or in captivity is unresolved.

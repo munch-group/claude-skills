@@ -19,11 +19,11 @@
   1. The mtDNA tree has three main papionin clades that diverged ~9–13 Ma: (Papio, Theropithecus, Lophocebus); (Mandrillus, Cercocebus); and Macaca.
      - Mandrillus + Cercocebus is sister to Macaca (BP 100, PP 1.0), so Papionina is paraphyletic in mtDNA. Alternative topologies are rejected, and the result holds after A/C masking.
      - This contradicts nuclear and Alu data, which show reciprocal monophyly of Macacina and Papionina. The authors suggest ancient introgression and nuclear swamping, or ILS.
-  2. Papio, Theropithecus and Lophocebus split rapidly ~5 Ma, and their order is unresolved; support for alternatives is low. Nuclear data place Lophocebus with Papio.
+  2. Papio, Theropithecus and Lophocebus split rapidly ~5 Ma (note: the Papio–Theropithecus node carries a 5.0 ± 1.5 Ma calibration prior), and their order is unresolved; support for alternatives is low. Nuclear data place Lophocebus with Papio.
   3. Within Papio the mtDNA tree matches zinner-2013-mitogenomes. P. ursinus, P. cynocephalus and P. hamadryas are paraphyletic, P. anubis is polyphyletic, and Papio diversification begins ~2 Ma.
   4. Mandrillus and Cercocebus are mutually paraphyletic: M. leucophaeus groups with C. chrysogaster, then M. sphinx. The C. torquatus sample's identity is questionable.
   5. Macaques:
-     - M. sylvanus splits first, ~5.9–6.3 Ma (Africa vs Asia).
+     - M. sylvanus splits first, ~5.9–6.3 Ma (Africa vs Asia; the African–Asian macaque split carries a 5.5 ± 1.0 Ma calibration prior).
      - Asian species groups radiate rapidly between 5.9 and 2.7 Ma.
      - M. arctoides is sister to the mulatta group, consistent with its hybrid origin.
      - The time depth among macaque species groups is comparable to that among African papionin genera.

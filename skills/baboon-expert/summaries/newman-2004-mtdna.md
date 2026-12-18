@@ -17,7 +17,7 @@
   4. Diversity: within-clade 0.49% (olive/yellow) to 0.90% (chacma); between clades 1.88% (olive/yellow vs hamadryas) to 5.97% (chacma vs Guinea), high for a single primate species.
   5. Dates: chacma split 1.79 (1.69–2.09) Ma; Guinea 1.37 (1.23–1.51) Ma; hamadryas vs olive/yellow 619 (577–660) ka; olive/yellow coalescence 161 (150–172) ka.
   6. With the South African fossil record (Papio from about 2.5 Ma), this suggests a southern African origin of extant baboons.
-  7. Taxonomy: all definable forms should be treated as equivalent units, either phylogenetic species or biological subspecies.
+  7. Taxonomy: the phylogeny is compatible with treating all definable allotaxa as equivalent units, either phylogenetic species or biological subspecies; it does not decide species rank.
   8. The mixed olive–yellow clade is most plausibly explained by introgression across the Kenyan hybrid zone (mtDNA retaining past sex-biased gene flow), rather than sampling artefact or recent common ancestry.
 - **Caveats / notes:**
   - Very limited geographic sampling: mostly colony animals of Kenyan origin, no Kinda, no West African olive or southern yellow. Range-wide sampling later showed mtDNA paraphyly of several species and strong geographic structure (zinner-2009-phylogeography, keller-2010-southern, zinner-2013-mitogenomes).

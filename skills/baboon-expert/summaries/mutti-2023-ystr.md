@@ -30,8 +30,8 @@
   3. Pedigree validation: 3 generations of SNPRC anubis males are fully concordant. In low-coverage Amboseli families, 2.5% of comparisons (7/282) mismatch. At ≥3× coverage, >75% of loci are genotyped.
   4. Amboseli low-coverage males: 68% of Y haplotypes are significantly closer to yellow and 22% to olive. Every Amboseli male with an olive-type Y is a "recent hybrid" in the vilgalys-2022-selection classification.
   5. Gelada: 49 of the 92 Papio-discovered loci work, and 25 are polymorphic. They separate the Northern and Central gelada populations.
-  6. Reference distance: the macaque reference retains fewer loci (43% vs 71%) with fewer variable sites, but still recovers species clusters. Only 3 loci are homologous to human Y-STRs (DYS565, DYS495, DYS391).
-  7. In silico, 44 of 74 primer pairs are acceptable for PCR, making faecal and noninvasive genotyping feasible. The previously used Papio Y-STR DYS576 is too long for short reads.
+  6. Reference distance: the macaque reference retains fewer loci (43% vs 71%) with fewer variable sites, but still recovers species clusters (though not the north–south split). Three loci across both references are homologous to human Y-STRs: DYS565 (Papio and Macaca sets), DYS495 (Papio set only) and DYS391 (Macaca set only).
+  7. In silico, of 74 loci with primer pairs, 7 give locus-specific products and 44 do so if off-target amplicons >10 kb are tolerated, making faecal and noninvasive genotyping feasible. The previously used Papio Y-STR DYS576 is too long for short reads.
 - **Caveats / notes:**
   - STRs are unreliable for deep topology, and sampling is uneven (one Kinda, two chacma).
   - Comes from the Capelli group, with Ferreira da Silva and Minhós as coauthors. The resource could be used to study male-mediated gene flow; mercuri-2025-colony-ancestry proposes Y analysis for exactly this.

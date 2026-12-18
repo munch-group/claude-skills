@@ -1,6 +1,6 @@
 # Walker et al. 2019: Alu insertion polymorphisms shared by Papio and gelada
 
-- **Citation:** [Walker et al., 2019](https://doi.org/10.1186/s13100-019-0187-y). Alu insertion polymorphisms shared by *Papio* baboons and *Theropithecus gelada* reveal an intertwined common ancestry. *Mobile DNA* 10.
+- **Citation:** [Walker et al., 2019](https://doi.org/10.1186/s13100-019-0187-y). Alu insertion polymorphisms shared by *Papio* baboons and *Theropithecus gelada* reveal an intertwined common ancestry. *Mobile DNA* 10: 46.
 - **DOI:** 10.1186/s13100-019-0187-y
 - **Species:** T. gelada; all six Papio species (2 individuals each, from the Baboon Genome Analysis Consortium genomes).
 - **Population / site:** Not population-based: one high-coverage gelada genome and 12 Papio genomes (mean 32.4×). PCR panel with a zoo gelada (San Diego) and Papio DNA.

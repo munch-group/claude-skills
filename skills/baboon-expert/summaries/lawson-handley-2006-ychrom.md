@@ -6,7 +6,7 @@
 - **Population / site:** 97 males from four Saudi populations on a north–south transect about 200 km apart: Abha (69), Baha (12), Taif (13), Al-Akhal (3). Comparison population: Filwoha (Filoha), Ethiopia, using published data (Woolley-Barker 1999).
 - **Sites:** `ET-filoha`, `SA-abha`, `SA-al-akhal`, `SA-baha`, `SA-taif`
 - **Data:**
-  - About 3 kb of Y introns (UTY11, DBY1, DBY13, DBY14) sequenced in 16 males chosen to be autosomally divergent (STRUCTURE, K = 8); GenBank DQ023315–DQ023318.
+  - About 3 kb of Y introns (UTY11, DBY1, DBY13, DBY14) sequenced in 16 males: 8 spread across populations avoiding close kin, then 8 chosen from STRUCTURE (K = 8) clusters; GenBank DQ023315–DQ023318.
   - About 1.1 kb of Y introns (DBY4, DBY8, DBY14, ZFY4) screened by SSCP in all 97 males.
   - Seven human-derived Y microsatellites tested; three genotyped in all 97 males.
   - Allelic richness at five autosomal microsatellites, transferrin and DYS391 compared between Abha and Filwoha.

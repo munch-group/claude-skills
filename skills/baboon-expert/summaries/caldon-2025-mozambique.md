@@ -15,7 +15,7 @@
   2. Y chromosome: Gorongosa and Dendro Park chacma Ys coalesce at ~170 ka (130–260 ka), then join one P. kindae lineage at a similar depth (~0.25 Ma). The authors raise the possibility of chacma-male introgression into Kinda; Kinda Y is polyphyletic in their tree. Y topology and dates depend on the reference genome: the Kinda/western-yellow clade is basal only when mapped to rhesus, as in Sørensen et al. 2023.
   3. Autosomes: both chacma populations share more alleles with eastern than western Tanzanian yellow baboons (D = 0.0291, Z = 14.3 for Mozambique; D = 0.0063, Z = 3.3 for Zambia). The yellow introgression source therefore resembles eastern Tanzanian yellow baboons.
   4. Zambian chacma share more alleles with Kinda (D = 0.0663, Z = 32.1) and with western yellow than Mozambican chacma do. Kinda input therefore differs between chacma populations.
-  5. X-chromosome D-statistics show weaker versions of the same pattern.
+  5. X-chromosome D-statistics only partly match the autosomes: with chacma as H3 there is no significant difference among eastern and western Tanzanian yellow and Kinda; the reverse test matches, but more weakly. The authors suggest predominantly male introgression and/or purifying selection on the X.
 - **Caveats / notes:** The faecal genomes are extremely low coverage, with uneven coverage and 16–52% of reads mapped, and individual results vary. Sex is known for only one faecal sample. Few chacma were sampled. This paper extends santander-2022-gorongosa and builds on sorensen-2023-coancestry.
 - **Topics:** chacma baboon, Gorongosa, Mozambique, yellow × chacma introgression, Kinda, Y chromosome, mitogenome, faecal genomics, FecalSeq, D-statistics, reference bias
 - **Source read:** full text (PMC, published version)

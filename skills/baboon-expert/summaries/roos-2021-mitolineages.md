@@ -18,7 +18,7 @@
   - Combined with the 10 mitogenomes of zinner-2013-mitogenomes and the Gombe mitogenome (roos-2018-gombe): 21 Papio mitogenomes, plus non-Papio outgroups.
 - **Methods:** IQ-TREE ML and MrBayes (TVM+I+G); BEAST 2 relaxed clock with 10 fossil calibrations; SplitsTree NeighborNet.
 - **Main findings:**
-  1. The Udzungwa "yellow baboon" mitogenome diverges first, 3.56 Ma (HPD 2.98–4.13). This reflects mitochondrial capture from sympatric kipunji (zinner-2018-kipunji).
+  1. The Udzungwa "yellow baboon" mitogenome diverges first, 3.56 Ma (HPD 2.98–4.13). This likely reflects mitochondrial capture from sympatric kipunji (zinner-2018-kipunji).
   2. Among non-introgressed lineages, southern chacma (clade A) splits at 2.45 Ma, then south vs north at 2.29 Ma. The order of these deep splits is unresolved (a rapid radiation 2–2.5 Ma).
   3. Mahale (clade H) is a new, deep, independent lineage (2.17 Ma) that is neither yellow nor Kinda. It may be a relict population, and the authors recommend nuclear genomes from there.
   4. Southern clade:

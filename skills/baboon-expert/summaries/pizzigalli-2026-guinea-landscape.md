@@ -26,7 +26,7 @@
      - Gambian demes have the lowest diversity (Ar 2.8–3.0) and the highest relatedness (GamW TrioML 0.15).
      - FIS is low everywhere (0.01–0.07, highest in Guinea).
      - Guinea has the highest HE (0.69) and lowest relatedness. Eastern Mauritania has the highest Ar (4.39).
-  3. Habitat and diversity: Ho correlates with shrubland (R = 0.66), and Ar and PrA with forest–savannah mosaic (R ≈ 0.6–0.7).
+  3. Habitat and diversity: Ho correlates with shrubland (R = 0.66), and Ar and PrA with forest–savannah mosaic (R ≈ 0.6–0.7). The authors call these correlations exploratory (only 10 demes), and the Ho result less robust because of null alleles.
   4. Connectivity:
      - Isolation by distance is weak (R² 0.18).
      - The best resistance models (R² ≈ 0.72) treat rivers as corridors and large waterbodies as barriers; intensive cropland as a strong barrier; forest and cropland–natural mosaics as permeable; open natural habitats as facilitators.
@@ -35,7 +35,7 @@
   5. Kin validation: first-order relatives average 50.8 km apart, which supports the 70 km deme scale.
   6. Conservation message: protect riverine corridors and habitat heterogeneity, and favour agroforestry over monocultures.
 - **Caveats / notes:**
-  - Microsatellites only; fewer than half of individuals could be sexed, so sex-biased dispersal could not be tested.
+  - Microsatellites only; the Discussion says sex was unavailable for more than half of individuals (the Results' figures disagree), so sex-biased dispersal could not be tested.
   - The text and Table 2 disagree on which top model includes large waterbodies (R + CFM vs RW + CFM). Their fits are essentially equal.
   - The study does not formally separate generation-time or historical effects from present-day land use.
   - Builds on ferreira-da-silva-2018-guinea and kopp-2015-guinea-dispersal.

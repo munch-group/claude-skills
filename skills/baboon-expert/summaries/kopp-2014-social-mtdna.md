@@ -1,20 +1,20 @@
 # Kopp et al. 2014: social systems and mtDNA structure across baboon species
 
-- **Citation:** [Kopp et al., 2014](https://doi.org/10.1007/s10764-013-9725-5). The influence of social systems on patterns of mitochondrial DNA variation in baboons. *International Journal of Primatology* 35.
+- **Citation:** [Kopp et al., 2014](https://doi.org/10.1007/s10764-013-9725-5). The influence of social systems on patterns of mitochondrial DNA variation in baboons. *International Journal of Primatology* 35: 210–225.
 - **DOI:** 10.1007/s10764-013-9725-5
 - **Species:** P. papio, P. hamadryas, P. anubis, P. cynocephalus, P. ursinus.
 - **Population / site:** Range-wide georeferenced samples. The sampling location ("deme") is used as a proxy for social group.
 - **Sites:** range-wide, 140 localities in 24 countries (Angola, Botswana, Côte d'Ivoire, DR Congo, Eritrea, Ethiopia, Guinea, Guinea-Bissau, Kenya, Malawi, Mali, Mauritania, Mozambique, Namibia, Nigeria, Saudi Arabia, Senegal, Somalia, South Africa, Tanzania, Uganda, Yemen, Zambia, Zimbabwe) — `scripts/geo.py paper kopp-2014-social-mtdna`
-- **Data:** mtDNA HVRI from 777 samples, mostly faecal and collected 1995–2012, plus GenBank sequences:
+- **Data:** mtDNA HVRI from 777 samples in total, mostly faecal and collected 1995–2012, also hamadryas tissue from KKWRC (Saudi Arabia) and published GenBank sequences:
   - 376 Guinea (62 locations)
   - 221 hamadryas (27)
   - 112 olive (25)
   - 44 chacma (17)
   - 24 yellow (11)
-- **Methods:** Haplotype and nucleotide diversity; hierarchical AMOVA (regions defined by 70 km and 150 km clustering); Mantel tests for isolation by distance; median-joining networks; comparison with published AMOVAs for patrilocal and matrilocal primates.
+- **Methods:** Haplotype and nucleotide diversity; hierarchical AMOVA (regions defined by 70 km and 150 km clustering); Mantel tests for isolation by distance; haplotype networks for Guinea and hamadryas (Arlequin, HapStar); comparison with published AMOVAs for patrilocal and matrilocal primates.
 - **Main findings:**
   1. Diversity:
-     - Hamadryas: 93 haplotypes, hd 0.978, π 0.042.
+     - Hamadryas: 93 haplotypes, hd 0.978 (Table I gives 0.987), π 0.042.
      - Guinea: 104 haplotypes, hd 0.947, π 0.024.
      - Olive, yellow and chacma have similar hd but much higher π and more segregating sites. The authors attribute this to deep, repeatedly isolated haplogroups.
      - Guinea's low π suggests a smaller female Ne (restricted range, less substructure), not a younger origin.

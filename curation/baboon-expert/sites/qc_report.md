@@ -34,7 +34,7 @@
 
 - MW-nkhotakota: Q11302185 Nkhotakota Wildlife Reserve is 94 km from nearest site
 
-## Low-precision coordinate far from its locality (22)
+## Low-precision coordinate far from its locality (23)
 
 - zinner-2009-phylogeography: Comoe NP 8.8,-3.79 is 40 km from CI-comoe
 - zinner-2009-phylogeography: Amboseli NP -2.29,37.39 is 43 km from KE-amboseli
@@ -57,6 +57,7 @@
 - steely-2017-alu-structure: Chunga, Kafue National Park HQ -15.05,26.0 is 41 km from ZM-kafue
 - kopp-2015-guinea-dispersal: Simenti (CRP Simenti), Niokolo-Koba NP 13.03,-13.29 is 62 km from SN-niokolo-koba
 - ferreira-da-silva-2018-guinea: Niokolo-Koba National Park (study area) 12.986828,-13.268679 is 60 km from SN-niokolo-koba
+- zinner-2013-mitogenomes: Komoe NP 8.8,-3.79 is 40 km from CI-comoe
 - ferreira-da-silva-2026-mozambique: Gorongosa National Park (GNP) -18.732372,34.275439 is 28 km from MZ-gorongosa
 
 ## Mention not linked to any locality (4)
@@ -81,8 +82,10 @@
 - north of omaruru: NA.north-of-omaruru, NA.north-of-omaruru-2 (66 km)
 - segera ranch: KE-laikipia.segera-ranch, KE-laikipia.segera-ranch-2 (83 km)
 
-## Identical coordinates for differently named places (6)
+## Identical coordinates for differently named places (8)
 
+- 7.31667,11.58333: Gashaka Gumpti NP, Kwano (Nigeria, zinner-2009-phylogeography); Gashaka Gumti NP, Kwano (Nigeria, zinner-2011-voyagers); Gashaka-Gumti NP (Nigeria, zinner-2013-mitogenomes); Kwano (Nigeria, kopp-2014-social-mtdna)
+- 12.88333,-12.76667: Mont Assirik (Senegal, kopp-2014-social-mtdna); Mt. Assirik, NK NP (Senegal, zinner-2009-phylogeography); Mt. Assirik, NK NP (Senegal, zinner-2011-voyagers); Niokolo Koba NP (Senegal, zinner-2013-mitogenomes)
 - 15.15695,37.066: Haycota (Eritrea, zinner-2011-voyagers); Haykota (Eritrea, kopp-2014-outofafrica); Haykota, R. Gash (Eritrea, zinner-2015-eastafrica); Haykota, Ruba Gash (Eritrea, kopp-2014-social-mtdna)
 - -2.42647,34.80128: Serengeti NP (Tanzania, zinner-2011-voyagers); Seronera River (Tanzania, kopp-2014-social-mtdna)
 - 15.3491,39.01862: Arborobo (Eritrea, kopp-2014-social-mtdna); Mt. Abagamsei (Eritrea, kopp-2014-outofafrica)

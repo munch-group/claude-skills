@@ -10,7 +10,7 @@
 - **Main findings:**
   1. More anubis ancestry raises the probability of affiliating with the opposite sex, in both sexes. For grooming, β = 0.429 for male ancestry and 0.513 for female ancestry (both p < 0.001). For proximity, β = 0.270 for both.
   2. Affiliation is assortative by ancestry (grooming β = 0.646, p < 0.001). Pairs in which both partners are anubis-like are most likely to affiliate.
-  3. Rank is the other strong predictor. Higher-ranking males and females affiliate more, and rank is also assortative. Rank and ancestry are only weakly correlated, so the two effects are independent.
+  3. Rank is the other strong predictor. Higher-ranking males and females affiliate more, and rank is also assortative. Rank and ancestry are only weakly correlated, so the two effects are likely independent.
   4. Relatedness does not predict affiliation, unlike mating, where kin avoid each other. Female reproductive state and age have no effect.
   5. Larger groups (more adult males, or more adult females for grooming) reduce affiliation in any given dyad, suggesting opposite-sex bonds are a limited resource.
   6. Interpretation: opposite-sex sociality partly diverged between yellow and anubis baboons. Additive ancestry effects may favour anubis ancestry, because male–female bonds predict lifespan in Amboseli, while assortativity may restrain admixture. Behavioural variation across Papio looks more continuous than the single-level vs multilevel split suggests.

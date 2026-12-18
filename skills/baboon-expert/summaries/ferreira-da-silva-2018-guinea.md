@@ -8,7 +8,7 @@
   - Senegal (SEN): continuous population in Niokolo-Koba NP. Sites are Gue Damantan, Simenti, Camp Lion, Lingue Kountou and Niokolo.
   - The two populations are ~150 km apart and form distinct genetic clusters.
 - **Sites:** `GW-boe`, `GW-cantanhez`, `GW-cufada`, `SN-niokolo-koba` (5 sites) — 5 sampling sites in all: `scripts/geo.py paper ferreira-da-silva-2018-guinea`
-- **Data:** Faecal DNA genotyped at 13 autosomal microsatellites, with molecular sexing. SEN 66-km set: 165 genotypes (97 males, 68 females) before removing a cluster of 7 similar animals. Genotype quality index (QI) averaged 0.87 (GB) and 0.86 (SEN); allelic dropout 14–16%.
+- **Data:** Reanalysis of existing faecal microsatellite data: 13 autosomal loci, with molecular sexing. GB: 143 unique genotypes (54 males, 89 females; Cantanhez 71, Cufada 51, Boé 21). SEN 66-km set: 165 genotypes (97 males, 68 females) before removing a cluster of 7 similar animals. Genotype quality index (QI) averaged 0.87 (GB) and 0.86 (SEN); allelic dropout 14–16%.
 - **Methods:** STRUCTURE by sex, sex-specific spatial autocorrelation (GenAlEx), GENECLASS first-generation migrant detection, and corrected assignment indices (mAIc, vAIc). Analyses were run at three scales: 165 km in GB, 66 km comparing GB with SEN, and 26 km within protected areas.
 - **Main findings:**
   1. At 165 km in GB, males and females do not differ in STRUCTURE clustering (K = 2), and females are more similar than males at large distances. Both point to female-mediated gene flow at a large scale, consistent with earlier mtDNA results.

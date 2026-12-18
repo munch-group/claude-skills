@@ -1,6 +1,6 @@
 # Robinson et al. 2019: 100 high-coverage genomes from the SNPRC baboon colony
 
-- **Citation:** [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118). Analysis of 100 high-coverage genomes from a pedigreed captive baboon colony. *Genome Research* 29.
+- **Citation:** [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118). Analysis of 100 high-coverage genomes from a pedigreed captive baboon colony. *Genome Research* 29: 848–856.
 - **DOI:** 10.1101/gr.247122.118
 - **Species:** P. anubis, P. cynocephalus and hybrids (captive).
 - **Population / site:** SNPRC, San Antonio. Founded in the 1960s from about 200 wild-caught olive and yellow baboons from southern Kenya, near the olive–yellow admixture zone. The pedigree has 16,973 individuals born 1966–2015 over seven generations.
@@ -26,7 +26,7 @@
      - 1,700 pedigree members have Fped > 0, mostly 0.125 (half-sibling or avuncular matings, n = 783) or 0.25 (parent–offspring, n = 285); the maximum is 0.406.
      - FROH exceeds Fped in 79% of animals.
      - One animal with Fped 0.125 had no ROH; housing records confirmed its pedigree was wrong.
-     - Olive founders carry long ROH, consistent with nonrandom mating in the wild.
+     - Olive and yellow founders both show ROH signatures of inbreeding; olive founders have significantly more and longer ROH than non-inbred colony-born olives, consistent with nonrandom mating in the wild.
   5. Infant mortality on the day of birth is 23.0% in inbred vs 16.1% in non-inbred animals (n = 13,313; OR 1.57; P = 5.2 × 10⁻¹¹). There is no difference later in the first month.
   6. Inbred animals carry the same number of rare LOF alleles but more homozygous rare LOF genotypes, entirely within ROH.
 - **Caveats / notes:**

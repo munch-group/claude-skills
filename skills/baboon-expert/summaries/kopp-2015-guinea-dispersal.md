@@ -15,7 +15,7 @@
   1. Males are more structured than females:
      - STRUCTURE: K = 2 for males (Niokolo differs), K = 1 for females.
      - FST: males 0.08 vs females 0.02 (P = 0.018).
-     - Isolation by distance: trend in males (r² 0.559, P = 0.127), none in females.
+     - Isolation by distance: significant for the whole population (r² 0.600, P = 0.039); a trend in males (r² 0.559, P = 0.127), none in females.
      These results fit male philopatry with female-biased dispersal.
   2. Relatedness was inconclusive. Females were slightly more related than males both within and among communities (within Simenti, R 0.034 vs −0.001). Overall relatedness was very low, similar to hamadryas. Relatedness fell from gang to community to population.
   3. mtDNA: 13 haplotypes (Hd 0.798, π 0.0103). A median of 3 haplotypes per community. Hd did not differ between the sexes, and π was about twice as high in females. High within-community diversity fits female dispersal.

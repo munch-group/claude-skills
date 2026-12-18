@@ -19,7 +19,7 @@
 - **Caveats / notes:**
   - mtDNA only (one locus, maternal history); nuclear data later tested these lineages (sithaldeen-2015-aridification, keller-2010-southern for mtDNA across the south).
   - Dates depend on fossil calibrations whose ages are debated (the Sterkfontein P. robinsoni layer).
-  - Sample coordinates as published: the "Choma District, Zambia" point (17.85° S, 25.86° E) lies about 150 km south-west of Choma town, near Livingstone, like the Choma point of sithaldeen-2015-aridification (see references/localities.md). Map ID 15 is a sequence from Wildman et al. 2004 and is not counted here.
+  - Sample coordinates as published: the "Choma District, Zambia" point (17.85° S, 25.86° E) lies about 150 km south-west of Choma town, near Livingstone, like the Choma point of sithaldeen-2015-aridification (see references/localities.md). Map ID 15 (U5, AY212105) is a published sequence that Table 1 attributes to Newman et al. 2004; it is not counted here.
 - **Topics:** chacma, P. ursinus, grayfoot, griseipes, ruacana, Cape chacma, mtDNA, phylogeography, divergence times, BEAST, Plio-Pleistocene, aridification, Kalahari, Orange River, South Africa, Namibia, Botswana, Zambia, contact zone
 - **Source read:** full text (published version, PDF supplied)
 - **Summary written:** 2026-12-18

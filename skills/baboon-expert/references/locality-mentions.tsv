@@ -418,8 +418,11 @@ robinson-2019-colony		SNPRC				none	text			US-snprc
 rogers-1995-linkage		SFBR pedigreed colony, San Antonio				none	text			US-snprc		n = 229 in three pedigrees
 rogers-1996-mikumi		Mikumi National Park, central study groups	Tanzania	-7.25	37.166667	minute	text (Methods)	P. cynocephalus	27	TZ-mikumi.mikumi-central-study-groups	0.0	four social groups
 rogers-2000-linkage		SFBR pedigreed breeding colony, San Antonio				none	text			US-snprc		n = 694 genotyped
+rogers-2019-genomes		Awash Nat. Park, Ethiopia				none	text			ET-awash		2 P. hamadryas (Table S3)
 rogers-2019-genomes		Aberdare region				none	text			KE-aberdares		two P. anubis
+rogers-2019-genomes		Mikumi Nat. Park, Tanzania				none	text			TZ-mikumi		2 P. cynocephalus (Table S3)
 rogers-2019-genomes		SNPRC (reference animal 1X1155)				none	text			US-snprc		
+rogers-2019-genomes		Kafue Nat. Park, Zambia				none	text			ZM-kafue		3 P. kindae (Table S3)
 roos-2018-gombe		Gombe National Park	Tanzania	-4.666667	29.616667	minute	text			TZ-gombe.gombe	0.0	
 roos-2021-mitolineages		Kivu, DR Congo				none	text			CD-bukavu		two olive museum specimens; province-level locality
 roos-2021-mitolineages		Aïr Massif, Niger				none	text			NE-air		two olive museum specimens
@@ -499,6 +502,7 @@ sorensen-2023-coancestry		Serengeti				none	text			TZ-serengeti		olive
 sorensen-2023-coancestry		Tarangire				none	text			TZ-tarangire		olive
 sorensen-2023-coancestry		Udzungwa				none	text			TZ-udzungwa		yellow (eastern)
 sorensen-2023-coancestry		Kinda, Zambia				none	text			ZM-kafue		Kinda samples; locality inferred from the Kafue sampling of the same consortium
+sorensen-2023-coancestry		Dendro Park				none	text			ZM-kafue.dendro-park		chacma (P. ursinus griseipes)
 stadele-2015-hamadryas-dispersal		Filoha, Awash National Park (five bands)				none	text			ET-filoha		n = 244 individuals
 stadele-2016-hamadryas-kin		Filoha, Awash National Park (Band 1)				none	text			ET-filoha		n = 156 individuals
 steely-2017-alu-structure		Amboseli National Park (SNPRC founder origin)	Kenya	-2.6	37.0	approx	text			KE-amboseli	28.3	SNPRC yellow founders captured nearby
@@ -703,6 +707,16 @@ zinner-2011-voyagers	Shi	Shiwa N`gandu	Zambia	-11.19677	31.73892	point	Table 7.1
 zinner-2011-voyagers	Bin	Bindura	Zimbabwe	-17.21172	31.39892	point	Table 7.1	P. ursinus	1	ZW-bindura.bindura	0.0	
 zinner-2011-voyagers	Nya	Nyanga	Zimbabwe	-19.05781	32.81283	point	Table 7.1	P. ursinus	1	ZW.nyanga	0.0	
 zinner-2011-voyagers	Vum	Vumba	Zimbabwe	-18.52769	32.66133	point	Table 7.1	P. ursinus	1	ZW.vumba	0.0	See Nyanga (Nya): Vumba (Vum) coordinates (-18.52769, 32.66133) lie 62 km north of the Vumba Mountains; labels Nya/Vum may be swapped.
+zinner-2013-mitogenomes		Komoe NP	Côte d'Ivoire	8.8	-3.79	approx	Table 1	P. anubis	1	CI-comoe	40.5	haplogroup D
+zinner-2013-mitogenomes		Furrus	Eritrea	15.01148	38.97115	point	Table 1	P. hamadryas	1	ER.furrus	0.0	haplogroup G
+zinner-2013-mitogenomes		Managasha NP	Ethiopia	8.96838	38.57125	point	Table 1	P. anubis	1	ET-managasha.managasha	0.0	haplogroup G
+zinner-2013-mitogenomes		Gashaka-Gumti NP	Nigeria	7.31667	11.58333	point	Table 1	P. anubis	1	NG-gashaka.gashaka-gumpti-kwano	0.0	haplogroup F
+zinner-2013-mitogenomes		Niokolo Koba NP	Senegal	12.88333	-12.76667	point	Table 1	P. papio	1	SN-niokolo-koba.mt-assirik-nk	0.0	haplogroup E
+zinner-2013-mitogenomes		Mikumi NP	Tanzania	-7.34651	37.16463	point	Table 1	P. cynocephalus	1	TZ-mikumi.mikumi-3	0.0	haplogroup G
+zinner-2013-mitogenomes		Amani	Tanzania	-11.26054	37.51363	point	Table 1	P. cynocephalus	1	TZ.amani-south-of-tunduru	0.0	haplogroup B; Zinner et al. 2015 call this site Amani, south of Tunduru (not Amani in the Usambara Mountains)
+zinner-2013-mitogenomes		Blyde River	South Africa	-24.68	30.79	approx	Table 1	P. ursinus	1	ZA-blyde	13.0	Table 1 says haplogroup A; Blyde River is in the northern (B) range
+zinner-2013-mitogenomes		DeHoop NR	South Africa	-34.45621	20.40658	point	Table 1	P. ursinus	1	ZA-dehoop.dehoop	0.0	Table 1 says haplogroup B; De Hoop is in the southern (A) range
+zinner-2013-mitogenomes		Kasanka NP	Zambia	-12.59059	30.25202	point	Table 1	P. kindae	1	ZM-kasanka.kasanka	0.0	haplogroup C
 zinner-2015-eastafrica	sBu	south Bukavu	DR Congo	-2.68258	28.91092	point	Appendix 2	P. anubis	3	CD-bukavu.south-bukavu	0.0	
 zinner-2015-eastafrica	Hay	Haykota, R. Gash	Eritrea	15.15695	37.066	point	Appendix 2	P. anubis	1	ER-gash-barka.haycota	0.0	
 zinner-2015-eastafrica	Gri	Griset, R.	Eritrea	14.88322	36.76018	point	Appendix 2	P. anubis	1	ER-gash-barka.ruba-griset	0.0	

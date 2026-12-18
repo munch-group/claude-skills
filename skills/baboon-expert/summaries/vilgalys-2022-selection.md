@@ -5,7 +5,7 @@
 - **Species:** P. cynocephalus × P. anubis.
 - **Population / site:**
   - Amboseli, Kenya: 442 animals born 1969–2016, about 9 generations of hybrids.
-  - Reference/unadmixed: Mikumi (Tanzania) yellow, Maasai Mara anubis, Aberdares (central Kenya).
+  - References with minimal admixture: Mikumi (Tanzania) yellow, Maasai Mara anubis and the SNPRC anubis founders. Aberdares (central Kenya) anubis are included but carry some yellow ancestry.
   - Captive: 33 SNPRC animals (31 founders) and 6 WNPRC animals.
 - **Sites:** `KE-aberdares`, `KE-amboseli`, `KE-masai-mara`, `TZ-mikumi`, `US-snprc`, `US-wanprc`
 - **Data:**

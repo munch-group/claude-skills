@@ -82,11 +82,13 @@ mtDNA does not follow species boundaries (see the clade labels below).
 
 ## mtDNA clade labels
 
-Different papers use different labels. The letters A–K of
-[Zinner et al., 2013](https://doi.org/10.1002/ajpa.22185) and
-[Roos et al., 2021](https://doi.org/10.1002/ajpa.24186) are the ones used
-in the review by [Kopp et al., 2023](https://doi.org/10.3390/genes14030614);
-prefer them.
+Different papers use different labels. The letters A–G come from
+[Zinner et al., 2009b](https://doi.org/10.1186/1471-2148-9-83) and
+[Zinner et al., 2013](https://doi.org/10.1002/ajpa.22185);
+[Roos et al., 2021](https://doi.org/10.1002/ajpa.24186) added H, J and K,
+and the review by [Kopp et al., 2023](https://doi.org/10.3390/genes14030614)
+uses the full A–K set with subclades (B1, B2a, B2b, B3, G1–G4). Prefer
+these letters.
 
 | Letter | Lineage ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614), [Roos et al., 2021](https://doi.org/10.1002/ajpa.24186)) | Other papers' labels |
 |---|---|---|
@@ -99,7 +101,7 @@ prefer them.
 | D | Olive west1 (Ivory Coast, W Nigeria; Aïr) | [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) haplogroup 4 *(inferred)* |
 | E | Guinea (+ a Sierra Leone olive) | [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) haplogroup 6 *(inferred)* |
 | F | Olive west2 (Nigeria, N Cameroon; Gashaka) | [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7) haplogroup 5 *(inferred)* |
-| G | North-east: G1 northern yellow, G2 eastern olive, G3 hamadryas + local olive, G4 ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614) suggests merging G2 into G3) | [Zinner et al., 2015](https://doi.org/10.2982/028.104.0111) clade 9 (hamadryas + E/N olive + N yellow) *(inferred)*; [Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513) G3-X, G3-Y, G3-Z subclades |
+| G | North-east: G1 northern yellow + eastern olive, G2 eastern olive, G3 hamadryas + local olive, G4 ([Kopp et al., 2023](https://doi.org/10.3390/genes14030614) suggests merging G2 into G3) | [Zinner et al., 2015](https://doi.org/10.2982/028.104.0111) clade 9 (hamadryas + E/N olive + N yellow) *(inferred)*; [Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513) G3-X, G3-Y, G3-Z subclades |
 | H | Mahale Mountains, W Tanzania; deep, neither yellow nor Kinda | [Zinner et al., 2015](https://doi.org/10.2982/028.104.0111) clade 1 *(inferred)* |
 | J | Central olive (Gombe, DRC Kivu) | [Grathwol et al., 2023](https://doi.org/10.7554/eLife.87513) J (also Sudan east of the White Nile) |
 | K | Olive west3 (Tibesti, Central African Republic) | [Roos et al., 2021](https://doi.org/10.1002/ajpa.24186) "west3"; [Kopp et al., 2023](https://doi.org/10.3390/genes14030614) suggests K may be the original olive clade |
@@ -131,7 +133,7 @@ PG1–PG2.
 | Term | Meaning | Source |
 |---|---|---|
 | OMU (one-male unit) | A leader male with females; the core unit in hamadryas (and "unit" in Guinea). | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989) |
-| leader / follower male | Follower males attach to an OMU and may inherit its females; often maternal kin of the leader. | [Städele et al., 2016](https://doi.org/10.1002/ajp.22537) |
+| leader / follower male | Follower males attach to an OMU and may inherit its females; maternal kin of the leader more often than chance predicts (15 of 34 genotyped pairs were kin). | [Städele et al., 2016](https://doi.org/10.1002/ajp.22537) |
 | clan, band, troop | Hamadryas levels above the OMU; at Filoha, neighbouring bands share sleeping cliffs. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989); [Städele et al., 2015](https://doi.org/10.1016/j.jhevol.2014.10.019) |
 | unit, party, gang, community | Guinea baboon levels. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989); [Kopp et al., 2015](https://doi.org/10.1002/ajp.22415) |
 | multi-male–multi-female group | The COKY social system: female philopatry, male natal dispersal. | [Fischer et al., 2019](https://doi.org/10.7554/eLife.50989) |
@@ -160,7 +162,7 @@ PG1–PG2.
 | Panubis1.0 | Long-read + Hi-C olive assembly (animal 15944); chromosome numbering differs from Panu_3.0. Includes a partial Y. | [Batra et al., 2020](https://doi.org/10.1093/gigascience/giaa134) |
 | Pcyn1.0 | Fragmented yellow assembly (SNPRC animal SWY). | [Wall et al., 2016](https://doi.org/10.1111/mec.13684) |
 | Baboon Genome Analysis Consortium / diversity panel | 15 baboons + 1 gelada at ~30×. | [Rogers et al., 2019](https://doi.org/10.1126/sciadv.aau6947) |
-| PRJNA433868 | SNPRC colony WGS BioProject (881 animals). | [Kendall et al., 2024](https://doi.org/10.1371/journal.pone.0305157); [Kos et al., 2021](https://doi.org/10.3389/fgene.2021.714282) |
+| PRJNA433868 | SNPRC colony WGS BioProject (901 animals sequenced; 881 olive, yellow or cross analysed by Kendall et al.). | [Kendall et al., 2024](https://doi.org/10.1371/journal.pone.0305157); [Kos et al., 2021](https://doi.org/10.3389/fgene.2021.714282) |
 | SNPRC (= SFBR, Southwest Foundation) | Southwest National Primate Research Center, San Antonio; pedigreed olive/yellow colony, founders from southern Kenya. | [Robinson et al., 2019](https://doi.org/10.1101/gr.247122.118); [Mercuri et al., 2025](https://doi.org/10.1002/ajp.70096) |
 | WaNPRC, WNPRC | Other US colonies supplying reference animals. | [Wall et al., 2016](https://doi.org/10.1111/mec.13684); [Vilgalys et al., 2022](https://doi.org/10.1126/science.abm4917) |
 | ABRP, BABASE | Amboseli Baboon Research Project (since 1971) and its database. | [Alberts and Altmann, 2001](https://doi.org/10.1002/ajp.1); [Charpentier et al., 2008](https://doi.org/10.1111/j.1365-294X.2008.03724.x) |

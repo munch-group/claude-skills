@@ -363,6 +363,24 @@ def text_mentions():
             (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, "approx", "text (Methods)",
             "P. papio", "",
             f"midpoint of study-area limits N {a[0]},{a[1]} / S {b[0]},{b[1]}")
+    # Zinner et al. 2013: Table 1, one faecal sample per site (decimal degrees)
+    z13 = [("Managasha NP", "Ethiopia", 8.96838, 38.57125, "P. anubis", "haplogroup G"),
+           ("Komoe NP", "Côte d'Ivoire", 8.80000, -3.79000, "P. anubis", "haplogroup D"),
+           ("Gashaka-Gumti NP", "Nigeria", 7.31667, 11.58333, "P. anubis", "haplogroup F"),
+           ("Mikumi NP", "Tanzania", -7.34651, 37.16463, "P. cynocephalus", "haplogroup G"),
+           ("Amani", "Tanzania", -11.26054, 37.51363, "P. cynocephalus",
+            "haplogroup B; Zinner et al. 2015 call this site Amani, south of Tunduru (not Amani in the Usambara Mountains)"),
+           ("Furrus", "Eritrea", 15.01148, 38.97115, "P. hamadryas", "haplogroup G"),
+           ("Niokolo Koba NP", "Senegal", 12.88333, -12.76667, "P. papio", "haplogroup E"),
+           ("Kasanka NP", "Zambia", -12.59059, 30.25202, "P. kindae", "haplogroup C"),
+           ("DeHoop NR", "South Africa", -34.45621, 20.40658, "P. ursinus",
+            "Table 1 says haplogroup B; De Hoop is in the southern (A) range"),
+           ("Blyde River", "South Africa", -24.68000, 30.79000, "P. ursinus",
+            "Table 1 says haplogroup A; Blyde River is in the northern (B) range")]
+    for name, ctry, lat, lon, taxon, note in z13:
+        prec = "point" if len(str(lat).split(".")[-1]) >= 4 else "approx"
+        add("zinner-2013-mitogenomes", "", name, ctry, lat, lon, prec,
+            "Table 1", taxon, "1", note)
     # Rogers et al. 1996: Mikumi study groups at 7 deg 15' S, 37 deg 10' E
     add("rogers-1996-mikumi", "", "Mikumi National Park, central study groups",
         "Tanzania", -(7 + 15 / 60), 37 + 10 / 60, "minute", "text (Methods)",

@@ -65,8 +65,10 @@ savannah corridors in arid phases, with repeated isolation and
 reconnection {zinner-2009-phylogeography} {zinner-2011-voyagers}
 {kopp-2023-review}. Jolly proposes that the leading edge of this
 expansion evolved male philopatry (section 7) {jolly-2020-philopatry}.
-In southern Africa, Kalahari aridification is proposed to have split the
-two chacma mtDNA lineages {sithaldeen-2009-chacma}
+In southern Africa, climate-driven aridification is proposed to have
+split the two chacma mtDNA lineages, with Kalahari expansion deepening the
+separation {sithaldeen-2009-chacma}; the later study puts Kalahari
+expansion during intense aridification at the root of the split
 {sithaldeen-2015-aridification}.
 
 Summaries: gilbert-2018-fossils, sorensen-2023-coancestry,
@@ -178,10 +180,12 @@ reaches anubis in the Aberdares, >200 km north {rogers-2019-genomes}.
 and Jolly link to climate and male movement {phillips-conroy-1986-awash}.
 Hamadryas have smaller testes and mature earlier than anubis
 {jolly-2003-testis}. A one-locus Alu study suggested gene flow from
-hamadryas into anubis {szmulewicz-1999-awash-alu}; a 494-locus Alu panel
-found ~25–30% olive admixture in two Awash hamadryas
-{walker-2017-alu-species}. RAD data on 212 animals give ancestry
-estimates for the zone {bergey-2016-dopamine}. The classic descriptions
+hamadryas into anubis {szmulewicz-1999-awash-alu}; Walker et al. report that
+the consortium's 494-locus Alu panel found ~25–30% olive admixture in two
+Awash hamadryas {walker-2017-alu-species}. RAD data exist for 212 Awash animals, but the
+paper used ADMIXTURE only to pick 114 unadmixed anubis and 23 unadmixed
+hamadryas, without reporting ancestry across the zone
+{bergey-2016-dopamine}. The classic descriptions
 by Nagel (1973) and Phillips-Conroy et al. (1991) are not yet summarised.
 
 **Kafue.** Kinda male × chacma female matings dominate: Kinda Y is found
@@ -236,7 +240,8 @@ societies with male philopatry and female dispersal
 between Saudi populations {hammond-2006-dispersal} and within one
 Ethiopian population {stadele-2015-hamadryas-dispersal}, and in Guinea
 {kopp-2014-social-mtdna} {kopp-2015-guinea-dispersal}. Hamadryas
-leader–follower males and females in the same unit are often maternal kin
+leader–follower males and females in the same unit are maternal kin
+more often than chance predicts
 {stadele-2016-hamadryas-kin}. Human disturbance can change dispersal
 patterns {ferreira-da-silva-2018-guinea} and connectivity
 {pizzigalli-2026-guinea-landscape}; at Amboseli, a provisioned group had

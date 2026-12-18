@@ -636,6 +636,16 @@ ferreira-da-silva-2018-guinea		Cantanhez Woodlands National Park	Guinea-Bissau	1
 ferreira-da-silva-2018-guinea		Cufada Lagoons Natural Park	Guinea-Bissau	11.690603	-15.044428	approx	text (Methods)	P. papio		midpoint of study-area limits N 11.753801,-15.185281 / S 11.627405,-14.903575
 ferreira-da-silva-2018-guinea		Boé Natural Park	Guinea-Bissau	12.016327	-13.934427	approx	text (Methods)	P. papio		midpoint of study-area limits N 12.206995,-14.005278 / S 11.825659,-13.863576
 ferreira-da-silva-2018-guinea		Niokolo-Koba National Park (study area)	Senegal	12.986828	-13.268679	approx	text (Methods)	P. papio		midpoint of study-area limits N 13.32949,-13.442568 / S 12.644166,-13.09479
+zinner-2013-mitogenomes		Managasha NP	Ethiopia	8.96838	38.57125	point	Table 1	P. anubis	1	haplogroup G
+zinner-2013-mitogenomes		Komoe NP	Côte d'Ivoire	8.8	-3.79	approx	Table 1	P. anubis	1	haplogroup D
+zinner-2013-mitogenomes		Gashaka-Gumti NP	Nigeria	7.31667	11.58333	point	Table 1	P. anubis	1	haplogroup F
+zinner-2013-mitogenomes		Mikumi NP	Tanzania	-7.34651	37.16463	point	Table 1	P. cynocephalus	1	haplogroup G
+zinner-2013-mitogenomes		Amani	Tanzania	-11.26054	37.51363	point	Table 1	P. cynocephalus	1	haplogroup B; Zinner et al. 2015 call this site Amani, south of Tunduru (not Amani in the Usambara Mountains)
+zinner-2013-mitogenomes		Furrus	Eritrea	15.01148	38.97115	point	Table 1	P. hamadryas	1	haplogroup G
+zinner-2013-mitogenomes		Niokolo Koba NP	Senegal	12.88333	-12.76667	point	Table 1	P. papio	1	haplogroup E
+zinner-2013-mitogenomes		Kasanka NP	Zambia	-12.59059	30.25202	point	Table 1	P. kindae	1	haplogroup C
+zinner-2013-mitogenomes		DeHoop NR	South Africa	-34.45621	20.40658	point	Table 1	P. ursinus	1	Table 1 says haplogroup B; De Hoop is in the southern (A) range
+zinner-2013-mitogenomes		Blyde River	South Africa	-24.68	30.79	approx	Table 1	P. ursinus	1	Table 1 says haplogroup A; Blyde River is in the northern (B) range
 rogers-1996-mikumi		Mikumi National Park, central study groups	Tanzania	-7.25	37.166667	minute	text (Methods)	P. cynocephalus	27	four social groups
 bergey-2016-dopamine		Awash National Park (trapping area)	Ethiopia	8.86	40.06	approx	text (Methods)	P. anubis x P. hamadryas		single coordinate for the study area; animals trapped 1984-1998
 ferreira-da-silva-2026-mozambique		Gorongosa National Park (GNP)	Mozambique	-18.732372	34.275439	approx	text (Methods)	P. ursinus griseipes	198	reference point for a 3,770 km2 park; sample GPS points not given

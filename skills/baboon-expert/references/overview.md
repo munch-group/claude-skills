@@ -64,8 +64,11 @@ context: Papio and Theropithecus split 3.99 Ma by mtDNA
 savannah corridors in arid phases, with repeated isolation and
 reconnection ([Zinner et al., 2009b](https://doi.org/10.1186/1471-2148-9-83); [Zinner et al., 2011](https://doi.org/10.1007/978-1-4419-7403-7_7); [Kopp et al., 2023](https://doi.org/10.3390/genes14030614)). Jolly proposes that the leading edge of this
 expansion evolved male philopatry (section 7) ([Jolly, 2020](https://doi.org/10.1016/j.jhevol.2020.102819)).
-In southern Africa, Kalahari aridification is proposed to have split the
-two chacma mtDNA lineages ([Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038); [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207)).
+In southern Africa, climate-driven aridification is proposed to have
+split the two chacma mtDNA lineages, with Kalahari expansion deepening the
+separation ([Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038)); the later study puts Kalahari
+expansion during intense aridification at the root of the split
+([Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207)).
 
 Summaries: gilbert-2018-fossils, sorensen-2023-coancestry,
 elton-2020-biogeography, zinner-2009-phylogeography,
@@ -173,10 +176,12 @@ reaches anubis in the Aberdares, >200 km north ([Rogers et al., 2019](https://do
 and Jolly link to climate and male movement ([Phillips-Conroy and Jolly, 1986](https://doi.org/10.1002/ajpa.1330710309)).
 Hamadryas have smaller testes and mature earlier than anubis
 ([Jolly and Phillips-Conroy, 2003](https://doi.org/10.1023/A:1021402730111)). A one-locus Alu study suggested gene flow from
-hamadryas into anubis ([Szmulewicz et al., 1999](https://doi.org/10.1002/(SICI)1096-8644(199905)109:1%3C1::AID-AJPA1%3E3.0.CO;2-X)); a 494-locus Alu panel
-found ~25–30% olive admixture in two Awash hamadryas
-([Walker et al., 2017](https://doi.org/10.1093/gbe/evx130)). RAD data on 212 animals give ancestry
-estimates for the zone ([Bergey et al., 2016](https://doi.org/10.1073/pnas.1525530113)). The classic descriptions
+hamadryas into anubis ([Szmulewicz et al., 1999](https://doi.org/10.1002/(SICI)1096-8644(199905)109:1%3C1::AID-AJPA1%3E3.0.CO;2-X)); Walker et al. report that
+the consortium's 494-locus Alu panel found ~25–30% olive admixture in two
+Awash hamadryas ([Walker et al., 2017](https://doi.org/10.1093/gbe/evx130)). RAD data exist for 212 Awash animals, but the
+paper used ADMIXTURE only to pick 114 unadmixed anubis and 23 unadmixed
+hamadryas, without reporting ancestry across the zone
+([Bergey et al., 2016](https://doi.org/10.1073/pnas.1525530113)). The classic descriptions
 by Nagel (1973) and Phillips-Conroy et al. (1991) are not yet summarised.
 
 **Kafue.** Kinda male × chacma female matings dominate: Kinda Y is found
@@ -228,7 +233,8 @@ societies with male philopatry and female dispersal
 between Saudi populations ([Hammond et al., 2006](https://doi.org/10.1098/rspb.2005.3257)) and within one
 Ethiopian population ([Städele et al., 2015](https://doi.org/10.1016/j.jhevol.2014.10.019)), and in Guinea
 ([Kopp et al., 2014b](https://doi.org/10.1007/s10764-013-9725-5); [Kopp et al., 2015](https://doi.org/10.1002/ajp.22415)). Hamadryas
-leader–follower males and females in the same unit are often maternal kin
+leader–follower males and females in the same unit are maternal kin
+more often than chance predicts
 ([Städele et al., 2016](https://doi.org/10.1002/ajp.22537)). Human disturbance can change dispersal
 patterns ([Ferreira da Silva et al., 2018](https://doi.org/10.1371/journal.pone.0194189)) and connectivity
 ([Pizzigalli et al., 2026](https://doi.org/10.1038/s41437-026-00880-3)); at Amboseli, a provisioned group had

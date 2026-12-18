@@ -6,7 +6,7 @@
 - **Population / site:** Amboseli basin, southern Kenya (Amboseli Baboon Research Project, studied since 1971). Five study groups in the south-west of the basin (Alto's and Hook's groups and their fission products). Lodge Group and its fission products, about 20 km east, were excluded. The probable source of anubis is Mt. Kilimanjaro's foothills, entering via the Olmolog river basin.
 - **Sites:** `KE-amboseli`
 - **Data:**
-  - Phenotype scores in July 2000 for all 180 residents over 1 year old (102 adults, 78 juveniles): seven traits (coat colour, body shape, hair length, head shape, tail length and thickness, tail bend, muzzle skin), each scored 0 (yellow) to 2 (anubis) by four observers and averaged.
+  - Phenotype scores in July 2000 for all 180 residents over 1 year old (102 adults, 78 juveniles): seven traits (coat colour, body shape, hair length, head shape, tail length and thickness, tail bend, muzzle skin), each scored 0 (yellow) to 2 (anubis) by four observers and averaged (five traits in juveniles).
   - Retrospective scores (yellow, hybrid, anubis) for 377 former residents from photos, field notes and observer recall: 146 natal adults and subadults, 128 natal juveniles, 103 immigrant males.
   - Ages at immigration from long-term demographic records, 1971–2000.
 - **Methods:** Phenotypic hybrid index (no genetic data); counts by decade; G test of age at immigration by phenotype.
@@ -15,7 +15,7 @@
   2. Over the whole study, 5 anubis males and 11 males with hybrid phenotypes immigrated into study groups. Anubis males arrived about once every 3.5 years from 1982 (1982, 1984, 1987, 1992, 1996).
   3. Hybrids are increasing: hybrid or ambiguous immigrants rose from 0 in the 1970s to 3% in the 1980s and nearly 25% in the 1990s; hybrid births rose likewise. So anubis and hybrid males reproduce successfully in yellow groups. A few hybrid-looking animals predate any recorded anubis immigration (a female born about 1969 and her son born 1975), suggesting older introgression.
   4. Geography: hybrids occur only in the south-western groups (five study groups and four non-study groups). The six eastern groups had none. Alto's Group, which ranged farthest west and moved 5 km west and 5 km south in 1987, received anubis first and had about 10% anubis and hybrid members by 1990. Hook's Group got its first anubis immigrant in 1992, a year after moving 6 km west.
-  5. Anubis and hybrid males immigrate younger: 35.7% (5 of 14) immigrated as juveniles or subadults vs 2.6% (3 of 117) of yellow males (Gadj = 9.59, P < 0.005). No sign that they were evicted or socially excluded.
+  5. Anubis and hybrid males immigrate younger: 5 of 19 immigrated as juveniles or subadults (14 as adults) vs 3 of 117 yellow males (Table IV). The paper's percentages, 35.7% vs 2.6%, are computed inconsistently: 35.7% is 5/14 (5/19 would be 26%), while 2.6% is 3/117 (Gadj = 9.59, P < 0.005). No sign that they were evicted or socially excluded.
   6. Outlook: the hybrid zone is changing; anubis immigration may rise with cultivation on Kilimanjaro, or stop if the Kilimanjaro anubis population is lost.
 - **Caveats / notes:**
   - Hybrid status is phenotypic only and does not give genealogy; retrospective scores rely on photos and memory, and 28 dead juveniles and 3 immigrants could not be scored.

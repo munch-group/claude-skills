@@ -11,7 +11,7 @@
   1. A sex-averaged map covering all 20 baboon autosomes: 293 loci in unique order (286 at ≥ 1000:1, 7 at ≥ 100:1), mean spacing 7.2 cM, 11 gaps > 20 cM (largest 28.8 cM); 38 more loci placed to intervals. Sum of ordered intervals 1,975 cM; about 2,375 cM with telomeric ends added.
   2. First linkage map for any non-human primate.
   3. Synteny matches chromosome painting: no unexpected interchromosomal moves. Human chromosome 2 corresponds to two baboon chromosomes (PHA12 = 2q, PHA13 = 2p); baboon PHA3 = HSA7 + 21, PHA7 = HSA14 + 15, PHA10 = HSA20 + 22.
-  4. Locus order is conserved for 7 human autosomes (2 [as 2p and 2q], 5, 15, 16, 19, 21 and 22, per Table 2); the others differ by one inversion or translocation, or by multiple complex rearrangements (most complex: HSA11/PHA14 and HSA9/PHA15).
+  4. Locus order is conserved for 7 human autosomes (2 [as 2p and 2q], 5, 15, 16, 19, 21 and 22, per Table 2); the others differ by one inversion or translocation, or by multiple complex rearrangements (the paper highlights previously unappreciated complex rearrangements involving HSA11/PHA14 and HSA9/PHA15).
   5. Homologous intervals are 28% longer in humans than in baboons (2,489 vs 1,944 cM), suggesting a higher recombination rate in humans, as human maps are also longer than those of mice, cattle, sheep and pigs.
   6. Most of these markers work in macaques (19 of 21 polymorphic in pigtail macaques); rhesus and baboon karyotypes are essentially identical, differing only in nomenclature.
 - **Caveats / notes:**

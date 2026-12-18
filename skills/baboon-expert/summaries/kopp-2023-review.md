@@ -15,7 +15,7 @@
      Nuclear data, by contrast, recover clusters that match species.
   2. Topologies:
      - Y chromosome: Kinda first to diverge in the south; hamadryas first in the north.
-     - Alu insertions and whole genomes: (chacma, Kinda) to the exclusion of yellow; (Guinea, olive) to the exclusion of hamadryas.
+     - Alu insertions and whole genomes: (chacma, Kinda) to the exclusion of yellow; (Guinea, olive) to the exclusion of hamadryas. Alu studies also found Papio–Theropithecus introgression.
      - The earlier nuclear tree of Boissinot et al. differs (chacma first; Guinea first in the north).
      - Difficulties come from a fast radiation plus sex-biased gene flow.
   3. Southern clades:

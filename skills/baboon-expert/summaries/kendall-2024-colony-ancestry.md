@@ -20,13 +20,13 @@
      - 101 animals have species labels that disagree with their genomic ancestry.
      - 50 "olive" animals have <90% olive ancestry.
      - Some "crosses" are >99% one species, and one "olive" (1X4384) is purebred yellow, matching robinson-2019-colony.
-     - Only 26 founders are unadmixed (unsupervised ADMIXTURE). Some yellow founders carry olive segments, consistent with wild hybridisation (vilgalys-2022-selection).
+     - Only 26 founders are unadmixed (unsupervised ADMIXTURE). Local ancestry suggests some yellow founders may carry olive segments, possibly from wild hybridisation (vilgalys-2022-selection); the authors cannot exclude local-ancestry errors.
   3. Agreement between methods:
      - ADMIXTURE vs RFMix global ancestry: R² 0.92 (Beagle) and 0.89 (SHAPEIT5). RFMix gives systematically higher olive ancestry, especially at low olive ancestry.
      - The choice of ancestry software matters more than the phasing pipeline (between-pipeline R² 0.998 and 0.990).
   4. Phasing:
      - SHAPEIT5/IMPUTE5 recovers more markers (+18.9% vs +17.3%) and makes fewer phase-switch errors because it uses the pedigree.
-     - Tractor correction reduces local-ancestry switches by 35% (Beagle) and 23% (SHAPEIT5).
+     - Two rounds of RFMix with Tractor unkinking reduce local-ancestry switches by 35% (Beagle) and 23% (SHAPEIT5) relative to the first RFMix output.
      - In the trio, 3.55% of markers show Mendelian-inconsistent local ancestry.
   5. Olive vs yellow among the 9+9 purebred founders: weighted FST = 0.397, with 27,940 fixed differences. A panel of 1,747 AIMs reproduces genome-wide ancestry (R² 0.955 in the colony; 0.997 in wild olive and yellow).
   6. Released resources: phased and imputed VCFs, genetic maps (PLINK and SHAPEIT5 formats, Panubis1.0), the fixed-marker list and the AIM panel (Zenodo).

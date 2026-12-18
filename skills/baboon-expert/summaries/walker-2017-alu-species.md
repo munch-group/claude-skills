@@ -1,13 +1,13 @@
 # Walker et al. 2017: a panel of 48 species-indicative Alu insertions for Papio (Alu-48)
 
-- **Citation:** [Walker et al., 2017](https://doi.org/10.1093/gbe/evx130). Papio baboon species indicative Alu elements. *Genome Biology and Evolution* 9.
+- **Citation:** [Walker et al., 2017](https://doi.org/10.1093/gbe/evx130). Papio baboon species indicative Alu elements. *Genome Biology and Evolution* 9: 1788–1796.
 - **DOI:** 10.1093/gbe/evx130
 - **Species:** All six Papio species, plus a T. gelada outgroup.
 - **Population / site:** The 79-animal Baboon Genome Analysis Consortium Alu panel:
-  - 15 olive, 2 hamadryas (Awash males), 2 Guinea, 3 chacma, 15 Kinda (Chunga, Zambia), 30 yellow (Mikumi).
+  - 15 olive, 2 hamadryas (Awash males), 2 Guinea, 3 chacma, 15 Kinda (wild-caught, Zambia; Chunga per steely-2017-alu-structure, not stated in this paper's main text), 30 yellow (Mikumi).
   - 12 SFBR/SNPRC "yellow" colony animals (SFBR-Y).
 - **Sites:** `ET-awash`, `TZ-mikumi`, `US-snprc`, `ZM-kafue`
-- **Data:** 48 Alu insertions chosen from ~494 Papio-specific insertion polymorphisms (rogers-2019-genomes), PCR-genotyped. Each insertion is ascertained in one species and present at high frequency (often fixed) only in that species.
+- **Data:** 48 Alu insertions chosen from ~494 Papio-specific insertion polymorphisms (rogers-2019-genomes), PCR-genotyped. Each insertion is ascertained in one species and present at high frequency (often fixed) only in that species, except several olive-ascertained loci that are also frequent in hamadryas or Guinea (Table 1).
   - Olive: 11 loci, including the LPL Alu previously used in the Awash anubis–hamadryas hybrid zone.
   - Hamadryas: 7, fixed in the two hamadryas and absent from 77 other genomes.
   - Guinea: 7, likewise fixed and exclusive.

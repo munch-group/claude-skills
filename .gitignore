@@ -28,3 +28,4 @@ __pycache__/
 
 # Routing-test results (scripts/run-boundary-evals.py)
 evals/results/
+vervet-pdfs/

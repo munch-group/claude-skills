@@ -1,0 +1,57 @@
+pmid	section	status	slug	note
+26377836	B	core	warren-2015-genome	Reference genome of C. sabaeus and population sequencing across species
+26092298	B	core	huang-2015-721genomes	721 VRC pedigree genomes: sequencing strategy and variation
+29083404	B	core	svardal-2017-hybridization	Ancient hybridisation and adaptation to viruses across African vervets
+28199709	B	core	pfeifer-2017-demography	Demographic and adaptive history of the African green monkey
+29068052	B	core	pfeifer-2017-mutation	Pedigree-based germline mutation rate
+32211856	B	core	pfeifer-2020-geneticmap	Fine-scale genetic (recombination) map
+17629771	B	core	jasinska-2007-linkage	First vervet genetic linkage map (microsatellites)
+22556363	B	core	jasinska-2012-vrc	Vervet Research Colony as a system for large-scale genetics
+29083405	B	maybe	jasinska-2017-expression	Genetic variation and gene expression across tissues (VGP resource)
+24174437	B	maybe	jasinska-2013-systems	Review: systems biology and genomic resources of the vervet
+32159217	B	core	vanderValk-2020-dryas	Dryas monkey genome and the evolutionary history of vervets
+39596559	B	core	seshadri-2024-bale	Bale monkey genomes: history and introgression
+40631645	B	core	colmonero-2025-islands	Island colonisation genomics: Bijagós Archipelago, Guinea-Bissau (green monkeys and two Cercopithecus)
+36100027	B	maybe	gagnon-2022-ucp1	Selection at UCP1 and adaptation to solar irradiance in savanna monkeys
+29888138	B	maybe	coetzer-2018-adaptive	Adaptive variation at three loci in South African vervets
+23307319	C	core	haus-2013-mtdna	Range-wide mtDNA diversity and distribution of Chlorocebus
+24098065	C	core	haus-2013-ychrom	Y-chromosome vs mtDNA discordance in African green monkeys
+17616975	C	core	wertheim-2007-mitogenomes	AGM mitogenomes and the age of SIVagm
+26265297	C	core	turner-2016-southafrica	Localised mtDNA divergence of vervets in South Africa
+29986642	C	core	mekonnen-2018-bale	Bale monkey population genetic structure and history
+22311711	C	maybe	mekonnen-2012-bale	Bale monkey forest-fragment populations: hybridisation with grivets
+25185937	C	maybe	wang-2016-malbrouck	Complete mitogenome of the malbrouck monkey
+17266768	C	core	xing-2007-alu	Mobile-element phylogeny of guenons (Cercopithecini)
+14871564	C	core	tosi-2004-sexchrom	Sex-chromosome phylogenetics of guenons; terrestriality
+12742755	C	maybe	tosi-2003-ychrom	Cercopithecine Y-chromosome data and morphological hypotheses
+31918521	D	core	vanderkuyl-1996-stkitts	St Kitts green monkeys originate from West Africa (faecal DNA)
+38674438	D	core	almeida-2024-caboverde	Geographic origins of the Cabo Verde green monkey
+33963936	D	core	williams-2021-florida	Introduced vervets in the southeastern United States: taxonomy and origins
+4624017	D	maybe	poirier-1972-stkitts	St Kitts green monkey ecology and population dynamics
+4216632	D	maybe	mcguire-1974-stkitts	The St Kitts vervet (monograph-style overview)
+31968894	D	maybe	horrocks-1988-barbados	Effects of trapping on the Barbados vervet population
+8613977	D	maybe	lekutis-1995-mhc	Limited MHC heterogeneity in Barbados AGMs
+29577231	E	core	turner-2018-morphology	Ecogeographic and anthropogenic variation in body mass across Chlorocebus
+26801341	E	maybe	turner-2016-stkitts-size	Captive vs wild adult body size, St Kitts
+7750866	E	maybe	turner-1994-weights	Adult body weights at four Kenyan sites
+9185950	E	maybe	turner-1997-growth	Growth and sexual dimorphism at four Kenyan sites
+23606216	E	maybe	cramer-2013-scrotal	Scrotal colour variation across vervet populations
+42802665	E	maybe	cardini-2026-skull	Regional skull sexual dimorphism incl. vervets
+18123234	E	maybe	colyer-1948-teeth	Dental variation in St Kitts green monkeys
+15430321	E	maybe	ashton-1950-skull	Geographic isolation and the skull of the St Kitts green monkey
+10384046	F	maybe	finelli-1999-painting	Chromosome painting: human vs AGM karyotype
+15545727	F	maybe	stanyon-2005-painting	Reciprocal painting: Cercopithecini bifurcation
+7258346	F	maybe	turner-1981-proteins	Blood protein variation, Ethiopian vervets
+6869512	F	maybe	dracopoli-1983-proteins	Serum protein variability, Kenyan vervets
+11948640	F	maybe	newman-2002-paternity	Human microsatellites for paternity in the VRC
+3505885	F	maybe	melnick-1987-review	Genetic consequences of social organisation: macaques, baboons, vervets
+30272235	G	core	minkner-2018-skew	Male reproductive skew via STRs in wild vervets
+35942562	G	core	lallier-2022-dispersal	Male dispersal decisions in wild vervets
+37270697	G	core	henzi-2025-lifehistory	Life-history parameters, high-latitude arid population
+19402037	G	maybe	whitten-2009-lifehistory	Endocrine mechanisms of growth and maturation trade-offs
+41147329	G	maybe	carvalho-2025-gorongosa	Primates of Gorongosa NP (incl. vervets)
+42290469	H	maybe	smail-2026-ledigeraru	Pleistocene cercopithecids from Ledi-Geraru, Afar (check for Chlorocebus)
+35033736	H	maybe	arenson-2022-guenon	New fossil guenon from the Early Pleistocene Ngaloba Beds
+17658583	H	maybe	frost-2007-asbole	Middle Pleistocene Cercopithecidae from Asbole, Afar
+33931848	C	maybe	gilbert-2021-dryas	Dryas monkey morphology: taxonomy and relationship to Chlorocebus
+10603263	C	maybe	page-1999-globin	Old World monkey phylogeny from gamma-globin sequences

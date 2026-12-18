@@ -1,0 +1,11 @@
+paper	code	name	action	note
+haus-2013-mtdna	Gashaka Gumpi NP	Gashaka Gumpi NP	exclude_coords	Table SI gives 11.19677, 31.73891, a point in South Sudan; the values are those of Shiwa N'gandu (Zambia) without the minus sign. Gashaka Gumti NP is in eastern Nigeria.
+haus-2013-ychrom	Gashaka Gumti NP	Gashaka Gumti NP	exclude_coords	Table I repeats the Gashaka error of haus-2013-mtdna (point in South Sudan).
+haus-2013-mtdna	Niokolo Koba NP	Niokolo Koba NP	exclude_coords	Longitude printed without the minus sign (point falls in Niger/Nigeria); almeida-2024-caboverde gives it negative.
+haus-2013-ychrom	Niokolo Koba NP	Niokolo Koba NP	exclude_coords	Longitude printed without the minus sign, as in haus-2013-mtdna.
+haus-2013-mtdna	Comoe Leraba NP@9.77530	Comoe Leraba NP	exclude_coords	Longitude printed without the minus sign (point falls in Nigeria); almeida-2024-caboverde gives -4.60271.
+seshadri-2024-bale	Kimana	Kimana	exclude_coords	Latitude printed without the minus sign (Kimana is ~2.8 S; turner-2018-morphology gives -2.8000).
+seshadri-2024-bale	Naivasha	Naivasha	exclude_coords	Latitude printed without the minus sign (Naivasha is ~0.7 S; turner-2018-morphology gives -0.7172).
+mekonnen-2018-bale	AM	Arba Minch	exclude_coords	Additional file 2 swaps the coordinates of Arba Minch and Sof Omar (cf. haus-2013-mtdna).
+mekonnen-2018-bale	SO	Sof Omar	exclude_coords	Additional file 2 swaps the coordinates of Arba Minch and Sof Omar (cf. haus-2013-mtdna).
+turner-2018-morphology	Kwela Lodge	Kwela Lodge	exclude_coords	Longitude 31.36 lies about 10 km offshore; seshadri-2024-bale gives 30.36058 for the same lodge.

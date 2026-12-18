@@ -1,0 +1,257 @@
+{
+ "Samara Private Game Reserve|South Africa": {
+  "qid": "Q111860128",
+  "label": "Samara Private Game Reserve",
+  "description": "hotel in South Africa",
+  "lat": -32.35382,
+  "lon": 24.8612
+ },
+ "Wake Forest School of Medicine|United States": {
+  "qid": "Q7960933",
+  "label": "Wake Forest School of Medicine",
+  "description": "medical school of Wake Forest University in North Carolina, United States",
+  "lat": 36.0902,
+  "lon": -80.2686
+ },
+ "Saint Kitts|Saint Kitts and Nevis": {
+  "qid": "Q204989",
+  "label": "Saint Kitts",
+  "description": "island in Saint Kitts and Nevis",
+  "lat": 17.31972,
+  "lon": -62.74722
+ },
+ "Nevis|Saint Kitts and Nevis": {
+  "qid": "Q207794",
+  "label": "Nevis",
+  "description": "island and state in the Caribbean Sea",
+  "lat": 17.15,
+  "lon": -62.58333
+ },
+ "Barbados|Barbados": {
+  "qid": "Q244",
+  "label": "Barbados",
+  "description": "island nation in the Caribbean",
+  "lat": 13.17,
+  "lon": -59.5525
+ },
+ "Dania Beach|United States": {
+  "qid": "Q986191",
+  "label": "Dania Beach",
+  "description": "city in Broward County, Florida, United States",
+  "lat": 26.055,
+  "lon": -80.15306
+ },
+ "Paul-Ehrlich-Institut|Germany": {
+  "qid": "Q28738549",
+  "label": "Paul-Ehrlich-Institut",
+  "description": "library in Germany",
+  "lat": 50.00627,
+  "lon": 8.64854
+ },
+ "Orango Island|Guinea-Bissau": {
+  "qid": "Q7099832",
+  "label": "Orango Islands National Park",
+  "description": "protected area in Guinea-Bissau",
+  "lat": 11.12,
+  "lon": -16.05
+ },
+ "Ganogo|Guinea-Bissau": null,
+ "Canhabaque|Guinea-Bissau": {
+  "qid": "Q1033251",
+  "label": "Roxa",
+  "description": "island of the Bissagos Islands, Guinea-Bissau",
+  "lat": 11.24441,
+  "lon": -15.72349
+ },
+ "Caravela|Guinea-Bissau": {
+  "qid": "Q767357",
+  "label": "Caravela",
+  "description": "island of the Bissagos Islands, Guinea-Bissau",
+  "lat": 11.56667,
+  "lon": -16.26667
+ },
+ "Bissau|Guinea-Bissau": {
+  "qid": "Q3739",
+  "label": "Bissau",
+  "description": "capital city of Guinea-Bissau",
+  "lat": 11.86,
+  "lon": -15.58333
+ },
+ "Gorongosa National Park|Mozambique": {
+  "qid": "Q113952",
+  "label": "Gorongosa National Park",
+  "description": "national park in Mozambique",
+  "lat": -18.766,
+  "lon": 34.5
+ },
+ "Amboseli National Park|Kenya": {
+  "qid": "Q458423",
+  "label": "Amboseli National Park",
+  "description": "Game reserve park in Kajiado South Constituency, Kenya",
+  "lat": -2.65,
+  "lon": 37.25
+ },
+ "Laikipia County|Kenya": {
+  "qid": "Q1800699",
+  "label": "Laikipia County",
+  "description": "county in Kenya",
+  "lat": 0.08333,
+  "lon": 36.66667
+ },
+ "Bale Mountains National Park|Ethiopia": {
+  "qid": "Q804881",
+  "label": "Bale Mountains National Park",
+  "description": "national park in Ethiopia",
+  "lat": 6.66667,
+  "lon": 39.6667
+ },
+ "Sof Omar Caves|Ethiopia": {
+  "qid": "Q3444339",
+  "label": "Sof Omar Caves",
+  "description": "cave in Ethiopia",
+  "lat": 6.9,
+  "lon": 40.85
+ },
+ "Shai Hills Resource Reserve|Ghana": {
+  "qid": "Q1440461",
+  "label": "Shai Hills Resource Reserve",
+  "description": "protected area in Ghana",
+  "lat": 5.90941,
+  "lon": 0.06535
+ },
+ "Polokwane|South Africa": {
+  "qid": "Q131662",
+  "label": "Polokwane",
+  "description": "South African city",
+  "lat": -23.9,
+  "lon": 29.45
+ },
+ "Kimberley|South Africa": {
+  "qid": "Q125905",
+  "label": "Kimberley",
+  "description": "city in the Northern Cape, South Africa",
+  "lat": -28.73833,
+  "lon": 24.76389
+ },
+ "Blyde River Canyon|South Africa": {
+  "qid": "Q886892",
+  "label": "Blyde River Canyon",
+  "description": "South Africa",
+  "lat": -24.56389,
+  "lon": 30.8075
+ },
+ "Parys|South Africa": {
+  "qid": "Q2835080",
+  "label": "Parys",
+  "description": "town in Free State, South Africa",
+  "lat": -26.9,
+  "lon": 27.45
+ },
+ "Sandveld Nature Reserve|South Africa": {
+  "qid": "Q7417018",
+  "label": "Sandveld Nature Reserve",
+  "description": "nature reserve in the Free State, South Africa",
+  "lat": -27.7333,
+  "lon": 25.6333
+ },
+ "Soetdoring Nature Reserve|South Africa": {
+  "qid": "Q7553547",
+  "label": "Soetdoring Nature Reserve",
+  "description": "nature reserve in Free State, South Africa",
+  "lat": -28.81111,
+  "lon": 26.10833
+ },
+ "Gariep Dam|South Africa": {
+  "qid": "Q1494266",
+  "label": "Gariep Dam",
+  "description": "dam on the Orange River in South Africa",
+  "lat": -30.62278,
+  "lon": 25.50639
+ },
+ "Oribi Gorge Nature Reserve|South Africa": {
+  "qid": "Q1380385",
+  "label": "Oribi Gorge Nature Reserve",
+  "description": "protected area in KwaZulu-Natal, South Africa",
+  "lat": -30.7197,
+  "lon": 30.27
+ },
+ "St Lucia, KwaZulu-Natal|South Africa": {
+  "qid": "Q7594032",
+  "label": "St Lucia",
+  "description": "place in KwaZulu-Natal, South Africa",
+  "lat": -28.3833,
+  "lon": 32.4167
+ },
+ "Blythedale|South Africa": null,
+ "Shamwari Game Reserve|South Africa": {
+  "qid": "Q7487809",
+  "label": "Shamwari Private Game Reserve",
+  "description": "South African game reserve",
+  "lat": -33.435,
+  "lon": 26.076
+ },
+ "Baviaanskloof Mega Reserve|South Africa": {
+  "qid": "Q2562112",
+  "label": "Baviaanskloof Mega Reserve",
+  "description": "Protected area in the Eastern Cape Province, South Africa.",
+  "lat": -33.5,
+  "lon": 24.1333
+ },
+ "Nelson Mandela University|South Africa": {
+  "qid": "Q1331614",
+  "label": "Nelson Mandela University",
+  "description": "university in Port Elizabeth, South Africa",
+  "lat": -34.00842,
+  "lon": 25.67778
+ },
+ "Tsolwana Nature Reserve|South Africa": {
+  "qid": "Q7849845",
+  "label": "Tsolwana Nature Reserve",
+  "description": "nature reserve on the edge of the Winterberg Mountain range in Eastern Cape Province, South Africa",
+  "lat": -32.1706,
+  "lon": 26.5003
+ },
+ "Londolozi|South Africa": {
+  "qid": "Q31943455",
+  "label": "Londolozi Airport",
+  "description": "",
+  "lat": -24.74839,
+  "lon": 31.47403
+ },
+ "Niokolo-Koba National Park|Senegal": {
+  "qid": "Q679891",
+  "label": "Niokolo-Koba National Park",
+  "description": "national park of Senegal and UNESCO World Heritage Site",
+  "lat": 13.07417,
+  "lon": -12.72222
+ },
+ "Comoé-Léraba|Burkina Faso": null,
+ "Gashaka Gumti National Park|Nigeria": {
+  "qid": "Q108921089",
+  "label": "Gashaka-Gumti National Park",
+  "description": "National Park",
+  "lat": 7.54242,
+  "lon": 11.61583
+ },
+ "Kimana|Kenya": {
+  "qid": "Q35493527",
+  "label": "Kimana",
+  "description": "river in Kenya",
+  "lat": -2.73333,
+  "lon": 37.51667
+ },
+ "Lake Naivasha|Kenya": {
+  "qid": "Q1365115",
+  "label": "Lake Naivasha",
+  "description": "lake in Kenya",
+  "lat": -0.76853,
+  "lon": 36.35064
+ },
+ "Arba Minch|Ethiopia": {
+  "qid": "Q626861",
+  "label": "Arba Minch",
+  "description": "city in Ethiopia",
+  "lat": 6.03333,
+  "lon": 37.55
+ }
+}

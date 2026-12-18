@@ -1,0 +1,220 @@
+id	kind	name	parent	country	lat	lon	precision	coord_source	aliases	taxa	papers	note
+ZA-samara	area	Samara Private Game Reserve		South Africa	-32.35382	24.8612	area	Wikidata Q111860128 (Samara Private Game Reserve)	Samara		henzi-2025-lifehistory; minkner-2018-skew	Long-term study site of habituated wild vervets (groups RBM, RST, PT), Eastern Cape; semi-arid.
+US-vrc	captive	Vervet Research Colony (Wake Forest)		United States	36.0902	-80.2686	area	Wikidata Q7960933 (Wake Forest School of Medicine)	VRC; Wake Forest; UCLA (sample repository)		huang-2015-721genomes; jasinska-2017-expression; warren-2015-genome	Pedigreed captive colony of St Kitts and Nevis origin (57 founders); not a wild population. Reference genome animal.
+KN-sbrf	captive	St Kitts Biomedical Research Foundation		Saint Kitts and Nevis					SKBRF		turner-2016-stkitts-size	Captive vervets on St Kitts, source of captive animals in Turner et al. 2016b.
+KN-st-kitts	area	St Kitts		Saint Kitts and Nevis	17.31972	-62.74722	area	Wikidata Q204989 (Saint Kitts)	St. Kitts; Saint Kitts		almeida-2024-caboverde; huang-2015-721genomes; jasinska-2017-expression; svardal-2017-hybridization; turner-2016-stkitts-size; turner-2018-morphology; warren-2015-genome	Introduced West African C. sabaeus; feral island population.
+KN-nevis	area	Nevis		Saint Kitts and Nevis	17.15	-62.58333	area	Wikidata Q207794 (Nevis)	Nevis		svardal-2017-hybridization; turner-2018-morphology	Introduced C. sabaeus; likely founded from St Kitts (Svardal et al. 2017).
+BB-barbados	area	Barbados		Barbados	13.17	-59.5525	area	Wikidata Q244 (Barbados)			haus-2013-ychrom; svardal-2017-hybridization	Introduced C. sabaeus; independent founding from St Kitts/Nevis (Svardal et al. 2017).
+US-dania-beach	area	Dania Beach, Florida		United States	26.055	-80.15306	area	Wikidata Q986191 (Dania Beach)			almeida-2024-caboverde	Introduced free-ranging vervet population (Florida).
+DE-pei	captive	Paul Ehrlich Institute, Langen		Germany	50.00627	8.64854	area	Wikidata Q28738549 (Paul-Ehrlich-Institut)	PEI		haus-2013-ychrom	Captive animals (sample source); not a wild population.
+GW-orango	area	Orango Island, Bijagós Archipelago		Guinea-Bissau	11.12	-16.05	area	Wikidata Q7099832 (Orango Islands National Park)			colmonero-2025-islands	Island green monkey population (Colmonero-Costeira et al. 2025).
+GW-ganogo	area	Ganogo Island, Bijagós Archipelago		Guinea-Bissau							colmonero-2025-islands	Island green monkey population (Colmonero-Costeira et al. 2025).
+GW-canhabaque	area	Canhabaque Island, Bijagós Archipelago		Guinea-Bissau	11.24441	-15.72349	area	Wikidata Q1033251 (Roxa)	Roxa		colmonero-2025-islands	Bijagós island; no Chlorocebus reported.
+GW-caravela	area	Caravela Island, Bijagós Archipelago		Guinea-Bissau	11.56667	-16.26667	area	Wikidata Q767357 (Caravela)			colmonero-2025-islands	Bijagós island; no Chlorocebus reported.
+GW-bissau	area	Bissau (bushmeat markets)		Guinea-Bissau	11.86	-15.58333	area	Wikidata Q3739 (Bissau)			colmonero-2025-islands	Market samples; geographic origin of animals uncertain.
+MZ-gorongosa	area	Gorongosa National Park		Mozambique	-18.766	34.5	area	Wikidata Q113952 (Gorongosa National Park)			carvalho-2025-gorongosa	Paleo-Primate Project Gorongosa; vervets and baboons.
+KE-amboseli	area	Amboseli		Kenya	-2.65	37.25	area	Wikidata Q458423 (Amboseli National Park)			henzi-2025-lifehistory	Long-term vervet field site (comparison data only in the summarised papers).
+KE-laikipia	area	Laikipia		Kenya	0.08333	36.66667	area	Wikidata Q1800699 (Laikipia County)			henzi-2025-lifehistory	Vervet field site (comparison data only in the summarised papers).
+ET-bale	area	Bale Mountains National Park		Ethiopia	6.66667	39.6667	area	Wikidata Q804881 (Bale Mountains National Park)	Harenna		haus-2013-mtdna; mekonnen-2018-bale	Bale monkey continuous-forest (CF) range.
+ET-sof-omar	area	Sof Omar		Ethiopia	6.9	40.85	area	Wikidata Q3444339 (Sof Omar Caves)			haus-2013-mtdna; haus-2013-ychrom; mekonnen-2018-bale	Vervet (C. pygerythrus, mtDNA clade C6) east of the Bale Mountains.
+GH-shai-hills	area	Shai Hills Resource Reserve (Accra plains)		Ghana	5.90941	0.06535	area	Wikidata Q1440461 (Shai Hills Resource Reserve)	Accra plains		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	C. tantalus with C. sabaeus mtDNA west of the Volta.
+ZA-polokwane	area	Polokwane, central Limpopo		South Africa	-23.9	29.45	area	Wikidata Q131662 (Polokwane)	N1 (Turner 2016a)		coetzer-2018-adaptive; turner-2016-southafrica	
+ZA-kimberley	area	Kimberley, Northern Cape		South Africa	-28.73833	24.76389	area	Wikidata Q125905 (Kimberley)	NW2 (Turner 2016a)		turner-2016-southafrica	
+ZA-blyde	area	Blyde River, Mpumalanga		South Africa	-24.56389	30.8075	area	Wikidata Q886892 (Blyde River Canyon)	NE2 (Turner 2016a)		turner-2016-southafrica; turner-2018-morphology	
+ZA-parys	area	Parys, northern Free State		South Africa	-26.9	27.45	area	Wikidata Q2835080 (Parys)	C1 (Turner 2016a)		seshadri-2024-bale; turner-2016-southafrica; turner-2018-morphology	
+ZA-bloemhof	area	Bloemhof / Sandveld Nature Reserve		South Africa	-27.7333	25.6333	area	Wikidata Q7417018 (Sandveld Nature Reserve)	C2 (Turner 2016a); C1 (Coetzer 2018)		coetzer-2018-adaptive; turner-2016-southafrica; turner-2018-morphology	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-soetdoring	area	Soetdoring Nature Reserve		South Africa	-28.81111	26.10833	area	Wikidata Q7553547 (Soetdoring Nature Reserve)	C3 (Turner 2016a); C2 (Coetzer 2018)		coetzer-2018-adaptive; turner-2016-southafrica; turner-2018-morphology	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-gariep	area	!Gariep Dam area		South Africa	-30.62278	25.50639	area	Wikidata Q1494266 (Gariep Dam)	C4 (Turner 2016a)		seshadri-2024-bale; turner-2016-southafrica; turner-2018-morphology	
+ZA-oribi	area	Oribi Gorge		South Africa	-30.7197	30.27	area	Wikidata Q1380385 (Oribi Gorge Nature Reserve)	SC1 (Turner 2016a)		turner-2016-southafrica; turner-2018-morphology	
+ZA-st-lucia	area	St Lucia, KwaZulu-Natal		South Africa	-28.3833	32.4167	area	Wikidata Q7594032 (St Lucia)	NC1 (Turner 2016a)		coetzer-2018-adaptive; turner-2016-southafrica; turner-2018-morphology	
+ZA-thorny-park	area	Thorny Park / Blythedale, KwaZulu-Natal		South Africa	-29.28026	31.39534	centroid	centroid of 2 sampled site(s)	NC2 (Turner 2016a)		coetzer-2018-adaptive; seshadri-2024-bale; turner-2016-southafrica; turner-2018-morphology	
+ZA-shamwari	area	Shamwari Game Reserve		South Africa	-33.435	26.076	area	Wikidata Q7487809 (Shamwari Private Game Reserve)	SC2 (Turner 2016a); SC1 (Coetzer 2018)		coetzer-2018-adaptive; turner-2016-southafrica; turner-2018-morphology	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-baviaanskloof	area	Baviaanskloof		South Africa	-33.5	24.1333	area	Wikidata Q2562112 (Baviaanskloof Mega Reserve)			turner-2016-southafrica	
+ZA-nmmu	area	NMMU campus, Port Elizabeth		South Africa	-34.00842	25.67778	area	Wikidata Q1331614 (Nelson Mandela University)			turner-2016-southafrica; turner-2018-morphology	
+ZA-tsolwana	area	Tsolwana Nature Reserve		South Africa	-32.1706	26.5003	area	Wikidata Q7849845 (Tsolwana Nature Reserve)	SC5 (Turner 2016a)		turner-2016-southafrica; turner-2018-morphology	
+ZA-londolozi	area	Londolozi, Mpumalanga		South Africa	-24.74839	31.47403	area	Wikidata Q31943455 (Londolozi Airport)			coetzer-2018-adaptive; turner-2018-morphology	
+ZA-riverside	area	Riverside Wildlife Rehabilitation Centre, Limpopo		South Africa	-23.78064	30.43297	centroid	centroid of 1 sampled site(s)			seshadri-2024-bale; turner-2018-morphology	Rehabilitation centre animals (Turner 2018).
+ZA-orange-river	area	Orange River valley, Northern Cape		South Africa	-28.65306	21.08342	centroid	centroid of 1 sampled site(s)	NW1 (Turner 2016a)		coetzer-2018-adaptive; turner-2016-southafrica; turner-2018-morphology	Region; coordinate from the sampling sites assigned to it.
+ZA-lowveld	area	Mpumalanga Lowveld (below the escarpment)		South Africa					NE1 (Turner 2016a)		turner-2016-southafrica	Region named without coordinates.
+GW-south	area	Southern mainland Guinea-Bissau		Guinea-Bissau							colmonero-2025-islands	Region named without coordinates (mainland comparison samples, Colmonero-Costeira et al. 2025).
+SN-niokolo-koba	area	Niokolo-Koba National Park		Senegal	13.07417	-12.72222	area	Wikidata Q679891 (Niokolo-Koba National Park)			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF-comoe-leraba	area	Comoé-Léraba reserve		Burkina Faso	9.85196	-4.63674	centroid	centroid of 6 sampled site(s)			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+NG-gashaka	area	Gashaka Gumti National Park		Nigeria	7.54242	11.61583	area	Wikidata Q108921089 (Gashaka-Gumti National Park)	Gashaka Gumpi		haus-2013-mtdna; haus-2013-ychrom	Published coordinates are wrong (see corrections).
+KE-kimana	area	Kimana		Kenya	-2.73333	37.51667	area	Wikidata Q35493527 (Kimana)			seshadri-2024-bale; turner-2018-morphology	
+KE-naivasha	area	Lake Naivasha		Kenya	-0.76853	36.35064	area	Wikidata Q1365115 (Lake Naivasha)			seshadri-2024-bale; turner-2018-morphology	
+ET-arba-minch	area	Arba Minch		Ethiopia	6.03333	37.55	area	Wikidata Q626861 (Arba Minch)			haus-2013-mtdna; mekonnen-2018-bale	
+ZA-kwela	area	Kwela Lodge, KwaZulu-Natal		South Africa	-29.49439	30.36058	centroid	centroid of 1 sampled site(s)			seshadri-2024-bale; turner-2018-morphology	Published longitudes differ by 1 degree between papers (see corrections).
+AO.cubal-river-benguela	site	Cubal River, Benguela		Angola	-12.81594	13.65009	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+BF-comoe-leraba.comoe-leraba	site	Comoe Leraba NP	BF-comoe-leraba	Burkina Faso	9.9026	-4.65454	point	haus-2013-mtdna Table SI	Comoe Leraba; Comoe-Leraba NP		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF-comoe-leraba.comoe-leraba-2	site	Comoe Leraba NP	BF-comoe-leraba	Burkina Faso	9.84896	-4.62302	point	haus-2013-mtdna Table SI	Comoe Leraba; Comoe-Leraba NP		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF-comoe-leraba.comoe-leraba-3	site	Comoe Leraba NP	BF-comoe-leraba	Burkina Faso	9.85291	-4.61415	point	haus-2013-mtdna Table SI	Comoe Leraba; Comoe-Leraba NP		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF-comoe-leraba.comoe-leraba-4	site	Comoe Leraba NP	BF-comoe-leraba	Burkina Faso	9.86992	-4.65626	point	haus-2013-mtdna Table SI	Comoe Leraba		almeida-2024-caboverde; haus-2013-mtdna	
+BF-comoe-leraba.comoe-leraba-5	site	Comoe Leraba NP	BF-comoe-leraba	Burkina Faso	9.86207	-4.66974	point	haus-2013-mtdna Table SI	Comoe Leraba; Comoe-Leraba NP		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF-comoe-leraba.comoe-leraba-6	site	Comoe Leraba	BF-comoe-leraba	Burkina Faso	9.7753	-4.60271	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+BF.buffle-rouge	site	Buffle Rouge		Burkina Faso	11.30183	1.04397	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+BF.fc-deux-bale	site	FC Deux Bale		Burkina Faso	11.55079	-2.95757	point	haus-2013-mtdna Table SI	Deux Bale Foret		almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF.park-darly	site	Park D’Arly		Burkina Faso	11.60094	1.39187	point	haus-2013-mtdna Table SI	Park D'Arly		haus-2013-mtdna; haus-2013-ychrom	
+BF.park-darly-2	site	Park D’Arly		Burkina Faso	11.58281	1.46103	point	haus-2013-mtdna Table SI	Park D'Arly		haus-2013-mtdna; haus-2013-ychrom	
+BF.ranch-nazinga	site	Ranch Nazinga		Burkina Faso	11.15547	-1.6103	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BF.ranch-nazinga-2	site	Ranch Nazinga		Burkina Faso	11.13514	-1.61265	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna	
+BF.ranch-nazinga-3	site	Ranch Nazinga		Burkina Faso	11.1487	-1.62334	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+BW.kasane	site	Kasane		Botswana	-17.8	25.16	approx	seshadri-2024-bale Supplementary Table S1		C. p. pygerythrus	seshadri-2024-bale	
+CF.bangui	site	Bangui		Central African Republic	4.36667	18.58333	minute	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+CI.yopougon	site	Yopougon		Côte d'Ivoire	5.31767	-4.08999	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+CM.dschang-district	site	Dschang District		Cameroon	5.39621	9.87775	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+CM.lake-chad	site	Lake Chad		Cameroon	12.94512	14.33129	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+CV.sal	site	Sal		Cabo Verde	16.62153	-22.91789	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+CV.santiago	site	Santiago		Cabo Verde	14.91666	-23.60416	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+CV.santiago-2	site	Santiago		Cabo Verde	14.97534	-23.51798	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+CV.santiago-3	site	Santiago		Cabo Verde	14.99542	-23.52696	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+ER.anseba-river	site	Anseba River		Eritrea	15.70652	38.62617	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ER.faulena	site	Faulena		Eritrea	14.7875	37.9958	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ER.fil-fil	site	Fil Fil		Eritrea	15.6172	38.97075	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ER.mt-bizen	site	Mt. Bizen		Eritrea	15.33333	39.06194	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET-arba-minch.arba-minch	site	Arba Minch	ET-arba-minch	Ethiopia	6.0385	37.57189	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET-bale.harenna	site	Harenna	ET-bale	Ethiopia	6.72292	39.74127	point	mekonnen-2018-bale Additional file 2	HR		mekonnen-2018-bale	
+ET-bale.harenna-bale-mts	site	Harenna, Bale Mts. NP	ET-bale	Ethiopia	6.75993	39.73711	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET-sof-omar.sof-omar	site	Sof Omar	ET-sof-omar	Ethiopia	6.91205	40.84583	point	haus-2013-mtdna Table SI	Sof Omar Caves		haus-2013-mtdna; haus-2013-ychrom	
+ET.abera-3200m	site	Abera, 3200m		Ethiopia	6.44189	38.47116	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.afursa	site	Afursa		Ethiopia	6.70797	38.71765	point	mekonnen-2018-bale Additional file 2	AF		mekonnen-2018-bale	
+ET.awash	site	Awash		Ethiopia	8.84772	40.00483	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ET.awash-2	site	Awash		Ethiopia	8.9917	40.1632	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ET.bensa	site	Bensa		Ethiopia	6.5	38.83333	minute	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ET.bokata	site	Bokata		Ethiopia	6.27884	38.64983	point	mekonnen-2018-bale Additional file 2	BO		mekonnen-2018-bale	
+ET.bonga	site	Bonga		Ethiopia	7.26645	36.23131	point	haus-2013-mtdna Table SI	BN		haus-2013-mtdna; haus-2013-ychrom; mekonnen-2018-bale	
+ET.bubbe-kersa	site	Bubbe Kersa		Ethiopia	6.14111	38.73954	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.ekuma	site	Ekuma		Ethiopia	6.79378	38.70758	point	mekonnen-2018-bale Additional file 2	EK		mekonnen-2018-bale	
+ET.gejaba	site	Gejaba		Ethiopia	6.24142	38.70329	point	mekonnen-2018-bale Additional file 2	GJ		mekonnen-2018-bale	
+ET.gerbicho	site	Gerbicho		Ethiopia	6.57757	38.48606	point	mekonnen-2018-bale Additional file 2	GR		mekonnen-2018-bale	
+ET.gossa	site	Gossa		Ethiopia	6.28349	38.67784	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.hawaasa	site	Hawaasa		Ethiopia	7.0504	38.4955	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ET.jimma	site	Jimma		Ethiopia	7.69243	36.80676	point	haus-2013-mtdna Table SI	JM		haus-2013-mtdna; mekonnen-2018-bale	
+ET.jinka	site	Jinka		Ethiopia	5.72704	36.64093	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.kokosa	site	Kokosa		Ethiopia	6.73315	38.80143	point	mekonnen-2018-bale Additional file 2	KK		mekonnen-2018-bale	
+ET.kulla	site	Kulla		Ethiopia	6.78636	38.67976	point	mekonnen-2018-bale Additional file 2	KL		mekonnen-2018-bale	
+ET.lake-awassa	site	Lake Awassa		Ethiopia	7.04809	38.4621	point	haus-2013-mtdna Table SI	Awaasa; LA		haus-2013-mtdna; mekonnen-2018-bale; seshadri-2024-bale	
+ET.lake-tana	site	Lake Tana		Ethiopia	11.59582	37.40718	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ET.lake-tana-2	site	Lake Tana		Ethiopia	12.0266	37.0266	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ET.malo-naja-omo-river	site	Malo(Naja), Omo River		Ethiopia	6.58333	36.55	minute	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.menegasha	site	Menegasha		Ethiopia	8.96569	38.52645	point	haus-2013-mtdna Table SI	MN; Menagesha		haus-2013-mtdna; mekonnen-2018-bale	
+ET.odobullu	site	Odobullu		Ethiopia	6.91924	40.17058	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ET.odobullu-2	site	Odobullu		Ethiopia	6.87721	40.17537	point	mekonnen-2018-bale Additional file 2	OD		mekonnen-2018-bale	
+ET.roba-butta	site	Roba Butta		Ethiopia	6.81667	40.76667	minute	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.shedem	site	Shedem		Ethiopia	6.81299	39.98321	point	mekonnen-2018-bale Additional file 2	SH		mekonnen-2018-bale	
+ET.sodore	site	Sodore		Ethiopia	8.40321	39.39247	point	haus-2013-mtdna Table SI	SD; Sodere		haus-2013-mtdna; mekonnen-2018-bale	
+ET.suksuk-river	site	Suksuk River		Ethiopia	7.7883	38.67257	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.tana	site	Tana		Ethiopia	11.68854	37.328	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ET.woliso	site	Woliso		Ethiopia	8.5323	37.98187	point	haus-2013-mtdna Table SI	WL		haus-2013-mtdna; mekonnen-2018-bale	
+ET.wotiye	site	Wotiye		Ethiopia	6.27886	38.68615	point	mekonnen-2018-bale Additional file 2	WT		mekonnen-2018-bale	
+ET.yabello	site	Yabello		Ethiopia	4.89596	38.07043	point	haus-2013-mtdna Table SI	YB		haus-2013-mtdna; mekonnen-2018-bale	
+ET.yeko	site	Yeko		Ethiopia	6.14911	38.73322	point	mekonnen-2018-bale Additional file 2	YK		mekonnen-2018-bale	
+GH-shai-hills.shai-hills-rr	site	Shai Hills RR	GH-shai-hills	Ghana	5.89777	0.06897	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+GH-shai-hills.shai-hills-rr-2	site	Shai Hills RR	GH-shai-hills	Ghana	5.89001	0.04382	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna	
+GH.bui	site	Bui NP		Ghana	8.29083	-2.28465	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+GH.kalapka-rr	site	Kalapka RR		Ghana	6.45293	0.38055	point	haus-2013-mtdna Table SI			haus-2013-mtdna; haus-2013-ychrom	
+GH.kratshi-krachi	site	Kratshi/Krachi		Ghana	7.8	-0.05	approx	haus-2013-mtdna Table SI		C. sabaeus	almeida-2024-caboverde; haus-2013-mtdna	
+GH.mole	site	Mole NP		Ghana	9.26008	-1.86058	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna; haus-2013-ychrom	
+GH.mole-2	site	Mole NP		Ghana	9.25876	-1.84714	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna	
+GM.abuko-2	site	Abuko 2		The Gambia	13.389	-16.65338	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+GM.itc-bijilo	site	ITC/Bijilo		The Gambia	13.43513	-16.72563	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+GM.janjanburen-camp	site	Janjanburen Camp		The Gambia	13.54362	-14.75555	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+GN.koubia	site	Koubia		Guinea	11.78	-11.79	approx	almeida-2024-caboverde Table S1		C. sabaeus	almeida-2024-caboverde	
+GW.bijagos	site	Bijagós		Guinea-Bissau	11.18108	-16.01406	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.bijagos-2	site	Bijagós		Guinea-Bissau	11.15638	-16.02357	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.bijagos-3	site	Bijagós		Guinea-Bissau	11.0844	-16.2211	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.bijagos-4	site	Bijagós		Guinea-Bissau	11.27104	-16.17427	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.boe	site	Boé NP		Guinea-Bissau	11.83239	-13.80535	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.boe-2	site	Boé NP		Guinea-Bissau	11.93276	-13.78506	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.boe-3	site	Boé NP		Guinea-Bissau	11.92752	-14.23825	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.boe-4	site	Boé NP		Guinea-Bissau	11.93361	-13.75177	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.cantanhez	site	Cantanhez		Guinea-Bissau	11.11148	-15.12814	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.cufada-lagoons	site	Cufada Lagoons		Guinea-Bissau	11.64508	-15.25019	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.cufada-lagoons-2	site	Cufada Lagoons		Guinea-Bissau	11.64928	-15.11143	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.cufada-lagoons-3	site	Cufada Lagoons		Guinea-Bissau	11.60058	-15.08773	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.cufada-lagoons-4	site	Cufada Lagoons		Guinea-Bissau	11.65017	-15.13588	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.dulombi	site	Dulombi NP		Guinea-Bissau	11.80045	-14.3277	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+GW.dulombi-2	site	Dulombi NP		Guinea-Bissau	11.81256	-14.39641	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+KE-kimana.kimana	site	Kimana	KE-kimana	Kenya	-2.8	37.5333	minute	turner-2018-morphology Table 1			turner-2018-morphology	
+KE-naivasha.naivasha	site	Naivasha	KE-naivasha	Kenya	-0.7172	36.431	point	turner-2018-morphology Table 1			turner-2018-morphology	
+KE.charangani	site	Charangani		Kenya	0.98333	35.21667	minute	haus-2013-mtdna Table SI			haus-2013-mtdna	
+KE.guaso-njiro-river	site	Guaso Njiro River		Kenya	0.31035	37.19262	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+KE.kilgoris	site	Kilgoris		Kenya	-1.00541	34.87197	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+KE.mosiro	site	Mosiro		Kenya	-1.4833	36.1	minute	turner-2018-morphology Table 1			turner-2018-morphology	
+KE.samburu	site	Samburu		Kenya	0.623	37.47	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+KE.samburu-2	site	Samburu		Kenya	1.2571	37.1768	point	turner-2018-morphology Table 1			turner-2018-morphology	
+KE.sukari-ranch	site	Sukari Ranch		Kenya	-1.25	37.1	approx	haus-2013-mtdna Table SI		C. pygerythrus	haus-2013-mtdna	
+KN-nevis.nevis	site	Nevis	KN-nevis	Saint Kitts and Nevis	17.1554	-62.5796	point	turner-2018-morphology Table 1			turner-2018-morphology	
+KN-st-kitts.st-kitts	site	St. Kitts	KN-st-kitts	Saint Kitts and Nevis	17.3578	-62.783	point	turner-2018-morphology Table 1			turner-2018-morphology	
+LR.gola-country	site	Gola Country		Liberia	7.44317	-10.77779	point	haus-2013-mtdna Table SI			almeida-2024-caboverde; haus-2013-mtdna	
+MR.podor-senegal-river	site	Podor, Senegal River		Mauritania	16.54844	-14.24304	point	haus-2013-mtdna Table SI	Podor, Senegal		almeida-2024-caboverde; haus-2013-mtdna	
+SN-niokolo-koba.niokolo-koba	site	Niokolo Koba NP	SN-niokolo-koba	Senegal	13.07536	-12.72239	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+SN-niokolo-koba.niokolo-koba-2	site	Niokolo Koba NP	SN-niokolo-koba	Senegal	13.02577	-13.23736	point	almeida-2024-caboverde Table S1			almeida-2024-caboverde	
+SO.bardera	site	Bardera		Somalia	2.33364	42.28266	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TG.bassari	site	Bassari		Togo	9.23291	0.76747	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.bukoba	site	Bukoba		Tanzania	-1.32404	31.80739	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.fundo-island-pemba	site	Fundo Island, Pemba		Tanzania	-5.05264	39.6478	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.iringa	site	Iringa		Tanzania	-7.27922	35.73834	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.mkulwe	site	Mkulwe		Tanzania	-8.58079	32.31928	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.pangani-river-middle-course	site	Pangani River, middle course		Tanzania	-5.16886	38.35409	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+TZ.unkown-tanzania	site	Unkown tanzania		Tanzania	-7.0	35.0	degree	seshadri-2024-bale Supplementary Table S1		C. p. hilgerti	seshadri-2024-bale	
+UG.w-of-lake-albert	site	W of Lake Albert		Uganda	2.21534	31.28184	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZA-bloemhof.sandveld-1	site	Sandveld Nature Reserve 1	ZA-bloemhof	South Africa	-27.6761	25.6817	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-bloemhof.sandveld-1-2	site	Sandveld Nature Reserve 1	ZA-bloemhof	South Africa	-27.746	25.7686	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-bloemhof.sandveld-bloemhof-free-state	site	Sandveld Nature Reserve, Bloemhof, Free State	ZA-bloemhof	South Africa	-27.68167	25.71289	point	coetzer-2018-adaptive Supplementary Table S1	C1; Sandveld Nature Reserve 1		coetzer-2018-adaptive; turner-2018-morphology	
+ZA-blyde.blyde-resort	site	Blyde Resort	ZA-blyde	South Africa	-24.5807	30.7723	point	turner-2018-morphology Table 1	Potholes		turner-2018-morphology	
+ZA-gariep.gariep-dam	site	!Gariep Dam Nature Reserve	ZA-gariep	South Africa	-30.6008	25.4945	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-gariep.orange-river-valley	site	Orange River Valley	ZA-gariep	South Africa	-30.63417	25.48694	point	seshadri-2024-bale Supplementary Table S1	Orange River Guest Farm (!Gariep Dam)		seshadri-2024-bale; turner-2018-morphology	
+ZA-gariep.southey-farm	site	Southey Farm	ZA-gariep	South Africa	-30.6067	25.4464	point	turner-2018-morphology Table 1	Fishery (!Gariep Dam); Southford Farm (!Gariep Dam)		seshadri-2024-bale; turner-2018-morphology	
+ZA-gariep.waschbank-gariep-dam	site	Waschbank (!Gariep Dam)	ZA-gariep	South Africa	-30.6167	25.4622	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-kwela.kwela-lodge	site	Kwela Lodge	ZA-kwela	South Africa	-29.49439	30.36058	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ZA-londolozi.londolozi-mpumalanga	site	Londolozi Nature Reserve, Mpumalanga	ZA-londolozi	South Africa	-24.797	31.49931	point	coetzer-2018-adaptive Supplementary Table S1	NE1		coetzer-2018-adaptive	
+ZA-nmmu.nmmu	site	NMMU	ZA-nmmu	South Africa	-34.001	25.6715	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-orange-river.upington-northern-cape	site	Upington, Northern Cape	ZA-orange-river	South Africa	-28.65306	21.08342	point	coetzer-2018-adaptive Supplementary Table S1	Druiswater/Kanoneiland; NW1		coetzer-2018-adaptive; turner-2018-morphology	
+ZA-oribi.oribi-gorge	site	Oribi Gorge	ZA-oribi	South Africa	-30.691	30.2925	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-parys.parys-country-estate	site	Parys Country Estate	ZA-parys	South Africa	-26.89386	27.45842	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ZA-parys.parys-country-estate-2	site	Parys Country Estate	ZA-parys	South Africa	-26.8939	27.4909	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-polokwane.polokwane-limpopo	site	Polokwane, Limpopo	ZA-polokwane	South Africa	-23.93619	29.47436	point	coetzer-2018-adaptive Supplementary Table S1	N1		coetzer-2018-adaptive	
+ZA-riverside.riverside-wildlife-center	site	Riverside Wildlife Center	ZA-riverside	South Africa	-23.78064	30.43297	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ZA-samara.samara-private-eastern-cape	site	Samara Private Game Reserve, Eastern Cape	ZA-samara	South Africa	-32.36667	24.86667	minute	minkner-2018-skew text (Methods)			henzi-2025-lifehistory; minkner-2018-skew	
+ZA-shamwari.conningly-shamwari	site	Conningly (Shamwari GR)	ZA-shamwari	South Africa	-33.4089	26.1011	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-shamwari.doringkom-shamwari	site	Doringkom (Shamwari GR)	ZA-shamwari	South Africa	-33.2881	26.0314	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-shamwari.harden-lodge-shamwari	site	Harden Lodge (Shamwari GR)	ZA-shamwari	South Africa	-33.4736	26.0422	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-shamwari.ravine-shamwari	site	Ravine (Shamwari GR)	ZA-shamwari	South Africa	-33.4936	26.0067	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA-shamwari.shamwari-dump-ec	site	Shamwari NR, Dump, EC	ZA-shamwari	South Africa	-33.47831	26.02967	point	coetzer-2018-adaptive Supplementary Table S1	Osfontein (Shamwari GR); SC1		coetzer-2018-adaptive; turner-2018-morphology	
+ZA-shamwari.shamwari-longlee-lodge-eastern-cape	site	Shamwari Nature Reserve, Longlee Lodge, Eastern Cape	ZA-shamwari	South Africa	-33.46711	26.05072	point	coetzer-2018-adaptive Supplementary Table S1	Longlee Lodge (Shamwari GR); SC1		coetzer-2018-adaptive; turner-2018-morphology	
+ZA-soetdoring.soetdoring-1	site	Soetdoring Nature Reserve 1	ZA-soetdoring	South Africa	-28.8219	26.0594	point	turner-2018-morphology Table 1	Soetdoring Nature Reserve 2		turner-2018-morphology	
+ZA-soetdoring.soetdoring-free-state	site	Soetdoring NR, Free State	ZA-soetdoring	South Africa	-28.81022	26.08025	point	coetzer-2018-adaptive Supplementary Table S1	C2		coetzer-2018-adaptive	
+ZA-st-lucia.st-lucia-kzn-north-of-tugela	site	St. Lucia, KZN (North of Tugela)	ZA-st-lucia	South Africa	-28.4389	32.2823	point	turner-2018-morphology Table 1	Futululu; Maurann Farm; NC1		coetzer-2018-adaptive; turner-2018-morphology	
+ZA-thorny-park.alize	site	Alize	ZA-thorny-park	South Africa	-29.37467	31.349	point	seshadri-2024-bale Supplementary Table S1	Alize, Blythedale Beach; Blythedale Beach, KZN (South of Tugela); NC3		coetzer-2018-adaptive; seshadri-2024-bale; turner-2018-morphology	
+ZA-thorny-park.thorny-park-estate-1	site	Thorny Park Estate-1	ZA-thorny-park	South Africa	-29.18586	31.44169	point	seshadri-2024-bale Supplementary Table S1	NC2; Thorny Park Estate; Thorny Park Estate, KZN (South of Tugela)		coetzer-2018-adaptive; seshadri-2024-bale; turner-2018-morphology	
+ZA-tsolwana.tslowane	site	Tslowane	ZA-tsolwana	South Africa	-32.1834	26.502	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.bayethe-lodge-kwantu	site	Bayethe Lodge (Kwantu GR)		South Africa	-33.3995	26.1811	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.bedford	site	Bedford		South Africa	-32.68334	26.0835	minute	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZA.benfontein	site	Benfontein		South Africa	-28.8245	24.8201	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.bird-sanctuary	site	Bird Sanctuary		South Africa	-23.8962	29.4486	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.bukela	site	Bukela		South Africa	-33.5722	26.1239	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.bushman-sands	site	Bushman Sands GR		South Africa	-33.29361	26.14833	point	seshadri-2024-bale Supplementary Table S1	Bushman Sands		seshadri-2024-bale; turner-2018-morphology	
+ZA.camp-anerley	site	Camp Anerley		South Africa	-30.66978	30.50764	point	seshadri-2024-bale Supplementary Table S1	Anerley		seshadri-2024-bale; turner-2018-morphology	
+ZA.dronfield	site	Dronfield		South Africa	-28.7379	24.7627	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.geelhoutbos	site	Geelhoutbos		South Africa	-33.7692	24.0988	point	turner-2018-morphology Table 1	Rooiplatt		turner-2018-morphology	
+ZA.intaka-lodge	site	Intaka Lodge		South Africa	-33.5708	26.6025	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.lapa-reserve	site	Lapa Reserve		South Africa	-23.9006	28.317	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.leeuwenbosch	site	Leeuwenbosch		South Africa	-33.5364	26.0694	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.loristo	site	Loristo		South Africa	-25.8116	28.304	point	turner-2018-morphology Table 1	Woodhill		turner-2018-morphology	
+ZA.loskop-dam	site	Loskop Dam NR		South Africa	-25.42158	29.29554	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZA.pine-lodge	site	Pine Lodge		South Africa	-34.0101	25.6887	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.rietfontein	site	Rietfontein		South Africa	-33.5503	26.1247	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.seula-zimbili	site	Seula Zimbili		South Africa	-29.20783	31.42422	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale; turner-2018-morphology	
+ZA.sibuya	site	Sibuya		South Africa	-33.6308	26.6444	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.sidbury-club	site	Sidbury Club		South Africa	-33.5025	26.13111	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale; turner-2018-morphology	
+ZA.splitting-image	site	Splitting Image		South Africa	-33.3975	26.2933	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.stellenhof-addo	site	Stellenhof (Addo)		South Africa	-33.5497	26.7083	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.swadini	site	Swadini		South Africa	-24.517	30.81	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZA.zinkwazi-lagoon-lodge	site	Zinkwazi Lagoon Lodge		South Africa	-29.2769	31.4397	point	turner-2018-morphology Table 1			turner-2018-morphology	
+ZM.chunga	site	Chunga		Zambia	-15.0444	25.9991	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZM.fibwe	site	Fibwe		Zambia	-12.5905	30.25201	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZM.kafue	site	Kafue		Zambia	-14.94273	25.90602	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ZM.kasanka	site	Kasanka NP		Zambia	-12.57276	30.23332	point	haus-2013-mtdna Table SI			haus-2013-mtdna	
+ZM.livingstone	site	Livingstone		Zambia	-17.88463	25.83925	point	seshadri-2024-bale Supplementary Table S1			seshadri-2024-bale	
+ZM.lusaka	site	Lusaka		Zambia	-15.4	28.3	approx	seshadri-2024-bale Supplementary Table S1		C. cynosuros	seshadri-2024-bale	
+ZM.shiwa-ngandu	site	Shiwa N’gandu		Zambia	-11.19677	31.73892	point	haus-2013-mtdna Table SI			haus-2013-mtdna	

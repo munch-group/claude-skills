@@ -308,3 +308,12 @@ Same format as the boundary questions, so the routing runner can run them.
 - May also load: sex-chromosome-evolution
 - Should not load: none
 - Why: Baboon-specific findings; general X-sweep biology may also load.
+
+## B49: Baboon or vervet: Gorongosa primates
+- Kind: boundary
+- Pair: baboon-expert <-> vervet-expert
+- Prompt: What genetic work has been done on the baboons of Gorongosa National Park?
+- Should load: baboon-expert (Match: all)
+- May also load: none
+- Should not load: vervet-expert
+- Why: Baboon population; vervet-expert says not for baboons.

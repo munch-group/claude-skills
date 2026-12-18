@@ -22,6 +22,7 @@ results, the user's own methods), not textbook material.
 | `meiosis-spermatogenesis` | Cell biology of meiosis and male germline development: recombination mechanism, MSCI/PSCR, stage-specific expression, testis atlases. |
 | `sperm-chromatin` | Histone-to-protamine transition, protamines, retained histones, sperm nuclear organisation, protamine evolution. |
 | `baboon-expert` | Literature base on wild baboons (Papio): overview, glossary, one structured summary per paper. |
+| `vervet-expert` | Literature base on vervets and African green monkeys (Chlorocebus): same structure as baboon-expert. |
 
 The `description` in each `SKILL.md` decides when Claude loads the skill.
 Each ends with "Not for X (use other-skill)" lines where skills border on
@@ -37,7 +38,7 @@ skills/<name>/
     SKILL.md                 frontmatter (name, description) + body
     references/              longer material, loaded only when needed
         conventions.md       symlink to shared/conventions.md
-    summaries/               baboon-expert only: one file per paper (see TEMPLATE.md)
+    summaries/               baboon-expert, vervet-expert: one file per paper (see TEMPLATE.md)
 shared/conventions.md        notation and terminology used across skills
 evals/<name>/questions.md    test questions with known answers
 evals/BOUNDARIES.md          index of routing tests between neighbouring skills

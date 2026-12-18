@@ -1,0 +1,45 @@
+paper	name	target	note
+almeida-2024-caboverde	Dania Beach, Florida	US-dania-beach	reference cyt b sequence MZ188967 (Williams et al. 2021); no coordinates
+almeida-2024-caboverde	St Kitts Island (VMRC)	KN-st-kitts	reference sequences NC_008066 and DQ069713, captive
+carvalho-2025-gorongosa	Gorongosa National Park	MZ-gorongosa	synthesis of a special issue; no new samples
+colmonero-2025-islands	Ganogo Island, Bijagós Archipelago	GW-ganogo	1 C. sabaeus genome (pooled with Orango as OIG)
+colmonero-2025-islands	Orango Island, Bijagós Archipelago	GW-orango	2 C. sabaeus genomes (pooled with Ganogo as OIG)
+colmonero-2025-islands	Bissau (bushmeat markets)	GW-bissau	3 mainland C. sabaeus genomes (Minhós et al. 2013 samples)
+colmonero-2025-islands	southern mainland Guinea-Bissau	GW-south	6 mainland C. sabaeus genomes (Ferreira da Silva et al. 2017 samples); exact provenance unknown
+colmonero-2025-islands	Caravela Island, Bijagós Archipelago	GW-caravela	Cercopithecus petaurista and C. campbelli only; no Chlorocebus
+colmonero-2025-islands	Canhabaque Island, Bijagós Archipelago	GW-canhabaque	Cercopithecus petaurista only; no Chlorocebus
+haus-2013-ychrom	Paul Ehrlich Institute, Langen	DE-pei	2 captive males (blood): ID 569 C. sabaeus, ID 571 C. pygerythrus
+haus-2013-ychrom	Barbados	BB-barbados	origin of the PEI C. sabaeus (ID 569)
+henzi-2025-lifehistory	Amboseli	KE-amboseli	comparison data from the literature only
+henzi-2025-lifehistory	Laikipia	KE-laikipia	comparison data from the literature only
+huang-2015-721genomes	Vervet Research Colony (UCLA)	US-vrc	725 pedigreed monkeys sequenced
+huang-2015-721genomes	St. Kitts and Nevis	KN-st-kitts	origin of the 57 wild-caught VRC founders
+jasinska-2017-expression	Vervet Research Colony (UCLA)	US-vrc	MRI phenotypes collected before the 2008 move
+jasinska-2017-expression	Wake Forest School of Medicine, North Carolina	US-vrc	VRC after 2008; tissues from 60 vervets for RNA-seq
+jasinska-2017-expression	St. Kitts and Nevis	KN-st-kitts	origin of the 57 wild-caught VRC founders
+svardal-2017-hybridization	St. Kitts	KN-st-kitts	Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+svardal-2017-hybridization	Nevis	KN-nevis	Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+svardal-2017-hybridization	Barbados	BB-barbados	Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+turner-2016-southafrica	Orange River, Northern Cape	ZA-orange-river	site NW1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica	Kimberley, Northern Cape	ZA-kimberley	site NW2, Table 3; n = 4 (Table 4)
+turner-2016-southafrica	Central Limpopo Province (Polokwane)	ZA-polokwane	site N1, Table 3; n = 8 (Table 4)
+turner-2016-southafrica	Mpumalanga Lowveld, below escarpment	ZA-lowveld	site NE1, Table 3; n = 3 (Table 4)
+turner-2016-southafrica	Mpumalanga Highveld, above escarpment (Blyde River)	ZA-blyde	site NE2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica	Northern Free State, on Vaal River (Parys)	ZA-parys	site C1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica	North-Western Free State, on Vaal River (Bloemhof)	ZA-bloemhof	site C2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica	Central Free State (Soetdoring NR)	ZA-soetdoring	site C3, Table 3; n = 4 (Table 4)
+turner-2016-southafrica	Southern Free State, Gariep dam area	ZA-gariep	site C4, Table 3; n = 11 (Table 4)
+turner-2016-southafrica	Oribi (KwaZulu-Natal)	ZA-oribi	site SC1, Table 3; n = 4 (Table 4)
+turner-2016-southafrica	Shamwari (Eastern Cape)	ZA-shamwari	site SC2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica	NMMU Campus (Eastern Cape)	ZA-nmmu	site SC3, Table 3; n = 5 (Table 4)
+turner-2016-southafrica	Baviaanskloof (Eastern Cape)	ZA-baviaanskloof	site SC4, Table 3; n = 9 (Table 4)
+turner-2016-southafrica	Tsolwana NR (Eastern Cape)	ZA-tsolwana	site SC5, Table 3; CHECK: listed in Table 3 but absent from Table 4 (no haplotype data)
+turner-2016-southafrica	St Lucia (KwaZulu-Natal)	ZA-st-lucia	site NC1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica	Thorny Park / Blythdale (KwaZulu-Natal)	ZA-thorny-park	site NC2, Table 3; n = 5 (Table 4)
+turner-2016-stkitts-size	St Kitts Biomedical Research Foundation	KN-sbrf	49 captive wild-born adults measured (11 males, 38 females)
+turner-2016-stkitts-size	St. Kitts (wild, forested trapping locations)	KN-st-kitts	54 wild adults measured (25 males, 29 females); sites not named
+turner-2018-morphology	Londolozi, Mpumalanga	ZA-londolozi	trapping near tourist resorts (text); not in Table 1
+turner-2018-morphology	Riverside Wildlife Rehabilitation Centre, Limpopo	ZA-riverside	well-sampled rehabilitation-centre animals (text); not in Table 1
+turner-2018-morphology	Blyde River Canyon, Mpumalanga	ZA-blyde	trapping near tourist resorts (text); probably the Blyde Resort row of Table 1
+warren-2015-genome	Vervet Research Colony	US-vrc	reference animal 1994-021 and six structural-variant genomes
+warren-2015-genome	St. Kitts (seven locations)	KN-st-kitts	21 feral vervets for MHC typing; locations not named

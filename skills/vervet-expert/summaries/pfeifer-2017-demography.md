@@ -1,0 +1,31 @@
+# Pfeifer 2017: demographic and selective history of five wild vervet populations
+
+- **Citation:** [Pfeifer, 2017](https://doi.org/10.1093/molbev/msx056). The Demographic and Adaptive History of the African Green Monkey. *Mol Biol Evol*.
+- **DOI:** 10.1093/molbev/msx056 (preprint read: bioRxiv 10.1101/098947)
+- **Species:** Treated as one polytypic species, *Chlorocebus aethiops*, following Grubb et al. (2003), with five "populations" named as subspecies: C. a. aethiops (grivet), C. a. cynosurus (malbrouck), C. a. pygerythrus (vervet), C. a. sabaeus (callithrix) and C. a. tantalus (tantalus). These map one-to-one onto C. aethiops, C. cynosuros, C. pygerythrus, C. sabaeus and C. tantalus in the six-species scheme; C. djamdjamensis is not sampled (mentioned only as a possible sixth species). Rhesus macaque used as outgroup.
+- **Population / site:** Wild African animals, five per population, but the paper gives no sampling localities or countries: samples are identified only by SRA run accessions (SRR556103 to SRR556194), downloaded from SRA. Range descriptions follow Groves (2001; 2005).
+- **Sites:** none (no field locality)
+- **Data:**
+  - Whole-genome sequencing reads for 25 individuals (5 per population), mean coverage 4.5X, reanalysed from SRA.
+  - Mapped to the Chlorocebus sabaeus reference assembly v.1.1 (GCA_000409795.2), with the Epstein-Barr virus genome added as a decoy.
+  - 1,795,643 autosomal bi-allelic SNPs after filtering (intersection of GATK HaplotypeCaller and Platypus calls), Ts/Tv 2.8; 1,149,007 polarised with rhesus (rheMac8). 22,767 exonic and 577,004 intergenic SNPs.
+  - About 17.5% of the autosomal assembly accessible after filtering (Table 1).
+- **Methods:** GATK v3.5 best-practice pipeline with hard filters; BEAGLE v4 genotype refinement; SNPhylo consensus tree; LD-pruned PCA and fastSTRUCTURE (K 1–5); IBS; π, θW, Tajima's D, Weir and Cockerham Fst; Ne from π with μ fixed. Divergence times by molecular clock on putatively neutral fixed differences (μ = 5.9 × 10⁻⁹ per bp per generation, the rhesus rate from Hernandez et al. 2007; generation time 8.5 years from Warren et al. 2015). Model fit by msprime simulations comparing bottleneck models (ancestral N0 10,000–50,000, reductions to 10–90% over the last 10–100 generations) against a standard equilibrium model, using Fst and Tajima's D. Selection scans with SweeD (CLR; threshold from 1,000 neutral simulations, 99th percentile) and BayeScan.
+- **Main findings:**
+  1. Tree and dates: C. a. aethiops splits first, 523–621 kya, then (sabaeus + tantalus) vs (cynosurus + pygerythrus) at 242–333 kya; sabaeus/tantalus at 239 kya and cynosurus/pygerythrus at 143 kya. The author says this topology disagrees with earlier mtDNA studies and with warren-2015-genome. The dates are roughly in line with Warren et al. but much younger than mtDNA estimates.
+  2. The author says the disagreement with Warren et al. is likely explained by their use of one genome per population, which cannot separate within-population polymorphism from between-population divergence, and to their use of genome-wide rather than putatively neutral sites.
+  3. Strong structure: weighted Fst from 0.33 (cynosurus–tantalus) to 0.6 (aethiops–sabaeus), except 0.16 between cynosurus and pygerythrus. fastSTRUCTURE best fit is K = 4, with cynosurus and pygerythrus in one cluster and no admixed individuals. PC1 (17.4%) separates aethiops; PC2 (14.5%) spreads the other four. One pygerythrus animal (SRR556103) falls inside the cynosurus cluster in the consensus tree.
+  4. Diversity: intergenic π 3.7–5.2 × 10⁻⁴, at the low end for primates. Ne (from π): aethiops 15,849; cynosurus 21,921; pygerythrus 21,733; sabaeus 19,824; tantalus 22,146.
+  5. Demography: a standard equilibrium model without migration fitted best, which the author reads as population fragmentation and isolation rather than colonisation, with historically stable population sizes.
+  6. Variant sharing: 39% of segregating sites shared by at least two populations, ~1% by all five; the rest private. The author notes some incomplete lineage sorting.
+  7. Selection: BayeScan found no significant Fst outliers (expected to be underpowered given the high divergence). SweeD suggests 1.5–3.1% of the genome "may be affected" by recent sweeps (at a 1% false-positive rate). The strongest region shared by several populations is on chromosome 21 near DYNC1I1 (SweeD score >14.8), a dynein gene used by herpes simplex virus; the author proposes it as a candidate related to herpesvirus exposure.
+- **Caveats / notes:**
+  - Low coverage (4.5X) with multi-sample calling under-calls rare variants (fewer singletons than doubletons), so π is underestimated relative to θW and Tajima's D is pushed slightly positive in all populations (0.19–0.27 intergenic); the author argues rank-based sweep statistics are less sensitive to this.
+  - The mutation rate is borrowed from rhesus; a direct vervet estimate came later (pfeifer-2017-mutation). All dates scale with μ and generation time.
+  - The no-migration best fit contrasts with later evidence for ancient gene flow among vervet taxa from far larger samples (svardal-2017-hybridization) (our note).
+  - The filter "MQRankSum<12.5" is printed without a minus sign in the preprint; GATK convention would be −12.5, so this is likely a typo (our note).
+  - This is the bioRxiv preprint (posted 6 January 2017); the published Mol Biol Evol version may differ in numbers, analyses or wording.
+  - Sampling localities and the original data source are not reported beyond SRA run accessions; the preprint does not name the source, but svardal-2017-hybridization states that this study used then-unpublished data from a subset of the Svardal et al. samples (our note).
+- **Topics:** population genomics, demographic history, divergence times, population structure, Fst, fastSTRUCTURE, PCA, nucleotide diversity, effective population size, selective sweeps, SweeD, BayeScan, DYNC1I1, herpes simplex virus, low-coverage sequencing, taxonomy, grivet, malbrouck, tantalus, sabaeus, pygerythrus
+- **Source read:** full text (preprint, bioRxiv 098947, posted 2017-01-06; the published Mol Biol Evol version may differ)
+- **Summary written:** 2026-12-18

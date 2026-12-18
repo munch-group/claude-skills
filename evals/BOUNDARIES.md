@@ -59,6 +59,10 @@ least one, for 'any') and none under Should not load did.
 | B46 | baboon-expert ↔ sex-chromosome-evolution | baboon-expert | sex-chromosome-evolution | none | `baboon-expert` |
 | B47 | baboon-expert ↔ meiosis-spermatogenesis | meiosis-spermatogenesis | none | baboon-expert | `meiosis-spermatogenesis` |
 | B48 | sperm-chromatin | none | none | sperm-chromatin | `sperm-chromatin` |
+| B49 | baboon-expert ↔ vervet-expert | baboon-expert | none | vervet-expert | `baboon-expert` |
+| B50 | admixture-introgression ↔ vervet-expert | vervet-expert | none | admixture-introgression | `vervet-expert` |
+| B51 | admixture-introgression ↔ vervet-expert | admixture-introgression | vervet-expert | none | `admixture-introgression` |
+| B52 | baboon-expert ↔ vervet-expert | baboon-expert, vervet-expert | admixture-introgression | none | `vervet-expert` |
 
 ## Pending
 

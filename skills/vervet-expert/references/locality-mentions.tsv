@@ -1,0 +1,357 @@
+paper	code	name	country	lat	lon	precision	source	taxon	n	locality	km_from_locality	note
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.902600	-4.654540	point	Table S1	C. sabaeus	3	BF-comoe-leraba.comoe-leraba	0.0	origin wild; source haus-2013-mtdna; 3 cyt b
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.848960	-4.623020	point	Table S1	C. sabaeus	3	BF-comoe-leraba.comoe-leraba-2	0.0	origin wild; source haus-2013-mtdna; 3 cyt b
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.852910	-4.614150	point	Table S1	C. sabaeus	1	BF-comoe-leraba.comoe-leraba-3	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.869920	-4.656260	point	Table S1	C. sabaeus	2	BF-comoe-leraba.comoe-leraba-4	0.0	origin wild; source haus-2013-mtdna; 2 cyt b
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.862070	-4.669740	point	Table S1	C. sabaeus	4	BF-comoe-leraba.comoe-leraba-5	0.0	origin wild; source haus-2013-mtdna; 4 cyt b
+almeida-2024-caboverde		Comoe Leraba	Burkina Faso	9.775300	-4.602710	point	Table S1	C. sabaeus	1	BF-comoe-leraba.comoe-leraba-6	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		FC Deux Bale	Burkina Faso	11.550790	-2.957570	point	Table S1	C. sabaeus	1	BF.fc-deux-bale	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Ranch Nazinga	Burkina Faso	11.161820	-1.609670	point	Table S1	C. sabaeus	1	BF.ranch-nazinga	0.7	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Ranch Nazinga	Burkina Faso	11.155940	-1.614450	point	Table S1	C. sabaeus	1	BF.ranch-nazinga	0.5	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Ranch Nazinga	Burkina Faso	11.155470	-1.610300	point	Table S1	C. sabaeus	3	BF.ranch-nazinga	0.0	origin wild; source haus-2013-mtdna; 3 cyt b
+almeida-2024-caboverde		Ranch Nazinga	Burkina Faso	11.135140	-1.612650	point	Table S1	C. sabaeus	1	BF.ranch-nazinga-2	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Ranch Nazinga	Burkina Faso	11.148700	-1.623340	point	Table S1	C. sabaeus	4	BF.ranch-nazinga-3	0.0	origin wild; source haus-2013-mtdna; 4 cyt b
+almeida-2024-caboverde		Yopougon	Côte d'Ivoire	5.317666	-4.089991	point	Table S1	C. sabaeus	10	CI.yopougon	0.0	origin wild; source Gossé et al. 2022; 10 cyt b
+almeida-2024-caboverde		Sal	Cabo Verde	16.62153	-22.91789	point	Table S1	C. sabaeus	2	CV.sal	0.0	captive, Pachamama Ecopark near Santa Maria (text); origin captive; source this study; 1 HVRI, 2 cyt b
+almeida-2024-caboverde		Santiago	Cabo Verde	14.91666	-23.60416	point	Table S1	C. sabaeus	5	CV.santiago	0.0	captive: Santuario dos Macacos and one private animal, Cidade Velha (text); origin captive; source this study; 4 HVRI, 5 cyt b
+almeida-2024-caboverde		Santiago	Cabo Verde	14.975340	-23.517980	point	Table S1	C. sabaeus	1	CV.santiago-2	0.0	wild, near water lines at São Filipe (text); origin wild; source this study; 1 HVRI
+almeida-2024-caboverde		Santiago	Cabo Verde	14.995420	-23.526960	point	Table S1	C. sabaeus	1	CV.santiago-3	0.0	wild, near water lines at São Filipe (text); origin wild; source this study; 1 HVRI
+almeida-2024-caboverde		Shai Hills RR	Ghana	5.897770	0.068970	point	Table S1	C. sabaeus	1	GH-shai-hills.shai-hills-rr	0.0	CHECK: haus-2013-mtdna assigns these samples to C. tantalus; origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Shai Hills RR	Ghana	5.890010	0.043820	point	Table S1	C. sabaeus	1	GH-shai-hills.shai-hills-rr-2	0.0	CHECK: haus-2013-mtdna assigns these samples to C. tantalus; origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Bui NP	Ghana	8.290830	-2.284650	point	Table S1	C. sabaeus	3	GH.bui	0.0	origin wild; source haus-2013-mtdna; 3 cyt b
+almeida-2024-caboverde		Bui NP	Ghana	8.291140	-2.284310	point	Table S1	C. sabaeus	2	GH.bui	0.1	origin wild; source haus-2013-mtdna; 2 cyt b
+almeida-2024-caboverde		Bui NP	Ghana	8.290900	-2.283880	point	Table S1	C. sabaeus	1	GH.bui	0.1	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Bui NP	Ghana	8.291260	-2.283150	point	Table S1	C. sabaeus	1	GH.bui	0.2	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Kratshi/Krachi	Ghana	7.800000	-0.050000	approx	Table S1	C. sabaeus	1	GH.kratshi-krachi	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Mole NP	Ghana	9.260080	-1.860580	point	Table S1	C. sabaeus	1	GH.mole	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Mole NP	Ghana	9.260580	-1.861470	point	Table S1	C. sabaeus	1	GH.mole	0.1	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Mole NP	Ghana	9.251830	-1.861050	point	Table S1	C. sabaeus	7	GH.mole	0.9	origin wild; source haus-2013-mtdna; 7 cyt b
+almeida-2024-caboverde		Mole NP	Ghana	9.258760	-1.847140	point	Table S1	C. sabaeus	3	GH.mole-2	0.0	origin wild; source haus-2013-mtdna; 3 cyt b
+almeida-2024-caboverde		Koubia	Guinea	11.780000	-11.790000	approx	Table S1	C. sabaeus	5	GN.koubia	0.0	origin wild; source Gaubert et al. 2015; 5 cyt b
+almeida-2024-caboverde		Koubia	Guinea	11.780001	-11.790001	approx	Table S1	C. sabaeus	1	GN.koubia	0.0	CHECK: 11.780001/-11.790001 look like 11.78/-11.79 with float noise; origin wild; source Gaubert et al. 2015; 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.181079	-16.014061	point	Table S1	C. sabaeus	1	GW.bijagos	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.181213	-16.014040	point	Table S1	C. sabaeus	1	GW.bijagos	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.189673	-16.014547	point	Table S1	C. sabaeus	1	GW.bijagos	1.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.189663	-16.014599	point	Table S1	C. sabaeus	1	GW.bijagos	1.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.178124	-16.017105	point	Table S1	C. sabaeus	1	GW.bijagos	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.177919	-16.017429	point	Table S1	C. sabaeus	1	GW.bijagos	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.177932	-16.017398	point	Table S1	C. sabaeus	1	GW.bijagos	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.177731	-16.017533	point	Table S1	C. sabaeus	1	GW.bijagos	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.156381	-16.023569	point	Table S1	C. sabaeus	1	GW.bijagos-2	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.142019	-16.023033	point	Table S1	C. sabaeus	1	GW.bijagos-2	1.6	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.142610	-16.024138	point	Table S1	C. sabaeus	1	GW.bijagos-2	1.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.147685	-16.024084	point	Table S1	C. sabaeus	1	GW.bijagos-2	1.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.149734	-16.020313	point	Table S1	C. sabaeus	1	GW.bijagos-2	0.8	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.156542	-16.019891	point	Table S1	C. sabaeus	1	GW.bijagos-2	0.4	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.156617	-16.019783	point	Table S1	C. sabaeus	1	GW.bijagos-2	0.4	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.084400	-16.221100	point	Table S1	C. sabaeus	1	GW.bijagos-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Bijagós	Guinea-Bissau	11.271042	-16.174266	point	Table S1	C. sabaeus	1	GW.bijagos-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.832394	-13.805349	point	Table S1	C. sabaeus	1	GW.boe	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932757	-13.785056	point	Table S1	C. sabaeus	1	GW.boe-2	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.938790	-13.781128	point	Table S1	C. sabaeus	1	GW.boe-2	0.8	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.927518	-14.238246	point	Table S1	C. sabaeus	1	GW.boe-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.927528	-14.238303	point	Table S1	C. sabaeus	1	GW.boe-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.927584	-14.238426	point	Table S1	C. sabaeus	1	GW.boe-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.927579	-14.238382	point	Table S1	C. sabaeus	1	GW.boe-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.920890	-14.239909	point	Table S1	C. sabaeus	1	GW.boe-3	0.8	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.920981	-14.239945	point	Table S1	C. sabaeus	1	GW.boe-3	0.8	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933605	-13.751766	point	Table S1	C. sabaeus	1	GW.boe-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933219	-13.751964	point	Table S1	C. sabaeus	1	GW.boe-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933229	-13.752008	point	Table S1	C. sabaeus	1	GW.boe-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933180	-13.752026	point	Table S1	C. sabaeus	2	GW.boe-4	0.1	origin wild; source Colmonero-Costeira et al. 2024; 2 HVRI, 2 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933241	-13.751948	point	Table S1	C. sabaeus	1	GW.boe-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.933191	-13.751988	point	Table S1	C. sabaeus	1	GW.boe-4	0.1	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932444	-13.756259	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932556	-13.756233	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932493	-13.756258	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932562	-13.756249	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932574	-13.756227	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932548	-13.756235	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932437	-13.756303	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932504	-13.756295	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Boé NP	Guinea-Bissau	11.932544	-13.756337	point	Table S1	C. sabaeus	1	GW.boe-4	0.5	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cantanhez	Guinea-Bissau	11.111478	-15.128143	point	Table S1	C. sabaeus	1	GW.cantanhez	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cantanhez	Guinea-Bissau	11.111486	-15.128148	point	Table S1	C. sabaeus	1	GW.cantanhez	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.645079	-15.250188	point	Table S1	C. sabaeus	1	GW.cufada-lagoons	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.645162	-15.250847	point	Table S1	C. sabaeus	1	GW.cufada-lagoons	0.1	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.649280	-15.111430	point	Table S1	C. sabaeus	1	GW.cufada-lagoons-2	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.600576	-15.087729	point	Table S1	C. sabaeus	1	GW.cufada-lagoons-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.600571	-15.087734	point	Table S1	C. sabaeus	1	GW.cufada-lagoons-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.600552	-15.087933	point	Table S1	C. sabaeus	1	GW.cufada-lagoons-3	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Cufada Lagoons	Guinea-Bissau	11.650172	-15.135876	point	Table S1	C. sabaeus	1	GW.cufada-lagoons-4	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.800455	-14.327705	point	Table S1	C. sabaeus	1	GW.dulombi	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.812565	-14.396407	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.0	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818034	-14.393708	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818199	-14.394055	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818353	-14.394057	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818437	-14.393795	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818366	-14.393722	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		Dulombi NP	Guinea-Bissau	11.818309	-14.393606	point	Table S1	C. sabaeus	1	GW.dulombi-2	0.7	origin wild; source Colmonero-Costeira et al. 2024; 1 HVRI, 1 cyt b
+almeida-2024-caboverde		St Kitts Island (VMRC)				none	text			KN-st-kitts		reference sequences NC_008066 and DQ069713, captive
+almeida-2024-caboverde		Gola Country	Liberia	7.443170	-10.777790	point	Table S1	C. sabaeus	1	LR.gola-country	0.0	CHECK: origin C (captive) here but a ZSM museum skin in haus-2013-mtdna; origin captive; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Podor, Senegal	Mauritania	16.548440	-14.243040	point	Table S1	C. sabaeus	2	MR.podor-senegal-river	0.0	CHECK: country given as Mauritania; Podor town is in Senegal; origin museum; source haus-2013-mtdna; Guschanski et al. 2013; 1 HVRI, 2 cyt b
+almeida-2024-caboverde		Niokolo Koba NP	Senegal	13.075360	-12.722390	point	Table S1	C. sabaeus	1	SN-niokolo-koba.niokolo-koba	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Niokolo Koba NP	Senegal	13.025770	-13.237360	point	Table S1	C. sabaeus	1	SN-niokolo-koba.niokolo-koba-2	0.0	origin wild; source haus-2013-mtdna; 1 cyt b
+almeida-2024-caboverde		Dania Beach, Florida				none	text			US-dania-beach		reference cyt b sequence MZ188967 (Williams et al. 2021); no coordinates
+carvalho-2025-gorongosa		Gorongosa National Park				none	text			MZ-gorongosa		synthesis of a special issue; no new samples
+coetzer-2018-adaptive	C1	Sandveld Nature Reserve, Bloemhof, Free State	South Africa	-27.68167	25.71289	point	Supplementary Table S1	C. pygerythrus	10	ZA-bloemhof.sandveld-bloemhof-free-state	0.0	CHECK: code C1 here is Sandveld/Bloemhof (NW Free State); in turner-2016-southafrica C1 is Parys and Bloemhof is C2; 3 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	NE1	Londolozi Nature Reserve, Mpumalanga	South Africa	-24.79700	31.49931	point	Supplementary Table S1	C. pygerythrus	10	ZA-londolozi.londolozi-mpumalanga	0.0	2 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	NW1	Upington, Northern Cape	South Africa	-28.65306	21.08342	point	Supplementary Table S1	C. pygerythrus	10	ZA-orange-river.upington-northern-cape	0.0	2 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	N1	Polokwane, Limpopo	South Africa	-23.93619	29.47436	point	Supplementary Table S1	C. pygerythrus	10	ZA-polokwane.polokwane-limpopo	0.0	CHECK: Table S1 lists 10 samples here but Table 1 gives 11 (text says 81 in total; Table S1 has 80); 1 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	SC1	Shamwari NR, Dump, EC	South Africa	-33.47831	26.02967	point	Supplementary Table S1	C. pygerythrus	5	ZA-shamwari.shamwari-dump-ec	0.0	CHECK: code SC1 here is Shamwari; in turner-2016-southafrica SC1 is Oribi (KZN) and Shamwari is SC2; 2 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	SC1	Shamwari Nature Reserve, Longlee Lodge, Eastern Cape	South Africa	-33.46711	26.05072	point	Supplementary Table S1	C. pygerythrus	5	ZA-shamwari.shamwari-longlee-lodge-eastern-cape	0.0	CHECK: code SC1 here is Shamwari; in turner-2016-southafrica SC1 is Oribi (KZN) and Shamwari is SC2; converted from degrees-minutes-seconds
+coetzer-2018-adaptive	C2	Soetdoring NR, Free State	South Africa	-28.81022	26.08025	point	Supplementary Table S1	C. pygerythrus	10	ZA-soetdoring.soetdoring-free-state	0.0	CHECK: code C2 here is Soetdoring NR; in turner-2016-southafrica Soetdoring is C3 and C2 is Bloemhof; 2 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	NC1	St. Lucia, KZN (North of Tugela)	South Africa	-28.43950	32.28656	point	Supplementary Table S1	C. pygerythrus	10	ZA-st-lucia.st-lucia-kzn-north-of-tugela	0.4	2 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	NC3	Blythedale Beach, KZN (South of Tugela)	South Africa	-29.37425	31.34803	point	Supplementary Table S1	C. pygerythrus	5	ZA-thorny-park.alize	0.1	1 troop(s); converted from degrees-minutes-seconds
+coetzer-2018-adaptive	NC2	Thorny Park Estate, KZN (South of Tugela)	South Africa	-29.18586	31.44169	point	Supplementary Table S1	C. pygerythrus	5	ZA-thorny-park.thorny-park-estate-1	0.0	1 troop(s); converted from degrees-minutes-seconds
+colmonero-2025-islands		Bissau (bushmeat markets)				none	text			GW-bissau		3 mainland C. sabaeus genomes (Minhós et al. 2013 samples)
+colmonero-2025-islands		Canhabaque Island, Bijagós Archipelago				none	text			GW-canhabaque		Cercopithecus petaurista only; no Chlorocebus
+colmonero-2025-islands		Caravela Island, Bijagós Archipelago				none	text			GW-caravela		Cercopithecus petaurista and C. campbelli only; no Chlorocebus
+colmonero-2025-islands		Ganogo Island, Bijagós Archipelago				none	text			GW-ganogo		1 C. sabaeus genome (pooled with Orango as OIG)
+colmonero-2025-islands		Orango Island, Bijagós Archipelago				none	text			GW-orango		2 C. sabaeus genomes (pooled with Ganogo as OIG)
+colmonero-2025-islands		southern mainland Guinea-Bissau				none	text			GW-south		6 mainland C. sabaeus genomes (Ferreira da Silva et al. 2017 samples); exact provenance unknown
+haus-2013-mtdna		Cubal River, Benguela	Angola	-12.81594	13.65009	point	Table SI	C. cynosuros	1	AO.cubal-river-benguela	0.0	museum specimen (MfN 87998); coordinates approximate from voucher locality; IDs 566; tooth
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.77530	4.60271	error	Table SI	C. sabaeus	1	BF-comoe-leraba		CHECK: longitude lacks minus sign (point falls in Nigeria); almeida-2024 gives -4.60271; IDs 293; feces; coordinates not used: Longitude printed without the minus sign (point falls in Nigeria); almeida-2024-caboverde gives -4.60271.
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.90260	-4.65454	point	Table SI	C. sabaeus	3	BF-comoe-leraba.comoe-leraba	0.0	IDs 268, 269, 271; feces
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.84896	-4.62302	point	Table SI	C. sabaeus	3	BF-comoe-leraba.comoe-leraba-2	0.0	IDs 272, 273, 275; feces
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.85291	-4.61415	point	Table SI	C. sabaeus	1	BF-comoe-leraba.comoe-leraba-3	0.0	IDs 277; feces
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.86992	-4.65626	point	Table SI	C. sabaeus	2	BF-comoe-leraba.comoe-leraba-4	0.0	IDs 279, 281; feces
+haus-2013-mtdna		Comoe Leraba NP	Burkina Faso	9.86207	-4.66974	point	Table SI	C. sabaeus	4	BF-comoe-leraba.comoe-leraba-5	0.0	IDs 283, 284, 285, 286; feces
+haus-2013-mtdna		Buffle Rouge	Burkina Faso	11.30183	1.04397	point	Table SI	C. tantalus	3	BF.buffle-rouge	0.0	IDs 212, 213, 215; feces
+haus-2013-mtdna		FC Deux Bale	Burkina Faso	11.55079	-2.95757	point	Table SI	C. sabaeus	1	BF.fc-deux-bale	0.0	IDs 264; feces
+haus-2013-mtdna		Park D’Arly	Burkina Faso	11.60094	1.39187	point	Table SI	C. tantalus	3	BF.park-darly	0.0	IDs 223, 224, 225; feces
+haus-2013-mtdna		Park D’Arly	Burkina Faso	11.58281	1.46103	point	Table SI	C. tantalus	2	BF.park-darly-2	0.0	IDs 226, 227; feces
+haus-2013-mtdna		Park D’Arly	Burkina Faso	11.58087	1.45781	point	Table SI	C. tantalus	2	BF.park-darly-2	0.4	IDs 228, 233; feces
+haus-2013-mtdna		Ranch Nazinga	Burkina Faso	11.16182	-1.60967	point	Table SI	C. sabaeus	1	BF.ranch-nazinga	0.7	IDs 239; feces
+haus-2013-mtdna		Ranch Nazinga	Burkina Faso	11.15594	-1.61445	point	Table SI	C. sabaeus	1	BF.ranch-nazinga	0.5	IDs 246; feces
+haus-2013-mtdna		Ranch Nazinga	Burkina Faso	11.15547	-1.61030	point	Table SI	C. sabaeus	3	BF.ranch-nazinga	0.0	IDs 254, 255, 256; feces
+haus-2013-mtdna		Ranch Nazinga	Burkina Faso	11.13514	-1.61265	point	Table SI	C. sabaeus	1	BF.ranch-nazinga-2	0.0	IDs 241; feces
+haus-2013-mtdna		Ranch Nazinga	Burkina Faso	11.14870	-1.62334	point	Table SI	C. sabaeus	4	BF.ranch-nazinga-3	0.0	IDs 247, 248, 250, 251; feces
+haus-2013-mtdna		Dschang District	Cameroon	5.39621	9.87775	point	Table SI	C. tantalus	1	CM.dschang-district	0.0	museum specimen (MfN 87395); coordinates approximate from voucher locality; IDs 539; tooth
+haus-2013-mtdna		Lake Chad	Cameroon	12.94512	14.33129	point	Table SI	C. tantalus	1	CM.lake-chad	0.0	museum specimen (MfN 87512); coordinates approximate from voucher locality; IDs 561; tissue
+haus-2013-mtdna		Anseba River	Eritrea	15.70652	38.62617	point	Table SI	C. aethiops	1	ER.anseba-river	0.0	IDs 8; hair
+haus-2013-mtdna		Faulena	Eritrea	14.78750	37.99580	point	Table SI	C. aethiops	1	ER.faulena	0.0	IDs 3; hair
+haus-2013-mtdna		Fil Fil	Eritrea	15.61720	38.97075	point	Table SI	C. aethiops	2	ER.fil-fil	0.0	table-wide: column header reads 'Longitude / Latitude'; values are latitude, longitude; IDs 1, 2; hair
+haus-2013-mtdna		Mt. Bizen	Eritrea	15.33333	39.06194	point	Table SI	C. aethiops	2	ER.mt-bizen	0.0	hair samples via Zoo Asmara; IDs 9, 11; hair
+haus-2013-mtdna		Arba Minch	Ethiopia	6.03850	37.57189	point	Table SI	C. aethiops/C. pygerythrus	1	ET-arba-minch.arba-minch	0.0	IDs 391; feces
+haus-2013-mtdna		Harenna, Bale Mts. NP	Ethiopia	6.75993	39.73711	point	Table SI	C. djamdjamensis	3	ET-bale.harenna-bale-mts	0.0	IDs 319, 320, 323; feces
+haus-2013-mtdna		Sof Omar	Ethiopia	6.91205	40.84583	point	Table SI	C. pygerythrus	1	ET-sof-omar.sof-omar	0.0	IDs 496; feces
+haus-2013-mtdna		Abera, 3200m	Ethiopia	6.44189	38.47116	point	Table SI	C. djamdjamensis	1	ET.abera-3200m	0.0	museum specimen (MfN 35505); coordinates approximate from voucher locality; holotype of djamdjamensis; IDs 529; skin
+haus-2013-mtdna		Bonga	Ethiopia	7.26645	36.23131	point	Table SI	C. aethiops	1	ET.bonga	0.0	IDs 451; feces
+haus-2013-mtdna		Bubbe Kersa	Ethiopia	6.14111	38.73954	point	Table SI	C. djamdjamensis/C. aethiops	1	ET.bubbe-kersa	0.0	IDs 433; feces
+haus-2013-mtdna		Gossa	Ethiopia	6.28349	38.67784	point	Table SI	C. djamdjamensis/C. aethiops	1	ET.gossa	0.0	IDs 436; feces
+haus-2013-mtdna		Jimma	Ethiopia	7.69243	36.80676	point	Table SI	C. aethiops	2	ET.jimma	0.0	IDs 438, 439; feces
+haus-2013-mtdna		Jinka	Ethiopia	5.72704	36.64093	point	Table SI	C. aethiops	1	ET.jinka	0.0	IDs 400; feces
+haus-2013-mtdna		Lake Awassa	Ethiopia	7.04809	38.46210	point	Table SI	C. aethiops	2	ET.lake-awassa	0.0	IDs 330, 331; feces
+haus-2013-mtdna		Malo(Naja), Omo River	Ethiopia	6.58333	36.55000	minute	Table SI	C. matschiei	1	ET.malo-naja-omo-river	0.0	museum specimen (MfN 35509); coordinates approximate from voucher locality; holotype of matschiei; IDs 530; tissue
+haus-2013-mtdna		Menegasha	Ethiopia	8.96569	38.52645	point	Table SI	C. aethiops	2	ET.menegasha	0.0	IDs 484, 485; feces
+haus-2013-mtdna		Roba Butta	Ethiopia	6.81667	40.76667	minute	Table SI	C. aethiops	1	ET.roba-butta	0.0	museum specimen (MfN 87449); coordinates approximate from voucher locality; IDs 546; tooth
+haus-2013-mtdna		Sodore	Ethiopia	8.40321	39.39247	point	Table SI	C. aethiops	1	ET.sodore	0.0	IDs 373; feces
+haus-2013-mtdna		Suksuk River	Ethiopia	7.78830	38.67257	point	Table SI	C. ellenbecki	2	ET.suksuk-river	0.0	museum specimen (MfN 35504, MfN 88754); coordinates approximate from voucher locality; holotype of ellenbecki; paratype of ellenbecki; IDs 528, 567; skin/tissue
+haus-2013-mtdna		Tana	Ethiopia	11.68854	37.32800	point	Table SI	C. aethiops	2	ET.tana	0.0	IDs 316, 317; feces
+haus-2013-mtdna		Woliso	Ethiopia	8.53230	37.98187	point	Table SI	C. aethiops	1	ET.woliso	0.0	IDs 464; feces
+haus-2013-mtdna		Yabello	Ethiopia	4.89596	38.07043	point	Table SI	C. pygerythrus	1	ET.yabello	0.0	IDs 421; feces
+haus-2013-mtdna		Shai Hills RR	Ghana	5.89777	0.06897	point	Table SI	C. tantalus	1	GH-shai-hills.shai-hills-rr	0.0	IDs 203; feces
+haus-2013-mtdna		Shai Hills RR	Ghana	5.89001	0.04382	point	Table SI	C. tantalus	1	GH-shai-hills.shai-hills-rr-2	0.0	IDs 208; feces
+haus-2013-mtdna		Bui NP	Ghana	8.29083	-2.28465	point	Table SI	C. sabaeus	3	GH.bui	0.0	IDs 138, 145, 146; feces
+haus-2013-mtdna		Bui NP	Ghana	8.29114	-2.28431	point	Table SI	C. sabaeus	2	GH.bui	0.1	IDs 139, 142; feces
+haus-2013-mtdna		Bui NP	Ghana	8.29090	-2.28388	point	Table SI	C. sabaeus	1	GH.bui	0.1	IDs 143; feces
+haus-2013-mtdna		Bui NP	Ghana	8.29126	-2.28315	point	Table SI	C. sabaeus	1	GH.bui	0.2	IDs 144; feces
+haus-2013-mtdna		Kalapka RR	Ghana	6.45293	0.38055	point	Table SI	C. tantalus	3	GH.kalapka-rr	0.0	spelled as in paper (Kalakpa RR); IDs 191, 192, 193; feces
+haus-2013-mtdna		Kratshi/Krachi	Ghana	7.80000	-0.05000	approx	Table SI	C. sabaeus	1	GH.kratshi-krachi	0.0	museum specimen (MfN 87496); coordinates approximate from voucher locality; IDs 553; tissue
+haus-2013-mtdna		Mole NP	Ghana	9.26008	-1.86058	point	Table SI	C. sabaeus	1	GH.mole	0.0	IDs 153; feces
+haus-2013-mtdna		Mole NP	Ghana	9.26058	-1.86147	point	Table SI	C. sabaeus	1	GH.mole	0.1	IDs 158; feces
+haus-2013-mtdna		Mole NP	Ghana	9.25183	-1.86105	point	Table SI	C. sabaeus	7	GH.mole	0.9	IDs 166, 167, 168, 169, 170, 171, 172; feces
+haus-2013-mtdna		Mole NP	Ghana	9.25876	-1.84714	point	Table SI	C. sabaeus	3	GH.mole-2	0.0	IDs 160, 161, 165; feces
+haus-2013-mtdna		Charangani	Kenya	0.98333	35.21667	minute	Table SI	C. pygerythrus	1	KE.charangani	0.0	museum specimen (NMK 4836); coordinates approximate from voucher locality; IDs 507; skin
+haus-2013-mtdna		Guaso Njiro River	Kenya	0.31035	37.19262	point	Table SI	C. pygerythrus	1	KE.guaso-njiro-river	0.0	museum specimen (MfN 87411); coordinates approximate from voucher locality; IDs 540; tissue
+haus-2013-mtdna		Kilgoris	Kenya	-1.00541	34.87197	point	Table SI	C. pygerythrus	1	KE.kilgoris	0.0	museum specimen (NMK 6783); coordinates approximate from voucher locality; IDs 513; skin
+haus-2013-mtdna		Sukari Ranch	Kenya	-1.25000	37.10000	approx	Table SI	C. pygerythrus	1	KE.sukari-ranch	0.0	museum specimen (NMK SUK3); coordinates approximate from voucher locality; IDs 504; skin
+haus-2013-mtdna		Gola Country	Liberia	7.44317	-10.77779	point	Table SI	C. sabaeus	1	LR.gola-country	0.0	museum specimen (ZSM 5); coordinates approximate from voucher locality; IDs 520; skin
+haus-2013-mtdna		Podor, Senegal River	Mauritania	16.54844	-14.24304	point	Table SI	C. sabaeus	1	MR.podor-senegal-river	0.0	CHECK: country given as Mauretania; Podor town is in Senegal; museum specimen (MfN 40413); coordinates approximate from voucher locality; IDs 535; tooth
+haus-2013-mtdna		Gashaka Gumpi NP	Nigeria	11.19677	31.73891	error	Table SI	C. tantalus	3	NG-gashaka		CHECK: point falls in Sudan, not Nigeria; values equal Shiwa N'gandu (Zambia) without the minus sign; spelled as in paper (Gashaka Gumti NP); IDs 102, 103, 104; feces; coordinates not used: Table SI gives 11.19677, 31.73891, a point in South Sudan; the values are those of Shiwa N'gandu (Zambia) without the minus sign. Gashaka Gumti NP is in eastern Nigeria.
+haus-2013-mtdna		Niokolo Koba NP	Senegal	13.07536	12.72239	error	Table SI	C. sabaeus	1	SN-niokolo-koba		CHECK: longitude lacks minus sign (point falls in Niger/Nigeria); almeida-2024 gives it negative; IDs 118; feces; coordinates not used: Longitude printed without the minus sign (point falls in Niger/Nigeria); almeida-2024-caboverde gives it negative.
+haus-2013-mtdna		Niokolo Koba NP	Senegal	13.02577	13.23736	error	Table SI	C. sabaeus	1	SN-niokolo-koba		CHECK: longitude lacks minus sign (point falls in Niger/Nigeria); almeida-2024 gives it negative; IDs 120; feces; coordinates not used: Longitude printed without the minus sign (point falls in Niger/Nigeria); almeida-2024-caboverde gives it negative.
+haus-2013-mtdna		Bardera	Somalia	2.33364	42.28266	point	Table SI	C. pygerythrus	1	SO.bardera	0.0	museum specimen (MfN 87445); coordinates approximate from voucher locality; IDs 545; tissue
+haus-2013-mtdna		Bassari	Togo	9.23291	0.76747	point	Table SI	C. tantalus	1	TG.bassari	0.0	museum specimen (MfN 77410); coordinates approximate from voucher locality; IDs 536; skin
+haus-2013-mtdna		Bukoba	Tanzania	-1.32404	31.80739	point	Table SI	C. pygerythrus	1	TZ.bukoba	0.0	museum specimen (MfN 9091); coordinates approximate from voucher locality; IDs 524; skin
+haus-2013-mtdna		Fundo Island, Pemba	Tanzania	-5.05264	39.64780	point	Table SI	C. pygerythrus	1	TZ.fundo-island-pemba	0.0	museum specimen (MfN 26); coordinates approximate from voucher locality; IDs 522; tissue
+haus-2013-mtdna		Iringa	Tanzania	-7.279220	35.738340	point	Table SI	C. pygerythrus	1	TZ.iringa	0.0	IDs 503; feces
+haus-2013-mtdna		Mkulwe	Tanzania	-8.58079	32.31928	point	Table SI	C. pygerythrus	1	TZ.mkulwe	0.0	museum specimen (MfN 87461); coordinates approximate from voucher locality; IDs 549; tooth
+haus-2013-mtdna		Pangani River, middle course	Tanzania	-5.16886	38.35409	point	Table SI	C. pygerythrus	1	TZ.pangani-river-middle-course	0.0	museum specimen (MfN 87557); coordinates approximate from voucher locality; IDs 563; tissue
+haus-2013-mtdna		W of Lake Albert	Uganda	2.21534	31.28184	point	Table SI	C. pygerythrus	1	UG.w-of-lake-albert	0.0	CHECK: west of Lake Albert is DR Congo but country given as Uganda; museum specimen (MfN 87511); coordinates approximate from voucher locality; IDs 560; tissue
+haus-2013-mtdna		Bedford	South Africa	-32.68334	26.08350	minute	Table SI	C. pygerythrus	2	ZA.bedford	0.0	museum specimen (ZFMK 61.269, ZFMK 62.3); coordinates approximate from voucher locality; IDs 75, 78; skin
+haus-2013-mtdna		Loskop Dam NR	South Africa	-25.42158	29.295536	point	Table SI	C. pygerythrus	2	ZA.loskop-dam	0.0	IDs 64, 65; feces
+haus-2013-mtdna		Chunga	Zambia	-15.04440	25.99910	point	Table SI	C. cynosuros	1	ZM.chunga	0.0	IDs 101; feces
+haus-2013-mtdna		Fibwe	Zambia	-12.59050	30.25201	point	Table SI	C. cynosuros	1	ZM.fibwe	0.0	IDs 91; feces
+haus-2013-mtdna		Kasanka NP	Zambia	-12.57276	30.23332	point	Table SI	C. cynosuros	1	ZM.kasanka	0.0	IDs 70; feces
+haus-2013-mtdna		Shiwa N’gandu	Zambia	-11.19677	31.73892	point	Table SI	C. pygerythrus	1	ZM.shiwa-ngandu	0.0	IDs 72; feces
+haus-2013-ychrom		Barbados				none	text			BB-barbados		origin of the PEI C. sabaeus (ID 569)
+haus-2013-ychrom		Comoe-Leraba NP	Burkina Faso	9.90260	-4.65454	point	Table I	C. sabaeus	3	BF-comoe-leraba.comoe-leraba	0.0	IDs 268, 269, 271
+haus-2013-ychrom		Comoe-Leraba NP	Burkina Faso	9.84896	-4.62302	point	Table I	C. sabaeus	1	BF-comoe-leraba.comoe-leraba-2	0.0	IDs 275
+haus-2013-ychrom		Comoe-Leraba NP	Burkina Faso	9.85291	-4.61415	point	Table I	C. sabaeus	1	BF-comoe-leraba.comoe-leraba-3	0.0	IDs 277
+haus-2013-ychrom		Comoe-Leraba NP	Burkina Faso	9.86207	-4.66974	point	Table I	C. sabaeus	3	BF-comoe-leraba.comoe-leraba-5	0.0	IDs 284, 285, 286
+haus-2013-ychrom		Deux Bale Foret	Burkina Faso	11.55079	-2.95757	point	Table I	C. sabaeus	1	BF.fc-deux-bale	0.0	IDs 264
+haus-2013-ychrom		Park D'Arly	Burkina Faso	11.60094	1.39187	point	Table I	C. tantalus	2	BF.park-darly	0.0	IDs 224, 225
+haus-2013-ychrom		Park D'Arly	Burkina Faso	11.58281	1.46103	point	Table I	C. tantalus	1	BF.park-darly-2	0.0	IDs 226
+haus-2013-ychrom		Park D'Arly	Burkina Faso	11.58087	1.45781	point	Table I	C. tantalus	1	BF.park-darly-2	0.4	IDs 233
+haus-2013-ychrom		Ranch Nazinga	Burkina Faso	11.1554	-1.61030	point	Table I	C. sabaeus	1	BF.ranch-nazinga	0.0	CHECK: latitude truncated; same sample (ID 255) is 11.15547 in haus-2013-mtdna; IDs 255
+haus-2013-ychrom		Ranch Nazinga	Burkina Faso	11.15547	-1.61030	point	Table I	C. sabaeus	1	BF.ranch-nazinga	0.0	IDs 256
+haus-2013-ychrom		Ranch Nazinga	Burkina Faso	11.14870	-1.62334	point	Table I	C. sabaeus	1	BF.ranch-nazinga-3	0.0	IDs 247
+haus-2013-ychrom		Paul Ehrlich Institute, Langen				none	text			DE-pei		2 captive males (blood): ID 569 C. sabaeus, ID 571 C. pygerythrus
+haus-2013-ychrom		Sof Omar Caves	Ethiopia	6.91205	40.84583	point	Table I	C. pygerythrus	3	ET-sof-omar.sof-omar	0.0	IDs 491, 492, 496
+haus-2013-ychrom		Bonga	Ethiopia	7.26645	36.23131	point	Table I	C. aethiops	1	ET.bonga	0.0	IDs 451
+haus-2013-ychrom		Shai Hills RR	Ghana	5.89777	0.06897	point	Table I	C. tantalus	1	GH-shai-hills.shai-hills-rr	0.0	IDs 203
+haus-2013-ychrom		Bui NP	Ghana	8.29083	-2.28465	point	Table I	C. sabaeus	1	GH.bui	0.0	IDs 138
+haus-2013-ychrom		Bui NP	Ghana	8.29114	-2.28431	point	Table I	C. sabaeus	2	GH.bui	0.1	IDs 139, 142
+haus-2013-ychrom		Bui NP	Ghana	8.29090	-2.28388	point	Table I	C. sabaeus	1	GH.bui	0.1	IDs 143
+haus-2013-ychrom		Kalapka RR	Ghana	6.45293	0.38055	point	Table I	C. tantalus	1	GH.kalapka-rr	0.0	spelled as in paper (Kalakpa RR); IDs 192
+haus-2013-ychrom		Mole NP	Ghana	9.26008	-1.86058	point	Table I	C. sabaeus	1	GH.mole	0.0	IDs 153
+haus-2013-ychrom		Gashaka Gumti NP	Nigeria	11.19677	31.73892	error	Table I	C. tantalus	1	NG-gashaka		CHECK: point falls in Sudan, not Nigeria; values equal Shiwa N'gandu (Zambia) without the minus sign; IDs 102; table-wide: column header reads 'Longitude latitude'; values are latitude, longitude; coordinates not used: Table I repeats the Gashaka error of haus-2013-mtdna (point in South Sudan).
+haus-2013-ychrom		Niokolo Koba NP	Senegal	13.02577	13.23736	error	Table I	C. sabaeus	1	SN-niokolo-koba		CHECK: longitude lacks minus sign (point falls in Niger/Nigeria); IDs 120; coordinates not used: Longitude printed without the minus sign, as in haus-2013-mtdna.
+henzi-2025-lifehistory		Amboseli				none	text			KE-amboseli		comparison data from the literature only
+henzi-2025-lifehistory		Laikipia				none	text			KE-laikipia		comparison data from the literature only
+henzi-2025-lifehistory		Samara Private Game Reserve, Eastern Cape	South Africa	-32.36667	24.86667	minute	text (Methods)	C. pygerythrus		ZA-samara.samara-private-eastern-cape	0.0	groups RBM, RST (from 2008) and PT (from 2012); 32°22'S 24°52'E
+huang-2015-721genomes		St. Kitts and Nevis				none	text			KN-st-kitts		origin of the 57 wild-caught VRC founders
+huang-2015-721genomes		Vervet Research Colony (UCLA)				none	text			US-vrc		725 pedigreed monkeys sequenced
+jasinska-2017-expression		St. Kitts and Nevis				none	text			KN-st-kitts		origin of the 57 wild-caught VRC founders
+jasinska-2017-expression		Vervet Research Colony (UCLA)				none	text			US-vrc		MRI phenotypes collected before the 2008 move
+jasinska-2017-expression		Wake Forest School of Medicine, North Carolina				none	text			US-vrc		VRC after 2008; tissues from 60 vervets for RNA-seq
+mekonnen-2018-bale	AM	Arba Minch	Ethiopia	6.912052	40.845828	error	Additional file 2	C. pygerythrus x C. aethiops	2	ET-arba-minch		CHECK: coordinates swapped with Sof Omar (6.91205, 40.84583 is Sof Omar in haus-2013-mtdna); CHECK: IDs 391, 393 cited but haus-2013-mtdna Table SI lists only ID 391 at Arba Minch; Haus et al. 2013 sample(s): pyg x aet (C2) 391 - 87/391, 393; coordinates not used: Additional file 2 swaps the coordinates of Arba Minch and Sof Omar (cf. haus-2013-mtdna).
+mekonnen-2018-bale	HR	Harenna	Ethiopia	6.722921	39.741273	point	Additional file 2	C. djamdjamensis	10	ET-bale.harenna	0.0	continuous forest; CHECK: n = 10 here but 12 in main-text Table 1
+mekonnen-2018-bale	SO	Sof Omar	Ethiopia	6.038503	37.571891	error	Additional file 2	C. pygerythrus	1	ET-sof-omar		CHECK: coordinates swapped with Arba Minch (6.03850, 37.57189 is Arba Minch in haus-2013-mtdna); Haus et al. 2013 sample(s): pyg (C6) 496 - 193; coordinates not used: Additional file 2 swaps the coordinates of Arba Minch and Sof Omar (cf. haus-2013-mtdna).
+mekonnen-2018-bale	AF	Afursa	Ethiopia	6.707969	38.717650	point	Additional file 2	C. djamdjamensis	11	ET.afursa	0.0	fragmented forest
+mekonnen-2018-bale	BO	Bokata	Ethiopia	6.278838	38.649832	point	Additional file 2	C. djamdjamensis	6	ET.bokata	0.0	fragmented forest; CHECK: code BO here but BK in Table 1 and Additional file 3
+mekonnen-2018-bale	BN	Bonga	Ethiopia	7.266449	36.231309	point	Additional file 2	C. aethiops	1	ET.bonga	0.0	Haus et al. 2013 sample(s): aet (C2) 451
+mekonnen-2018-bale	EK	Ekuma	Ethiopia	6.793782	38.707582	point	Additional file 2	C. djamdjamensis	11	ET.ekuma	0.0	fragmented forest
+mekonnen-2018-bale	GJ	Gejaba	Ethiopia	6.241420	38.703291	point	Additional file 2	C. djamdjamensis	10	ET.gejaba	0.0	fragmented forest
+mekonnen-2018-bale	GR	Gerbicho	Ethiopia	6.577567	38.486055	point	Additional file 2	C. djamdjamensis	10	ET.gerbicho	0.0	fragmented forest
+mekonnen-2018-bale	JM	Jimma	Ethiopia	7.692432	36.806763	point	Additional file 2	C. aethiops	2	ET.jimma	0.0	Haus et al. 2013 sample(s): aet (C2) 438, 439
+mekonnen-2018-bale	KK	Kokosa	Ethiopia	6.733149	38.801435	point	Additional file 2	C. djamdjamensis	14	ET.kokosa	0.0	fragmented forest
+mekonnen-2018-bale	KL	Kulla	Ethiopia	6.786365	38.679759	point	Additional file 2	C. djamdjamensis	10	ET.kulla	0.0	fragmented forest
+mekonnen-2018-bale	LA	Lake Awassa	Ethiopia	7.048088	38.462103	point	Additional file 2	C. aethiops	1	ET.lake-awassa	0.0	Haus et al. 2013 sample(s): aet (C2) 331
+mekonnen-2018-bale	MN	Menagesha	Ethiopia	8.965695	38.526452	point	Additional file 2	C. aethiops	1	ET.menegasha	0.0	Haus et al. 2013 sample(s): aet (C2) 485
+mekonnen-2018-bale	OD	Odobullu	Ethiopia	6.877215	40.175367	point	Additional file 2	C. djamdjamensis	14	ET.odobullu-2	0.0	continuous forest; table-wide: headers read 'Easting Latitude'/'Northing Longitude'; values are latitude, longitude
+mekonnen-2018-bale	SH	Shedem	Ethiopia	6.812988	39.983206	point	Additional file 2	C. djamdjamensis	10	ET.shedem	0.0	continuous forest
+mekonnen-2018-bale	SD	Sodere	Ethiopia	8.403206	39.392473	point	Additional file 2	C. aethiops	1	ET.sodore	0.0	Haus et al. 2013 sample(s): aet (C2) 373
+mekonnen-2018-bale	WL	Woliso	Ethiopia	8.535796	37.980229	point	Additional file 2	C. aethiops	2	ET.woliso	0.4	CHECK: IDs 463, 464 cited but haus-2013-mtdna Table SI lists only ID 464 at Woliso; Haus et al. 2013 sample(s): aet (C1) 463, 464
+mekonnen-2018-bale	WT	Wotiye	Ethiopia	6.278861	38.686147	point	Additional file 2	C. djamdjamensis	3	ET.wotiye	0.0	fragmented forest
+mekonnen-2018-bale	YB	Yabello	Ethiopia	4.895958	38.070434	point	Additional file 2	C. pygerythrus	1	ET.yabello	0.0	Haus et al. 2013 sample(s): pyg (C2) 421
+mekonnen-2018-bale	YK	Yeko	Ethiopia	6.149111	38.733223	point	Additional file 2	C. djamdjamensis	10	ET.yeko	0.0	fragmented forest
+minkner-2018-skew		Samara Private Game Reserve, Eastern Cape	South Africa	-32.36667	24.86667	minute	text (Methods)	C. pygerythrus	197	ZA-samara.samara-private-eastern-cape	0.0	three habituated groups RST, RBM, PT; 197 individuals genotyped; 32°22'S 24°52'E
+seshadri-2024-bale		Kasane	Botswana	-17.8	25.16	approx	Supplementary Table S1	C. p. pygerythrus	2	BW.kasane	0.0	samples pygerythrus_03, pygerythrus_09
+seshadri-2024-bale		Bangui	Central African Republic	4.3666666667	18.5833333333	minute	Supplementary Table S1	C. tantalus	6	CF.bangui	0.0	samples tantalus_01, tantalus_02, tantalus_03, tantalus_04, tantalus_05, tantalus_06
+seshadri-2024-bale		Awash	Ethiopia	8.8477166667	40.004833333	point	Supplementary Table S1	C. aethiops	2	ET.awash	0.0	samples aethiops_01, aethiops_03
+seshadri-2024-bale		Bensa	Ethiopia	6.4999972	38.8333306	minute	Supplementary Table S1	C. djamdjamensis	1	ET.bensa	0.0	CHECK: Country and Site columns swapped in Table S1 for this row; samples FF (BL32)
+seshadri-2024-bale		Awaasa	Ethiopia	7.0498666667	38.460566667	point	Supplementary Table S1	C. aethiops	2	ET.lake-awassa	0.3	samples aethiops_04, aethiops_05
+seshadri-2024-bale		Lake Tana	Ethiopia	11.595816667	37.407183333	point	Supplementary Table S1	C. aethiops	2	ET.lake-tana	0.0	samples aethiops_02, aethiops_06
+seshadri-2024-bale		Odobullu	Ethiopia	6.919242	40.170578	point	Supplementary Table S1	C. djamdjamensis	1	ET.odobullu	0.0	CHECK: Country and Site columns swapped in Table S1 for this row; samples CF (ODB)
+seshadri-2024-bale		Abuko 2	The Gambia	13.389	-16.6533833333	point	Supplementary Table S1	C. sabaeus	1	GM.abuko-2	0.0	samples sabaeus_02
+seshadri-2024-bale		ITC/Bijilo	The Gambia	13.4351333333	-16.7256333333	point	Supplementary Table S1	C. sabaeus	1	GM.itc-bijilo	0.0	samples sabaeus_05
+seshadri-2024-bale		Janjanburen Camp	The Gambia	13.5436166667	-14.75555	point	Supplementary Table S1	C. sabaeus	2	GM.janjanburen-camp	0.0	samples sabaeus_01, sabaeus_06
+seshadri-2024-bale		Kimana	Kenya	2.794	37.53	error	Supplementary Table S1	C. p. hilgerti	1	KE-kimana		CHECK: latitude lacks minus sign (Kimana is ~2.8 S; turner-2018 gives -2.8000); samples hilgerti_01; coordinates not used: Latitude printed without the minus sign (Kimana is ~2.8 S; turner-2018-morphology gives -2.8000).
+seshadri-2024-bale		Naivasha	Kenya	0.706	36.429	error	Supplementary Table S1	C. p. hilgerti	1	KE-naivasha		CHECK: latitude lacks minus sign (Naivasha is ~0.7 S; turner-2018 gives -0.7172); samples hilgerti_04; coordinates not used: Latitude printed without the minus sign (Naivasha is ~0.7 S; turner-2018-morphology gives -0.7172).
+seshadri-2024-bale		Samburu	Kenya	0.623	37.47	point	Supplementary Table S1	C. p. hilgerti	1	KE.samburu	0.0	samples hilgerti_03
+seshadri-2024-bale		Unkown tanzania	Tanzania	-7	35	degree	Supplementary Table S1	C. p. hilgerti	1	TZ.unkown-tanzania	0.0	locality unknown; whole-degree placeholder; samples hilgerti_05
+seshadri-2024-bale		Orange River Valley	South Africa	-30.6341666667	25.4869444444	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-gariep.orange-river-valley	0.0	samples pygerythrus_12
+seshadri-2024-bale		Southey Farm	South Africa	-30.6066666667	25.4463888889	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-gariep.southey-farm	0.0	samples pygerythrus_08
+seshadri-2024-bale		Kwela Lodge	South Africa	-29.4943888889	30.3605833333	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-kwela.kwela-lodge	0.0	CHECK: longitude 30.36 vs 31.3600 in turner-2018 for the same lodge; possible typo; samples pygerythrus_05
+seshadri-2024-bale		Parys Country Estate	South Africa	-26.8938611111	27.4584166667	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-parys.parys-country-estate	0.0	samples pygerythrus_10
+seshadri-2024-bale		Riverside Wildlife Center	South Africa	-23.7806388889	30.4329722222	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-riverside.riverside-wildlife-center	0.0	samples pygerythrus_04
+seshadri-2024-bale		Alize	South Africa	-29.3746666667	31.349	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-thorny-park.alize	0.0	samples pygerythrus_01
+seshadri-2024-bale		Alize	South Africa	-29.374667	31.349	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-thorny-park.alize	0.0	same point as the pygerythrus_01 row, rounded to 6 decimals; samples pygerythrus_02
+seshadri-2024-bale		Thorny Park Estate-1	South Africa	-29.1858611111	31.4416944444	point	Supplementary Table S1	C. p. pygerythrus	1	ZA-thorny-park.thorny-park-estate-1	0.0	samples pygerythrus_14
+seshadri-2024-bale		Bushman Sands GR	South Africa	-33.2936111111	26.1483333333	point	Supplementary Table S1	C. p. pygerythrus	1	ZA.bushman-sands	0.0	samples pygerythrus_06
+seshadri-2024-bale		Camp Anerley	South Africa	-30.6697777778	30.5076388889	point	Supplementary Table S1	C. p. pygerythrus	1	ZA.camp-anerley	0.0	samples pygerythrus_13
+seshadri-2024-bale		Seula Zimbili	South Africa	-29.2078333333	31.4242222222	point	Supplementary Table S1	C. p. pygerythrus	1	ZA.seula-zimbili	0.0	samples pygerythrus_07
+seshadri-2024-bale		Sidbury Club	South Africa	-33.5025	26.1311111111	point	Supplementary Table S1	C. p. pygerythrus	1	ZA.sidbury-club	0.0	samples pygerythrus_11
+seshadri-2024-bale		Kafue	Zambia	-14.942733333	25.906016667	point	Supplementary Table S1	C. cynosuros	2	ZM.kafue	0.0	samples cynosuros_01, cynosuros_06
+seshadri-2024-bale		Livingstone	Zambia	-17.884633333	25.83925	point	Supplementary Table S1	C. cynosuros	2	ZM.livingstone	0.0	samples cynosuros_04, cynosuros_05
+seshadri-2024-bale		Lusaka	Zambia	-15.4	28.3	approx	Supplementary Table S1	C. cynosuros	2	ZM.lusaka	0.0	samples cynosuros_02, cynosuros_03
+svardal-2017-hybridization		Barbados				none	text			BB-barbados		Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+svardal-2017-hybridization		Nevis				none	text			KN-nevis		Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+svardal-2017-hybridization		St. Kitts				none	text			KN-st-kitts		Caribbean C. sabaeus genomes; sites only in Supplementary Data 1 (not available)
+turner-2016-southafrica		Baviaanskloof (Eastern Cape)				none	text			ZA-baviaanskloof		site SC4, Table 3; n = 9 (Table 4)
+turner-2016-southafrica		North-Western Free State, on Vaal River (Bloemhof)				none	text			ZA-bloemhof		site C2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica		Mpumalanga Highveld, above escarpment (Blyde River)				none	text			ZA-blyde		site NE2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica		Southern Free State, Gariep dam area				none	text			ZA-gariep		site C4, Table 3; n = 11 (Table 4)
+turner-2016-southafrica		Kimberley, Northern Cape				none	text			ZA-kimberley		site NW2, Table 3; n = 4 (Table 4)
+turner-2016-southafrica		Mpumalanga Lowveld, below escarpment				none	text			ZA-lowveld		site NE1, Table 3; n = 3 (Table 4)
+turner-2016-southafrica		NMMU Campus (Eastern Cape)				none	text			ZA-nmmu		site SC3, Table 3; n = 5 (Table 4)
+turner-2016-southafrica		Orange River, Northern Cape				none	text			ZA-orange-river		site NW1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica		Oribi (KwaZulu-Natal)				none	text			ZA-oribi		site SC1, Table 3; n = 4 (Table 4)
+turner-2016-southafrica		Northern Free State, on Vaal River (Parys)				none	text			ZA-parys		site C1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica		Central Limpopo Province (Polokwane)				none	text			ZA-polokwane		site N1, Table 3; n = 8 (Table 4)
+turner-2016-southafrica		Shamwari (Eastern Cape)				none	text			ZA-shamwari		site SC2, Table 3; n = 6 (Table 4)
+turner-2016-southafrica		Central Free State (Soetdoring NR)				none	text			ZA-soetdoring		site C3, Table 3; n = 4 (Table 4)
+turner-2016-southafrica		St Lucia (KwaZulu-Natal)				none	text			ZA-st-lucia		site NC1, Table 3; n = 10 (Table 4)
+turner-2016-southafrica		Thorny Park / Blythdale (KwaZulu-Natal)				none	text			ZA-thorny-park		site NC2, Table 3; n = 5 (Table 4)
+turner-2016-southafrica		Tsolwana NR (Eastern Cape)				none	text			ZA-tsolwana		site SC5, Table 3; CHECK: listed in Table 3 but absent from Table 4 (no haplotype data)
+turner-2016-stkitts-size		St Kitts Biomedical Research Foundation				none	text			KN-sbrf		49 captive wild-born adults measured (11 males, 38 females)
+turner-2016-stkitts-size		St. Kitts (wild, forested trapping locations)				none	text			KN-st-kitts		54 wild adults measured (25 males, 29 females); sites not named
+turner-2018-morphology		Awash	Ethiopia	8.9917	40.1632	point	Table 1	Ch. aethiops		ET.awash-2	0.0	altitude 925 m
+turner-2018-morphology		Hawaasa	Ethiopia	7.0504	38.4955	point	Table 1	Ch. aethiops		ET.hawaasa	0.0	region Non-Awash; altitude 1712 m
+turner-2018-morphology		Lake Tana	Ethiopia	12.0266	37.0266	point	Table 1	Ch. aethiops		ET.lake-tana-2	0.0	CHECK: latitude and longitude share the decimals .0266; possible copy error; region Non-Awash; altitude 2102 m
+turner-2018-morphology		Kimana	Kenya	-2.8000	37.5333	minute	Table 1	Ch. p. hilgerti		KE-kimana.kimana	0.0	altitude 1277 m
+turner-2018-morphology		Naivasha	Kenya	-0.7172	36.4310	point	Table 1	Ch. p. hilgerti		KE-naivasha.naivasha	0.0	altitude 1901 m
+turner-2018-morphology		Mosiro	Kenya	-1.4833	36.1000	minute	Table 1	Ch. p. hilgerti		KE.mosiro	0.0	altitude 1302 m
+turner-2018-morphology		Samburu	Kenya	1.2571	37.1768	point	Table 1	Ch. p. hilgerti		KE.samburu-2	0.0	altitude 1181 m
+turner-2018-morphology		Nevis	Saint Kitts and Nevis	17.1554	-62.5796	point	Table 1	Ch. sabaeus		KN-nevis.nevis	0.0	altitude 355 m
+turner-2018-morphology		St. Kitts	Saint Kitts and Nevis	17.3578	-62.7830	point	Table 1	Ch. sabaeus		KN-st-kitts.st-kitts	0.0	altitude 155 m
+turner-2018-morphology		Sandveld Nature Reserve 1	South Africa	-27.6761	25.6817	point	Table 1	Ch. p. pygerythrus		ZA-bloemhof.sandveld-1	0.0	region Free State; altitude 1240 m
+turner-2018-morphology		Sandveld Nature Reserve 1	South Africa	-27.6757	25.6825	point	Table 1	Ch. p. pygerythrus		ZA-bloemhof.sandveld-1	0.1	region Free State; altitude 1240 m
+turner-2018-morphology		Sandveld Nature Reserve 1	South Africa	-27.7460	25.7686	point	Table 1	Ch. p. pygerythrus		ZA-bloemhof.sandveld-1-2	0.0	region Free State; altitude 1242 m
+turner-2018-morphology		Sandveld Nature Reserve 1	South Africa	-27.6811	25.7125	point	Table 1	Ch. p. pygerythrus		ZA-bloemhof.sandveld-bloemhof-free-state	0.1	region Free State; altitude 1240 m
+turner-2018-morphology		Blyde River Canyon, Mpumalanga				none	text			ZA-blyde		trapping near tourist resorts (text); probably the Blyde Resort row of Table 1
+turner-2018-morphology		Blyde Resort	South Africa	-24.5807	30.7723	point	Table 1	Ch. p. pygerythrus		ZA-blyde.blyde-resort	0.0	region Mpumalanga; altitude 1184 m
+turner-2018-morphology		Potholes	South Africa	-24.5807	30.7723	point	Table 1	Ch. p. pygerythrus		ZA-blyde.blyde-resort	0.0	region Mpumalanga; altitude 1184 m
+turner-2018-morphology		!Gariep Dam Nature Reserve	South Africa	-30.6008	25.4945	point	Table 1	Ch. p. pygerythrus		ZA-gariep.gariep-dam	0.0	region Free State; altitude 1367 m
+turner-2018-morphology		Orange River Guest Farm (!Gariep Dam)	South Africa	-30.6342	25.4869	point	Table 1	Ch. p. pygerythrus		ZA-gariep.orange-river-valley	0.0	region Free State; altitude 1296 m
+turner-2018-morphology		Fishery (!Gariep Dam)	South Africa	-30.6067	25.4464	point	Table 1	Ch. p. pygerythrus		ZA-gariep.southey-farm	0.0	region Free State; altitude 1206 m
+turner-2018-morphology		Southford Farm (!Gariep Dam)	South Africa	-30.6067	25.4464	point	Table 1	Ch. p. pygerythrus		ZA-gariep.southey-farm	0.0	region Free State; altitude 1206 m
+turner-2018-morphology		Waschbank (!Gariep Dam)	South Africa	-30.6167	25.4622	point	Table 1	Ch. p. pygerythrus		ZA-gariep.waschbank-gariep-dam	0.0	region Free State; altitude 1206 m
+turner-2018-morphology		Kwela Lodge	South Africa	-29.4911	31.3600	error	Table 1	Ch. p. pygerythrus		ZA-kwela		CHECK: seshadri-2024-bale gives longitude 30.3605833 for Kwela Lodge; 31.3600 is ~10 km offshore at this latitude; region KwaZulu-Natal; altitude 24 m; coordinates not used: Longitude 31.36 lies about 10 km offshore; seshadri-2024-bale gives 30.36058 for the same lodge.
+turner-2018-morphology		Londolozi, Mpumalanga				none	text			ZA-londolozi		trapping near tourist resorts (text); not in Table 1
+turner-2018-morphology		NMMU	South Africa	-34.0010	25.6715	point	Table 1	Ch. p. pygerythrus		ZA-nmmu.nmmu	0.0	region Eastern Cape; altitude 29 m
+turner-2018-morphology		Druiswater/Kanoneiland	South Africa	-28.6552	21.0847	point	Table 1	Ch. p. pygerythrus		ZA-orange-river.upington-northern-cape	0.3	region Northern Cape; altitude 768 m
+turner-2018-morphology		Oribi Gorge	South Africa	-30.6910	30.2925	point	Table 1	Ch. p. pygerythrus		ZA-oribi.oribi-gorge	0.0	region KwaZulu-Natal; altitude 427 m
+turner-2018-morphology		Parys Country Estate	South Africa	-26.8939	27.4909	point	Table 1	Ch. p. pygerythrus		ZA-parys.parys-country-estate-2	0.0	region Free State; altitude 1429 m
+turner-2018-morphology		Riverside Wildlife Rehabilitation Centre, Limpopo				none	text			ZA-riverside		well-sampled rehabilitation-centre animals (text); not in Table 1
+turner-2018-morphology		Conningly (Shamwari GR)	South Africa	-33.4089	26.1011	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.conningly-shamwari	0.0	region Eastern Cape; altitude 338 m
+turner-2018-morphology		Doringkom (Shamwari GR)	South Africa	-33.2881	26.0314	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.doringkom-shamwari	0.0	region Eastern Cape; altitude 400 m
+turner-2018-morphology		Harden Lodge (Shamwari GR)	South Africa	-33.4736	26.0422	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.harden-lodge-shamwari	0.0	region Eastern Cape; altitude 231 m
+turner-2018-morphology		Ravine (Shamwari GR)	South Africa	-33.4936	26.0067	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.ravine-shamwari	0.0	region Eastern Cape; altitude 261 m
+turner-2018-morphology		Osfontein (Shamwari GR)	South Africa	-33.4783	26.0297	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.shamwari-dump-ec	0.0	region Eastern Cape; altitude 245 m
+turner-2018-morphology		Longlee Lodge (Shamwari GR)	South Africa	-33.4667	26.0508	point	Table 1	Ch. p. pygerythrus		ZA-shamwari.shamwari-longlee-lodge-eastern-cape	0.0	region Eastern Cape; altitude 228 m
+turner-2018-morphology		Soetdoring Nature Reserve 1	South Africa	-28.8219	26.0594	point	Table 1	Ch. p. pygerythrus		ZA-soetdoring.soetdoring-1	0.0	region Free State; altitude 1262 m
+turner-2018-morphology		Soetdoring Nature Reserve 2	South Africa	-28.8219	26.0594	point	Table 1	Ch. p. pygerythrus		ZA-soetdoring.soetdoring-1	0.0	region Free State; altitude 1262 m
+turner-2018-morphology		Futululu	South Africa	-28.4389	32.2823	point	Table 1	Ch. p. pygerythrus		ZA-st-lucia.st-lucia-kzn-north-of-tugela	0.0	region KwaZulu-Natal; altitude 48 m
+turner-2018-morphology		Maurann Farm	South Africa	-28.4389	32.2823	point	Table 1	Ch. p. pygerythrus		ZA-st-lucia.st-lucia-kzn-north-of-tugela	0.0	region KwaZulu-Natal; altitude 48 m
+turner-2018-morphology		Alize, Blythedale Beach	South Africa	-29.3747	31.3489	point	Table 1	Ch. p. pygerythrus		ZA-thorny-park.alize	0.0	region KwaZulu-Natal; altitude 21 m
+turner-2018-morphology		Thorny Park Estate	South Africa	-29.1858	31.4417	point	Table 1	Ch. p. pygerythrus		ZA-thorny-park.thorny-park-estate-1	0.0	region KwaZulu-Natal; altitude 40 m
+turner-2018-morphology		Tslowane	South Africa	-32.1834	26.5020	point	Table 1	Ch. p. pygerythrus		ZA-tsolwana.tslowane	0.0	region Eastern Cape; altitude 1407 m
+turner-2018-morphology		Bayethe Lodge (Kwantu GR)	South Africa	-33.3995	26.1811	point	Table 1	Ch. p. pygerythrus		ZA.bayethe-lodge-kwantu	0.0	region Eastern Cape; altitude 442 m
+turner-2018-morphology		Benfontein	South Africa	-28.8245	24.8201	point	Table 1	Ch. p. pygerythrus		ZA.benfontein	0.0	region Northern Cape; altitude 1177 m
+turner-2018-morphology		Bird Sanctuary	South Africa	-23.8962	29.4486	point	Table 1	Ch. p. pygerythrus		ZA.bird-sanctuary	0.0	region Limpopo; altitude 1257 m
+turner-2018-morphology		Bukela	South Africa	-33.5722	26.1239	point	Table 1	Ch. p. pygerythrus		ZA.bukela	0.0	region Eastern Cape; altitude 253 m
+turner-2018-morphology		Bushman Sands	South Africa	-33.2936	26.1483	point	Table 1	Ch. p. pygerythrus		ZA.bushman-sands	0.0	region Eastern Cape; altitude 313 m
+turner-2018-morphology		Anerley	South Africa	-30.6697	30.5078	point	Table 1	Ch. p. pygerythrus		ZA.camp-anerley	0.0	region KwaZulu-Natal; altitude 14 m
+turner-2018-morphology		Dronfield	South Africa	-28.7379	24.7627	point	Table 1	Ch. p. pygerythrus		ZA.dronfield	0.0	region Northern Cape; altitude 1233 m
+turner-2018-morphology		Geelhoutbos	South Africa	-33.7692	24.0988	point	Table 1	Ch. p. pygerythrus		ZA.geelhoutbos	0.0	region Eastern Cape; altitude 369 m
+turner-2018-morphology		Rooiplatt	South Africa	-33.7692	24.0988	point	Table 1	Ch. p. pygerythrus		ZA.geelhoutbos	0.0	region Eastern Cape; altitude 369 m
+turner-2018-morphology		Intaka Lodge	South Africa	-33.5708	26.6025	point	Table 1	Ch. p. pygerythrus		ZA.intaka-lodge	0.0	region Eastern Cape; altitude 276 m
+turner-2018-morphology		Lapa Reserve	South Africa	-23.9006	28.3170	point	Table 1	Ch. p. pygerythrus		ZA.lapa-reserve	0.0	region Limpopo; altitude 1176 m
+turner-2018-morphology		Leeuwenbosch	South Africa	-33.5364	26.0694	point	Table 1	Ch. p. pygerythrus		ZA.leeuwenbosch	0.0	region Eastern Cape; altitude 269 m
+turner-2018-morphology		Loristo	South Africa	-25.8116	28.3040	point	Table 1	Ch. p. pygerythrus		ZA.loristo	0.0	region Gauteng; altitude 1424 m
+turner-2018-morphology		Woodhill	South Africa	-25.8116	28.3040	point	Table 1	Ch. p. pygerythrus		ZA.loristo	0.0	region Gauteng; altitude 1424 m
+turner-2018-morphology		Pine Lodge	South Africa	-34.0101	25.6887	point	Table 1	Ch. p. pygerythrus		ZA.pine-lodge	0.0	region Eastern Cape; altitude 13 m
+turner-2018-morphology		Rietfontein	South Africa	-33.5503	26.1247	point	Table 1	Ch. p. pygerythrus		ZA.rietfontein	0.0	region Eastern Cape; altitude 253 m
+turner-2018-morphology		Seula Zimbili	South Africa	-29.2078	31.4242	point	Table 1	Ch. p. pygerythrus		ZA.seula-zimbili	0.0	region KwaZulu-Natal; altitude 89 m
+turner-2018-morphology		Sibuya	South Africa	-33.6308	26.6444	point	Table 1	Ch. p. pygerythrus		ZA.sibuya	0.0	region Eastern Cape; altitude 15 m
+turner-2018-morphology		Sidbury Club	South Africa	-33.5025	26.1311	point	Table 1	Ch. p. pygerythrus		ZA.sidbury-club	0.0	region Eastern Cape; altitude 196 m
+turner-2018-morphology		Splitting Image	South Africa	-33.3975	26.2933	point	Table 1	Ch. p. pygerythrus		ZA.splitting-image	0.0	region Eastern Cape; altitude 455 m
+turner-2018-morphology		Stellenhof (Addo)	South Africa	-33.5497	26.7083	point	Table 1	Ch. p. pygerythrus		ZA.stellenhof-addo	0.0	region Eastern Cape; altitude 266 m
+turner-2018-morphology		Swadini	South Africa	-24.5170	30.8100	point	Table 1	Ch. p. pygerythrus		ZA.swadini	0.0	region Mpumalanga; altitude 606 m
+turner-2018-morphology		Zinkwazi Lagoon Lodge	South Africa	-29.2769	31.4397	point	Table 1	Ch. p. pygerythrus		ZA.zinkwazi-lagoon-lodge	0.0	region KwaZulu-Natal; altitude 22 m
+warren-2015-genome		St. Kitts (seven locations)				none	text			KN-st-kitts		21 feral vervets for MHC typing; locations not named
+warren-2015-genome		Vervet Research Colony				none	text			US-vrc		reference animal 1994-021 and six structural-variant genomes

@@ -1,0 +1,23 @@
+# Carvalho et al. 2025: the primates of Gorongosa National Park, Mozambique (special-issue introduction; vervets as C. p. pygerythrus)
+
+- **Citation:** [Carvalho et al., 2025](https://doi.org/10.1002/ajpa.70143). The Primates of Gorongosa National Park, Mozambique. *American Journal of Biological Anthropology*.
+- **DOI:** 10.1002/ajpa.70143
+- **Species:** Vervets as *Chlorocebus pygerythrus pygerythrus* (six-species scheme C. pygerythrus). The park's other primates: *Papio ursinus griseipes* (grayfoot chacma baboon, with yellow-baboon affinities), *Cercopithecus mitis erythrarchus* (samango / Stairs's white-collared monkey), *Otolemur crassicaudatus*, *Paragalago granti*; *Galago moholi* only historically (two 1955 specimens near Vila Gorongosa).
+- **Population / site:** Gorongosa National Park, central Mozambique (~4000 km², plus a 5400 km² Sustainable Development Zone), at the southern end of the East African Rift. Features named: Mount Gorongosa (1863 m), Lake Urema and its floodplain (Urema Graben), the Midland miombo region, the Cheringoma Plateau, the Zambezi (north) and Púnguè (south) rivers, Chitengo (park headquarters); Levas Flores forestry concession and the Catapu area just outside the park (baboon studies). No coordinates given.
+- **Sites:** `MZ-gorongosa`
+- **Data:** None new: an introduction and synthesis of an *AJBA* special issue (eight research papers) on primate adaptations in Gorongosa. It reviews park history and ecology, the 2024 aerial census and camera-trap results, and summarises the issue's papers.
+- **Methods:** Narrative review.
+- **Main findings:**
+  1. Vervet content is limited. Vervets are abundant and widespread in parts of the park, locally called "macaco de cara preta". Research in Gorongosa (from 2016, Paleo-Primate Project Gorongosa) is described as the first systematic study of vervets in Mozambique (Beardmore-Herd et al. 2025).
+  2. Camera-trap data south of Lake Urema detect vervets (and samangos and bushbabies) at lower rates than baboons, which are the most frequently detected mammal there (Gaynor et al. 2021).
+  3. Cyclone Idai (15 March 2019): Beardmore-Herd et al. tracked baboons and vervets with camera traps before and after. Baboons shifted to less-flooded areas within a month; the vervet sample was too small for reliable conclusions; overall primate abundance did not decline.
+  4. Background on vervets as given by the authors: semi-terrestrial skeletal traits (relatively long radio-ulnae and tibiae) and a proposed model for ancestral cercopithecoids; genus origin in east/central Africa over half a million years ago with *C. pygerythrus* expanding south around 265 ka (cited to turner-2018-morphology, which itself draws on genomic studies); *Chlorocebus* fossils from Asbole, Ethiopia, about 600 ka (frost-2007-asbole).
+  5. Ecosystem context: highly seasonal and heterogeneous. Lake Urema ranged from about 10 km² (dry) to 200 km² (wet) in the 1960s–70s, and up to 780 km² of the Rift floor can flood. Rainfall is ~840 mm on the valley floor (1200 mm in 2014, 688 mm in 2015) and >2000 mm on Mount Gorongosa. Termite-mound thickets act as refuges used by baboons and vervets during floods. About 90% of large mammals were lost in the 1977–1992 civil war and have recovered since 2007; the 2024 census counted 110,513 larger mammals and 229 baboon troops. The authors present Gorongosa as an analogue for early hominin environments.
+  6. The other issue papers are on baboons (terrestriality, bark-stripping traditions, sleeping sites, object manipulation, male greetings, and genomics showing introgression from eastern Tanzanian yellow baboons into Gorongosa chacmas) and on historical galago specimens in Lisbon.
+- **Caveats / notes:**
+  - An editorial overview with no vervet data of its own; useful mainly as a pointer to Gorongosa as a new vervet study site in Mozambique and to Beardmore-Herd et al. 2025 (not in papers.tsv).
+  - The abstract says the issue covers the genomics of baboons and vervets, but the paper summaries describe genomic work only on baboons (our note).
+  - Gorongosa baboon content is more relevant to the baboon-expert skill. Vervet morphology context: turner-2018-morphology.
+- **Topics:** Gorongosa National Park, Mozambique, vervet, Chlorocebus pygerythrus pygerythrus, primate community, camera traps, Cyclone Idai, Lake Urema, seasonality, floodplain, termite mounds, ecosystem recovery, special issue, Paleo-Primate Project Gorongosa, samango monkey, galago, chacma baboon, hominin palaeoenvironment analogue, Asbole fossil
+- **Source read:** full text (PMC, published version; open access)
+- **Summary written:** 2026-12-18

@@ -1,0 +1,46 @@
+id	name	kind	country	query	match	aliases	note
+ZA-samara	Samara Private Game Reserve	area	South Africa	Samara Private Game Reserve	samara	Samara	Long-term study site of habituated wild vervets (groups RBM, RST, PT), Eastern Cape; semi-arid.
+US-vrc	Vervet Research Colony (Wake Forest)	captive	United States	Wake Forest School of Medicine	vervet research colony|wake forest|\bvrc\b	VRC; Wake Forest; UCLA (sample repository)	Pedigreed captive colony of St Kitts and Nevis origin (57 founders); not a wild population. Reference genome animal.
+KN-sbrf	St Kitts Biomedical Research Foundation	captive	Saint Kitts and Nevis		biomedical research foundation	SKBRF	Captive vervets on St Kitts, source of captive animals in Turner et al. 2016b.
+KN-st-kitts	St Kitts	area	Saint Kitts and Nevis	Saint Kitts	s(ain)?t\.? kitts	St. Kitts; Saint Kitts	Introduced West African C. sabaeus; feral island population.
+KN-nevis	Nevis	area	Saint Kitts and Nevis	Nevis	^nevis	Nevis	Introduced C. sabaeus; likely founded from St Kitts (Svardal et al. 2017).
+BB-barbados	Barbados	area	Barbados	Barbados	barbados		Introduced C. sabaeus; independent founding from St Kitts/Nevis (Svardal et al. 2017).
+US-dania-beach	Dania Beach, Florida	area	United States	Dania Beach	dania beach		Introduced free-ranging vervet population (Florida).
+DE-pei	Paul Ehrlich Institute, Langen	captive	Germany	Paul-Ehrlich-Institut	paul ehrlich	PEI	Captive animals (sample source); not a wild population.
+GW-orango	Orango Island, Bijagós Archipelago	area	Guinea-Bissau	Orango Island	orango		Island green monkey population (Colmonero-Costeira et al. 2025).
+GW-ganogo	Ganogo Island, Bijagós Archipelago	area	Guinea-Bissau	Ganogo	ganogo		Island green monkey population (Colmonero-Costeira et al. 2025).
+GW-canhabaque	Canhabaque Island, Bijagós Archipelago	area	Guinea-Bissau	Canhabaque	canhabaque	Roxa	Bijagós island; no Chlorocebus reported.
+GW-caravela	Caravela Island, Bijagós Archipelago	area	Guinea-Bissau	Caravela	caravela		Bijagós island; no Chlorocebus reported.
+GW-bissau	Bissau (bushmeat markets)	area	Guinea-Bissau	Bissau	^bissau		Market samples; geographic origin of animals uncertain.
+MZ-gorongosa	Gorongosa National Park	area	Mozambique	Gorongosa National Park	gorongosa		Paleo-Primate Project Gorongosa; vervets and baboons.
+KE-amboseli	Amboseli	area	Kenya	Amboseli National Park	amboseli		Long-term vervet field site (comparison data only in the summarised papers).
+KE-laikipia	Laikipia	area	Kenya	Laikipia County	laikipia		Vervet field site (comparison data only in the summarised papers).
+ET-bale	Bale Mountains National Park	area	Ethiopia	Bale Mountains National Park	bale m|harenna	Harenna	Bale monkey continuous-forest (CF) range.
+ET-sof-omar	Sof Omar	area	Ethiopia	Sof Omar Caves	sof omar		Vervet (C. pygerythrus, mtDNA clade C6) east of the Bale Mountains.
+GH-shai-hills	Shai Hills Resource Reserve (Accra plains)	area	Ghana	Shai Hills Resource Reserve	shai hills	Accra plains	C. tantalus with C. sabaeus mtDNA west of the Volta.
+ZA-polokwane	Polokwane, central Limpopo	area	South Africa	Polokwane	polokwane	N1 (Turner 2016a)	
+ZA-kimberley	Kimberley, Northern Cape	area	South Africa	Kimberley	kimberley	NW2 (Turner 2016a)	
+ZA-blyde	Blyde River, Mpumalanga	area	South Africa	Blyde River Canyon	blyde	NE2 (Turner 2016a)	
+ZA-parys	Parys, northern Free State	area	South Africa	Parys	parys	C1 (Turner 2016a)	
+ZA-bloemhof	Bloemhof / Sandveld Nature Reserve	area	South Africa	Sandveld Nature Reserve	bloemhof|sandveld	C2 (Turner 2016a); C1 (Coetzer 2018)	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-soetdoring	Soetdoring Nature Reserve	area	South Africa	Soetdoring Nature Reserve	soetdoring	C3 (Turner 2016a); C2 (Coetzer 2018)	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-gariep	!Gariep Dam area	area	South Africa	Gariep Dam	gariep	C4 (Turner 2016a)	
+ZA-oribi	Oribi Gorge	area	South Africa	Oribi Gorge Nature Reserve	oribi	SC1 (Turner 2016a)	
+ZA-st-lucia	St Lucia, KwaZulu-Natal	area	South Africa	St Lucia, KwaZulu-Natal	s(ain)?t\.? lucia	NC1 (Turner 2016a)	
+ZA-thorny-park	Thorny Park / Blythedale, KwaZulu-Natal	area	South Africa	Blythedale	thorny park|blythe?dale	NC2 (Turner 2016a)	
+ZA-shamwari	Shamwari Game Reserve	area	South Africa	Shamwari Game Reserve	shamwari	SC2 (Turner 2016a); SC1 (Coetzer 2018)	Codes differ between Turner 2016a and Coetzer 2018.
+ZA-baviaanskloof	Baviaanskloof	area	South Africa	Baviaanskloof Mega Reserve	baviaanskloof		
+ZA-nmmu	NMMU campus, Port Elizabeth	area	South Africa	Nelson Mandela University	nmmu		
+ZA-tsolwana	Tsolwana Nature Reserve	area	South Africa	Tsolwana Nature Reserve	tsolwana|tslowane	SC5 (Turner 2016a)	
+ZA-londolozi	Londolozi, Mpumalanga	area	South Africa	Londolozi	londolozi		
+ZA-riverside	Riverside Wildlife Rehabilitation Centre, Limpopo	area	South Africa		riverside wildlife		Rehabilitation centre animals (Turner 2018).
+ZA-orange-river	Orange River valley, Northern Cape	area	South Africa		upington|kanoneiland|druiswater	NW1 (Turner 2016a)	Region; coordinate from the sampling sites assigned to it.
+ZA-lowveld	Mpumalanga Lowveld (below the escarpment)	area	South Africa		lowveld	NE1 (Turner 2016a)	Region named without coordinates.
+GW-south	Southern mainland Guinea-Bissau	area	Guinea-Bissau				Region named without coordinates (mainland comparison samples, Colmonero-Costeira et al. 2025).
+SN-niokolo-koba	Niokolo-Koba National Park	area	Senegal	Niokolo-Koba National Park	niokolo		
+BF-comoe-leraba	Comoé-Léraba reserve	area	Burkina Faso	Comoé-Léraba	comoe.?leraba		
+NG-gashaka	Gashaka Gumti National Park	area	Nigeria	Gashaka Gumti National Park	gashaka	Gashaka Gumpi	Published coordinates are wrong (see corrections).
+KE-kimana	Kimana	area	Kenya	Kimana	kimana		
+KE-naivasha	Lake Naivasha	area	Kenya	Lake Naivasha	naivasha		
+ET-arba-minch	Arba Minch	area	Ethiopia	Arba Minch	arba minch		
+ZA-kwela	Kwela Lodge, KwaZulu-Natal	area	South Africa		kwela		Published longitudes differ by 1 degree between papers (see corrections).

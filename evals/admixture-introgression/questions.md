@@ -87,3 +87,12 @@ Format for boundary questions:
 - May also load: baboon-expert
 - Should not load: none
 - Why: Method question on baboon data; baboon-expert may load for the phylogeny.
+
+## B51: How to run D statistics on vervet data
+- Kind: boundary
+- Pair: admixture-introgression <-> vervet-expert
+- Prompt: How do I compute D statistics with ADMIXTOOLS on my vervet genomes, and how do I choose the outgroup?
+- Should load: admixture-introgression (Match: all)
+- May also load: vervet-expert
+- Should not load: none
+- Why: Method question on vervet data: method skill; vervet-expert may add context.

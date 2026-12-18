@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Run the boundary routing tests in evals/*/questions.md through Claude Code.
+"""Run the routing tests in evals/*/questions.md through Claude Code.
 
-Each boundary question (## Bnn blocks) is sent as a fresh, non-interactive
+Each boundary question (## Bnn blocks) and trigger question (## Tnn blocks,
+same format) is sent as a fresh, non-interactive
 `claude -p` session. The runner records which skills Claude loaded through
 the Skill tool and checks them against the question's lists:
 
@@ -20,6 +21,7 @@ asked to answer in at most two sentences to keep runs cheap.
 Usage:
   scripts/run-boundary-evals.py                  # all boundary questions
   scripts/run-boundary-evals.py B03 B24          # selected questions
+  scripts/run-boundary-evals.py --pair trigger   # the trigger questions
   scripts/run-boundary-evals.py --pair sperm-chromatin
   scripts/run-boundary-evals.py --repeat 3       # routing is stochastic
   scripts/run-boundary-evals.py --model sonnet   # default: your default model
@@ -90,8 +92,8 @@ def parse_tests() -> list[Test]:
         text = qfile.read_text(encoding="utf-8")
         # Skip the format example inside the ``` fence.
         text = re.sub(r"```.*?```", "", text, flags=re.S)
-        for block in re.split(r"(?m)^(?=## B\d+:)", text):
-            m = re.match(r"## (B\d+):", block)
+        for block in re.split(r"(?m)^(?=## [BT]\d+:)", text):
+            m = re.match(r"## ([BT]\d+):", block)
             if not m:
                 continue
             fields = dict(re.findall(r"(?m)^- ([A-Za-z ]+): (.*)$", block))
@@ -114,7 +116,7 @@ def parse_tests() -> list[Test]:
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:
         sys.exit(f"duplicate question ids: {sorted(dupes)}")
-    return sorted(tests, key=lambda t: int(t.qid[1:]))
+    return sorted(tests, key=lambda t: (t.qid[0], int(t.qid[1:])))
 
 
 # --------------------------------------------------------------------------
@@ -196,7 +198,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(
         description="Run boundary routing tests through claude -p.",
         epilog="See the module docstring (head of this file) for details.")
-    ap.add_argument("ids", nargs="*", help="question ids such as B03 (default: all)")
+    ap.add_argument("ids", nargs="*", help="question ids such as B03 or T01 (default: all)")
     ap.add_argument("--pair", help="only questions whose pair names this skill")
     ap.add_argument("--repeat", type=int, default=1, help="runs per question (default 1)")
     ap.add_argument("--jobs", type=int, default=4, help="parallel sessions (default 4)")

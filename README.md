@@ -45,7 +45,8 @@ scripts/
     validate.py              check all or selected skills
     package.sh               build dist/<name>.zip
     install-local.sh         symlink skills into ~/.claude/skills/
-    run-boundary-evals.py    run the routing tests through claude -p
+    run-boundary-evals.py    run the routing tests (boundary and trigger) through claude -p
+    run-knowledge-evals.py   answer and grade knowledge questions, with and without skills
 dist/                        build output (git-ignored)
 ```
 
@@ -83,7 +84,14 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
    (git-ignored). Sessions run on whatever Claude Code is signed in with;
    on a subscription they count toward usage limits. The dollar figure the
    runner prints is Claude Code's API-equivalent estimate, not a charge
-   (a full run is roughly $15–20 equivalent on Opus).
+   (a full run is roughly $15–20 equivalent on Opus). Trigger questions
+   (`## Tnn`, same format) run the same way: `--pair trigger`.
+   Knowledge questions (`## Qnn`) run with
+   `scripts/run-knowledge-evals.py <name>`: each is answered twice, in a
+   session that sees all skills and one that sees none (tools: Skill,
+   Read, Grep, Glob), and a second model call grades each answer against
+   the expected answer as correct, partial or wrong. Read the answers in
+   the results JSON before trusting the grades.
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.

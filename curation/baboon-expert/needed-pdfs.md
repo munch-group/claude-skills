@@ -24,6 +24,6 @@ Bergey 2016 and Hammond 2006 are in PubMed Central (PMC4896724, PMC1560213), but
 ## Received
 
 Received 2026-12-18 (copied to private/): raaum-2005-catarrhine, stadele-2015-hamadryas-dispersal, martinez-2019-gorongosa, elton-2020-biogeography, rogers-2000-linkage, cox-2006-linkage, rogers-1995-linkage, sithaldeen-2009-chacma, disotell-1992-papionini, storz-2001-inheritance, newman-2004-mtdna, stadele-2016-hamadryas-kin, bergey-2016-dopamine, storz-2002-ne, storz-2002-decline, tung-2009-darc, hammond-2006-dispersal, ferreira-da-silva-2026-mozambique.
-rogers-1995-linkage.pdf is a scanned image without a text layer; it needs OCR before it can be summarised.
+rogers-1995-linkage.pdf is a scanned image without a text layer; OCR text made with Tesseract 300 dpi (conda env ~/envs/ocr: tesseract, poppler) into private/rogers-1995-linkage.txt.
 Received 2026-12-18 (extra-pdfs): ackermann-2006-morphology, lawson-handley-2006-ychrom, szmulewicz-1999-awash-alu, jolly-2001-papionins, rogers-1996-mikumi, alberts-2001-amboseli, charpentier-2008-maturity, charpentier-2012-amboseli.
-All received PDFs except rogers-1995-linkage were summarised on 2026-12-18.
+All received PDFs were summarised on 2026-12-18.

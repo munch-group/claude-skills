@@ -47,6 +47,7 @@ scripts/
     install-local.sh         symlink skills into ~/.claude/skills/
     run-boundary-evals.py    run the routing tests (boundary and trigger) through claude -p
     run-knowledge-evals.py   answer and grade knowledge questions, with and without skills
+    eval_isolation.py        keeps skills from outside the repo out of eval sessions
 dist/                        build output (git-ignored)
 ```
 
@@ -91,7 +92,10 @@ ln -s ../../../shared/conventions.md skills/NAME/references/conventions.md
    session that sees all skills and one that sees none (tools: Skill,
    Read, Grep, Glob), and a second model call grades each answer against
    the expected answer as correct, partial or wrong. Read the answers in
-   the results JSON before trusting the grades.
+   the results JSON before trusting the grades. Both runners keep skills
+   from outside the repo out of the sessions, including a copy of a skill
+   uploaded to claude.ai that syncs back into Claude Code
+   (`--allow-outside-skills` turns this off).
 5. Package: `scripts/package.sh [name ...]` writes `dist/<name>.zip`, with
    the skill folder as the root inside the ZIP. Use `--strict` to refuse
    skills that still have warnings, such as TODO markers.

@@ -9,7 +9,10 @@ fresh `claude -p` session in two conditions:
            in skills/ (copies, not links, so the session can read their files)
   without  the same folder with no skills from this repo
 
-Sessions may use Skill, Read, Grep and Glob only (no web, no shell). A second
+Sessions may use Skill, Read, Grep and Glob only (no web, no shell). Skills
+from outside the repo, such as a copy of the skill uploaded to claude.ai
+and synced back, are kept out of both conditions (see eval_isolation.py);
+--allow-outside-skills turns this off. A second
 `claude -p` call with no tools grades each answer against the question's
 "Expected answer" as correct, partial or wrong, and lists missing facts and
 claims that contradict the expected answer.
@@ -40,6 +43,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
+
+from eval_isolation import isolation_args
 
 REPO = Path(__file__).resolve().parent.parent
 SKILLS_DIR = REPO / "skills"
@@ -128,9 +133,10 @@ def make_workspace(with_skills: bool) -> Path:
 
 
 def claude(prompt: str, ws: Path, model: str | None, timeout: int, tools: str,
-           hint: str | None) -> tuple[str, list[str], float, str]:
+           hint: str | None, extra: list[str] | None = None
+           ) -> tuple[str, list[str], float, str]:
     cmd = ["claude", "-p", prompt, "--output-format", "stream-json", "--verbose",
-           "--tools", tools, "--no-session-persistence"]
+           "--tools", tools, "--no-session-persistence", *(extra or [])]
     if tools:
         cmd += ["--allowedTools", tools.replace(",", " ")]
     if hint:
@@ -192,6 +198,8 @@ def main() -> int:
     ap.add_argument("--model", help="model for the answers (default: your default)")
     ap.add_argument("--grader-model", help="model for grading (default: your default)")
     ap.add_argument("--timeout", type=int, default=600)
+    ap.add_argument("--allow-outside-skills", action="store_true",
+                    help="do not block skills from outside this repo")
     ap.add_argument("--list", action="store_true")
     args = ap.parse_args()
 
@@ -214,6 +222,12 @@ def main() -> int:
     conds = [args.only] if args.only else ["with", "without"]
     wss = {c: make_workspace(c == "with") for c in conds}
     grader_ws = make_workspace(False)
+    repo_skills = {d.name for d in SKILLS_DIR.iterdir() if (d / "SKILL.md").is_file()}
+    iso = {c: [] for c in conds}
+    if not args.allow_outside_skills:
+        for c in conds:
+            iso[c], blocked = isolation_args(wss[c], repo_skills)
+        print(f"blocking {len(blocked)} outside skills/plugins", flush=True)
     jobs = [(q, c) for q in qs for c in conds for _ in range(args.repeat)]
     print(f"{len(jobs)} sessions ({len(qs)} questions × {len(conds)} conditions × "
           f"{args.repeat}), {args.jobs} in parallel", flush=True)
@@ -221,7 +235,7 @@ def main() -> int:
     def work(q: Question, c: str) -> Run:
         run = Run(c)
         run.answer, run.loaded, run.cost, run.error = claude(
-            q.prompt, wss[c], args.model, args.timeout, TOOLS, ANSWER_HINT)
+            q.prompt, wss[c], args.model, args.timeout, TOOLS, ANSWER_HINT, iso[c])
         if not run.error:
             grade(q, run, args.grader_model, args.timeout, grader_ws)
         return run
@@ -265,7 +279,8 @@ def main() -> int:
     out.write_text(json.dumps({
         "run_at": datetime.now().isoformat(timespec="seconds"), "skill": args.skill,
         "model": args.model or "default", "grader_model": args.grader_model or "default",
-        "answer_hint": ANSWER_HINT, "tools": TOOLS, "api_equivalent_usd": round(cost, 4),
+        "answer_hint": ANSWER_HINT, "tools": TOOLS,
+        "outside_skills_blocked": not args.allow_outside_skills, "api_equivalent_usd": round(cost, 4),
         "results": [{"id": q.qid, "prompt": q.prompt, "expected": q.expected,
                      "source": q.source,
                      "runs": [r.__dict__ for r in runs[q.qid]]} for q in qs]},

@@ -10,8 +10,11 @@ the Skill tool and checks them against the question's lists:
          Match: any), none of the Should not load skills loaded, and no other
          skill from this repo loaded unless it is listed under May also load.
 
-Skills from outside this repo (e.g. built-in or plugin skills) never fail a
-test; they are reported so that collisions with them are visible.
+Skills from outside this repo are kept out of the sessions (see
+eval_isolation.py): synced plugins, such as an uploaded copy of a repo skill,
+are disabled, and other outside skills (account-synced, bundled with Claude
+Code) are denied by name. Attempts to call a denied skill are reported but
+never fail a test. --allow-outside-skills turns the blocking off.
 
 The sessions run in a temporary folder whose .claude/skills/ holds symlinks
 to every skill in skills/, so nothing needs to be installed and the repo's
@@ -48,6 +51,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
+
+from eval_isolation import isolation_args
 
 REPO = Path(__file__).resolve().parent.parent
 SKILLS_DIR = REPO / "skills"
@@ -205,6 +210,8 @@ def main() -> int:
     ap.add_argument("--model", help="model alias or id (default: your default model)")
     ap.add_argument("--timeout", type=int, default=300, help="seconds per session")
     ap.add_argument("--list", action="store_true", help="list parsed tests and exit")
+    ap.add_argument("--allow-outside-skills", action="store_true",
+                    help="do not block skills from outside this repo")
     ap.add_argument("--claude-arg", action="append", default=[],
                     help="extra argument passed to claude (repeatable)")
     args = ap.parse_args()
@@ -233,6 +240,11 @@ def main() -> int:
 
     repo_skills = {d.name for d in SKILLS_DIR.iterdir() if (d / "SKILL.md").is_file()}
     ws = make_workspace()
+    extra = list(args.claude_arg)
+    if not args.allow_outside_skills:
+        iso, blocked = isolation_args(ws, repo_skills)
+        extra = iso + extra
+        print(f"blocking {len(blocked)} outside skills/plugins", flush=True)
     jobs = [(t, r) for t in tests for r in range(args.repeat)]
     print(f"{len(jobs)} sessions ({len(tests)} questions × {args.repeat}), "
           f"{args.jobs} in parallel, model: {args.model or 'default'}", flush=True)
@@ -242,7 +254,7 @@ def main() -> int:
     try:
         with ThreadPoolExecutor(max_workers=args.jobs) as pool:
             futs = {pool.submit(run_prompt, t.prompt, ws, args.model, args.timeout,
-                                args.claude_arg): t for t, _ in jobs}
+                                extra): t for t, _ in jobs}
             for n, fut in enumerate(as_completed(futs), 1):
                 t = futs[fut]
                 run = fut.result()
@@ -298,7 +310,9 @@ def main() -> int:
     out.write_text(json.dumps({
         "run_at": datetime.now().isoformat(timespec="seconds"),
         "model": args.model or "default", "repeat": args.repeat,
-        "answer_hint": ANSWER_HINT, "api_equivalent_usd": round(total_cost, 4),
+        "answer_hint": ANSWER_HINT,
+        "outside_skills_blocked": not args.allow_outside_skills,
+        "api_equivalent_usd": round(total_cost, 4),
         "results": records}, indent=2, ensure_ascii=False))
     print(f"results: {out.relative_to(REPO)}")
     return 1 if (n_fail or n_err) else 0

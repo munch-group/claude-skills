@@ -57,7 +57,7 @@ ZA-loskop	Loskop Dam Nature Reserve	area	South Africa	Loskop Dam Nature Reserve	
 ZA-giants-castle	Giant's Castle Game Reserve	area	South Africa	Giant's Castle Game Reserve	giant		
 ZA-goegap	Goegap Nature Reserve	area	South Africa	Goegap Nature Reserve	goegap		
 ZA-ithala	Ithala Game Reserve	area	South Africa	Ithala Game Reserve	ithala		
-ZA-cape-peninsula	Cape Peninsula (Table Mountain National Park)	area	South Africa	Table Mountain National Park	table mountain|cape nature reserve|\bcape\b	Cape	
+ZA-cape-peninsula	Cape Peninsula (Table Mountain National Park)	area	South Africa	Table Mountain National Park	table mountain|cape nature reserve|cape peninsula|cape point|^cape$	Cape	
 ZA-mountain-zebra	Mountain Zebra National Park	area	South Africa	Mountain Zebra National Park	mountain zebra		
 ZA-augrabies	Augrabies Falls National Park	area	South Africa	Augrabies Falls National Park	augrabies		
 ZA-imfolozi	Hluhluwe–iMfolozi Park	area	South Africa	Hluhluwe–Imfolozi Park	imfolozi		
@@ -91,3 +91,17 @@ US-snprc	Southwest National Primate Research Center, San Antonio	captive	United 
 US-wanprc	Washington National Primate Research Center	captive	United States	Washington National Primate Research Center	wanprc|wnprc|washington national primate	WaNPRC; WNPRC	Captive colony; anubis founders probably from Darajani/Kibwezi.
 NE-air	Aïr Mountains	area	Niger	Aïr Mountains	\bair\b|aïr		Saharan relict olive baboons (museum specimens; roos-2021-mitolineages).
 TD-tibesti	Tibesti Mountains	area	Chad	Tibesti Mountains	tibesti	Papio doguera tibestianus	Saharan relict population, possibly extinct; holotype of P. doguera tibestianus (roos-2021-mitolineages).
+KE-bissil	Bissil	area	Kenya	Bisil	\bbissil		Charpentier 2012 sampling locality (anubis, near hybrid zone).
+KE-emali	Emali (near Simba)	area	Kenya	Emali	\bemali\b	Simba	Charpentier 2012 hybrid population; Maples and McKern 1967 reported hybrids near Simba.
+KE-kiboko	Kiboko	area	Kenya	Kiboko	\bkiboko		Charpentier 2012 hybrid population next to Emali/Simba.
+KE-magadi	Magadi	area	Kenya	Magadi	\bmagadi	Lake Magadi	Charpentier 2012 sampling locality (anubis).
+KE-nairobi	Nairobi (area)	area	Kenya	Nairobi National Park	\bnairobi\b	Nairobi National Park	Charpentier 2012 sampling locality (anubis); exact sample sites not published (Table S1).
+KE-nakuru	Nakuru	area	Kenya	Lake Nakuru National Park	\bnakuru	Lake Nakuru	Charpentier 2012 sampling locality (anubis).
+KE-namanga	Namanga	area	Kenya	Namanga	\bnamanga		Charpentier 2012 hybrid population (mostly anubis), 52 km from Amboseli across waterless habitat.
+KE-olorgesailie	Olorgesailie	area	Kenya	Olorgesailie	\bolorgesailie		Charpentier 2012 sampling locality (anubis).
+KE-oloitoktok	Oloitoktok (Loitokitok)	area	Kenya	Loitokitok	\bol?oitok?itok	Loitokitok; Oloitokitok	Charpentier 2012 hybrid population (mostly yellow) on the Kilimanjaro side of Amboseli.
+KE-sultan-hamud	Sultan Hamud	area	Kenya	Sultan Hamud	sultan ?hamud		Charpentier 2012 sampling locality (anubis, near hybrid zone).
+KE-taveta	Taveta	area	Kenya	Taveta	\btaveta		Charpentier 2012 sampling locality (yellow).
+MW-ntchisi	Ntchisi Mountain	area	Malawi	Ntchisi Forest Reserve	n(t)?chisi	Nchisi	Museum hybrid specimen KM 11542 (Ackermann 2006).
+ZW-marondera	Marondera (Marandellas)	area	Zimbabwe	Marondera	marondera|marandellas	Marandellas	Museum hybrid specimens TM 757 and TM 4078 (Ackermann 2006).
+ZA-johannesburg	Johannesburg area	area	South Africa	Johannesburg	johannesburg		Faecal samples near Johannesburg (Ferreira da Silva 2026; coordinates in Table S4, not seen).

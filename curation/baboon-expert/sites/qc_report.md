@@ -18,11 +18,10 @@
 - ZA-kruger: Q24451 Kruger National Park is 55 km from nearest site
 - CI-comoe: Q501344 Comoé National Park is 47 km from nearest site
 
-## Area without coordinates (4)
+## Area without coordinates (3)
 
 - TZ-issa (Issa Valley)
 - ET-filoha (Filoha (Awash National Park, north))
-- MZ-catapu (Catapù Forest Reserve)
 - US-wanprc (Washington National Primate Research Center)
 
 ## Area spans a wide region (sites far from area point) (3)
@@ -35,7 +34,7 @@
 
 - MW-nkhotakota: Q11302185 Nkhotakota Wildlife Reserve is 94 km from nearest site
 
-## Low-precision coordinate far from its locality (21)
+## Low-precision coordinate far from its locality (22)
 
 - zinner-2009-phylogeography: Comoe NP 8.8,-3.79 is 40 km from CI-comoe
 - zinner-2009-phylogeography: Amboseli NP -2.29,37.39 is 43 km from KE-amboseli
@@ -58,6 +57,7 @@
 - steely-2017-alu-structure: Chunga, Kafue National Park HQ -15.05,26.0 is 41 km from ZM-kafue
 - kopp-2015-guinea-dispersal: Simenti (CRP Simenti), Niokolo-Koba NP 13.03,-13.29 is 62 km from SN-niokolo-koba
 - ferreira-da-silva-2018-guinea: Niokolo-Koba National Park (study area) 12.986828,-13.268679 is 60 km from SN-niokolo-koba
+- ferreira-da-silva-2026-mozambique: Gorongosa National Park (GNP) -18.732372,34.275439 is 28 km from MZ-gorongosa
 
 ## Mention not linked to any locality (4)
 

@@ -573,6 +573,28 @@ sithaldeen-2015-aridification	26	Matobo Hills	Zimbabwe	-20.4088	28.4778	point	S2
 sithaldeen-2015-aridification	27	Chizarira	Zimbabwe	-17.7833	27.8833	point	S2 Table	P. ursinus griseipes	1	vegetation: Semi-arid Savannah
 sithaldeen-2015-aridification	28	Choma	Zambia	-17.8535	25.8553	point	S2 Table	P. ursinus griseipes	3	vegetation: Miombo Woodland
 sithaldeen-2015-aridification	29	Moremi Game Reserve	Botswana	-19.4648	23.1035	point	S2 Table	P. ursinus griseipes	10	vegetation: Savannah Wetland Mosaic
+sithaldeen-2009-chacma	1	Northern Cape (map 1)	South Africa	-28.60056	20.32556	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	2	Northern Cape (map 2)	South Africa	-27.075	22.5875	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	3-4	Northern Cape (map 3/4)	South Africa	-28.72917	24.75361	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	5-6	Richtersveld (map 5/6)	Namibia	-28.07111	16.96639	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	7-10	Namibia (map 7/8/9/10)	Namibia	-22.57528	17.08056	point	Table 1	P. ursinus	4	
+sithaldeen-2009-chacma	11	Namibia (map 11)	Namibia	-28.17111	18.50972	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	12	Namibia (map 12)	Namibia	-26.5975	16.01139	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	13	Western Cape (map 13)	South Africa	-34.1575	18.40694	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	14	Western Cape (map 14)	South Africa	-32.5525	18.34306	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	16-18	Eastern Cape (map 16/17/18)	South Africa	-33.34389	21.71556	point	Table 1	P. ursinus	3	
+sithaldeen-2009-chacma	19	Eastern Cape (map 19)	South Africa	-31.86639	24.55472	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	20	KwaZulu-Natal (map 20)	South Africa	-28.00861	32.26917	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	21	KwaZulu-Natal (map 21)	South Africa	-29.82778	31.02139	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	22	Free State (map 22)	South Africa	-28.56361	28.59639	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	23-24	Limpopo (map 23/24)	South Africa	-22.34889	30.03972	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	25-26	Limpopo (map 25/26)	South Africa	-22.34944	30.03972	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	27-29	Mpumalanga (map 27/28/29)	South Africa	-24.86111	30.84639	point	Table 1	P. ursinus	3	
+sithaldeen-2009-chacma	30	Mpumalanga (map 30)	South Africa	-24.76028	30.7725	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	31-32	Limpopo (map 31/32)	South Africa	-24.29806	28.11	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	33-34	Caprivi (map 33/34)	Namibia	-18.1525	21.60417	point	Table 1	P. ursinus	2	
+sithaldeen-2009-chacma	35	Moremi (map 35)	Botswana	-19.46472	23.10333	point	Table 1	P. ursinus	1	
+sithaldeen-2009-chacma	36-37	Choma District (map 36/37)	Zambia	-17.85333	25.855	point	Table 1	P. ursinus	2	
 chiou-2021-kafue		Chunga	Zambia	-15.0446	25.9994	point	Table 1	phenotype: Kinda	71	years 2011
 chiou-2021-kafue		Mwengwa Rapids	Zambia	-15.3115	25.9449	point	Table 1	phenotype: Mostly Kinda	5	years 2014
 chiou-2021-kafue		Malala Camp	Zambia	-15.7661	25.8626	point	Table 1	phenotype: Mixed	3	years 2014
@@ -614,3 +636,33 @@ ferreira-da-silva-2018-guinea		Cantanhez Woodlands National Park	Guinea-Bissau	1
 ferreira-da-silva-2018-guinea		Cufada Lagoons Natural Park	Guinea-Bissau	11.690603	-15.044428	approx	text (Methods)	P. papio		midpoint of study-area limits N 11.753801,-15.185281 / S 11.627405,-14.903575
 ferreira-da-silva-2018-guinea		Boé Natural Park	Guinea-Bissau	12.016327	-13.934427	approx	text (Methods)	P. papio		midpoint of study-area limits N 12.206995,-14.005278 / S 11.825659,-13.863576
 ferreira-da-silva-2018-guinea		Niokolo-Koba National Park (study area)	Senegal	12.986828	-13.268679	approx	text (Methods)	P. papio		midpoint of study-area limits N 13.32949,-13.442568 / S 12.644166,-13.09479
+rogers-1996-mikumi		Mikumi National Park, central study groups	Tanzania	-7.25	37.166667	minute	text (Methods)	P. cynocephalus	27	four social groups
+bergey-2016-dopamine		Awash National Park (trapping area)	Ethiopia	8.86	40.06	approx	text (Methods)	P. anubis x P. hamadryas		single coordinate for the study area; animals trapped 1984-1998
+ferreira-da-silva-2026-mozambique		Gorongosa National Park (GNP)	Mozambique	-18.732372	34.275439	approx	text (Methods)	P. ursinus griseipes	198	reference point for a 3,770 km2 park; sample GPS points not given
+ferreira-da-silva-2026-mozambique		Catapu Forest Reserve (CFR)	Mozambique	-16.848364	34.18665	approx	text (Methods)	P. ursinus griseipes	64	reference point for a 250 km2 reserve
+elton-2020-biogeography		museum skull, P. papio (13.3N 12.9W)	Senegal	13.3	-12.9	approx	Table 4	P. papio	6	skull linked to diet data from Mount Assirik
+elton-2020-biogeography		museum skull, P. hamadryas (9.6N 41.9E)	Ethiopia	9.6	41.9	approx	Table 4	P. hamadryas	5	skull linked to diet data from Erer-Gota
+elton-2020-biogeography		museum skull, P. anubis (9.3N 0.8E)	Togo	9.3	0.8	approx	Table 4	P. anubis	1	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (9.4N 1.5E)	Togo	9.4	1.5	approx	Table 4	P. anubis	1	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (9.7N 1.8W)	Ghana	9.7	-1.8	approx	Table 4	P. anubis	1	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (9.4N 0.6E)	Togo	9.4	0.6	approx	Table 4	P. anubis	1	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (5.2S 30.3E)	Tanzania	-5.2	30.3	approx	Table 4	P. anubis	1	skull linked to diet data from Gombe
+elton-2020-biogeography		museum skull, P. anubis (4.0S 29.6E)	Tanzania	-4.0	29.6	approx	Table 4	P. anubis	1	skull linked to diet data from Gombe
+elton-2020-biogeography		museum skull, P. anubis (2.1S 34.6E)	Kenya	-2.1	34.6	approx	Table 4	P. anubis	1	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (1.8S 34.5E)	Kenya	-1.8	34.5	approx	Table 4	P. anubis	2	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (2.3S 34.8E)	Tanzania	-2.3	34.8	approx	Table 4	P. anubis	1	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (1.3S 35.6E)	Kenya	-1.3	35.6	approx	Table 4	P. anubis	1	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (1.0S 36.3E)	Kenya	-1.0	36.3	approx	Table 4	P. anubis	1	skull linked to diet data from Chololo
+elton-2020-biogeography		museum skull, P. anubis (1.2S 36.4E)	Kenya	-1.2	36.4	approx	Table 4	P. anubis	3	skull linked to diet data from Chololo
+elton-2020-biogeography		museum skull, P. anubis (0.2S 37.3E)	Kenya	-0.2	37.3	approx	Table 4	P. anubis	1	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.4S 37.0E)	Kenya	-0.4	37.0	approx	Table 4	P. anubis	1	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.2S 36.8E)	Kenya	-0.2	36.8	approx	Table 4	P. anubis	1	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.2S 37.0E)	Kenya	-0.2	37.0	approx	Table 4	P. anubis	2	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. cynocephalus (2.6S 38.1E)	Kenya	-2.6	38.1	approx	Table 4	P. cynocephalus	1	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. cynocephalus (2.4S 37.9E)	Kenya	-2.4	37.9	approx	Table 4	P. cynocephalus	3	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. cynocephalus (3.4S 37.3E)	Tanzania	-3.4	37.3	approx	Table 4	P. cynocephalus	1	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. cynocephalus (6.8S 37.0E)	Tanzania	-6.8	37.0	approx	Table 4	P. cynocephalus	4	skull linked to diet data from Mikumi
+elton-2020-biogeography		museum skull, P. cynocephalus (7.3S 37.0E)	Tanzania	-7.3	37.0	approx	Table 4	P. cynocephalus	1	skull linked to diet data from Mikumi
+elton-2020-biogeography		museum skull, P. ursinus (31.8S 22.8E)	South Africa	-31.8	22.8	approx	Table 4	P. ursinus	1	skull linked to diet data from Giant's Castle
+elton-2020-biogeography		museum skull, P. ursinus (32.3S 24.5E)	South Africa	-32.3	24.5	approx	Table 4	P. ursinus	2	skull linked to diet data from Giant's Castle
+elton-2020-biogeography		museum skull, P. ursinus (31.0S 23.8E)	South Africa	-31.0	23.8	approx	Table 4	P. ursinus	1	skull linked to diet data from Giant's Castle

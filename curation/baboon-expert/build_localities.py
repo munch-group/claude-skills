@@ -53,7 +53,8 @@ ISO2 = {"Kenya": "KE", "Tanzania": "TZ", "Uganda": "UG", "Ethiopia": "ET",
         "Nigeria": "NG", "DR Congo": "CD", "Saudi Arabia": "SA",
         "Yemen": "YE", "Somalia": "SO", "Egypt": "EG", "United States": "US",
         "Mali": "ML", "Mauritania": "MR", "Sierra Leone": "SL",
-        "Cameroon": "CM", "Niger": "NE", "Chad": "TD"}
+        "Cameroon": "CM", "Niger": "NE", "Chad": "TD", "Togo": "TG",
+        "Ghana": "GH"}
 
 
 def km(a, b):

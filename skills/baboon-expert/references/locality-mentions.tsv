@@ -1,11 +1,33 @@
 paper	code	name	country	lat	lon	precision	source	taxon	n	locality	km_from_locality	note
+ackermann-2006-morphology		Likabula, Mulanje Mountains, Malawi				none	text			MW-mulanje		museum hybrid KM 11541 (1946)
+ackermann-2006-morphology		Ntchisi Mountain, Malawi				none	text			MW-ntchisi		museum hybrid KM 11542 (1946)
+ackermann-2006-morphology		SFBR pedigreed colony, San Antonio				none	text			US-snprc		169 crania (purebred and hybrid)
+ackermann-2006-morphology		Marandellas, Zimbabwe				none	text			ZW-marondera		museum hybrids TM 757, TM 4078
 ackermann-2014-phenotype		Darajani region, southern Kenya				none	text			KE-darajani		where many colony founders were trapped
 ackermann-2014-phenotype		SNPRC pedigreed colony, San Antonio				none	text			US-snprc		skulls from colony necropsies
+alberts-2001-amboseli		Amboseli basin (five study groups, SW basin)				none	text			KE-amboseli		180 animals scored in July 2000
 batra-2020-assembly		SNPRC pedigreed colony				none	text			US-snprc		
+bergey-2016-dopamine		Awash National Park (trapping area)	Ethiopia	8.86	40.06	approx	text (Methods)	P. anubis x P. hamadryas		ET-awash	16.9	single coordinate for the study area; animals trapped 1984-1998
 boissinot-2014-nuclear		SNPRC colony				none	text			US-snprc		35 of 45 animals
 boissinot-2014-nuclear		Cape region, South Africa				none	text			ZA-cape-peninsula		"10 wild chacma; paper says ""Cape region"" without exact sites"
 caldon-2025-mozambique		Catapù Forest Reserve				none	text			MZ-catapu		~150 km north of Gorongosa NP
 caldon-2025-mozambique		Gorongosa National Park				none	text			MZ-gorongosa		
+charpentier-2008-maturity		Amboseli basin (wild-feeding study groups; Lodge Group excluded)				none	text			KE-amboseli		n = 242 (152 females, 90 males)
+charpentier-2012-amboseli		Amboseli				none	text			KE-amboseli		n = 446 (earlier genotypes)
+charpentier-2012-amboseli		Bissil				none	text			KE-bissil		
+charpentier-2012-amboseli		Emali				none	text			KE-emali		hybrid population
+charpentier-2012-amboseli		Kiboko				none	text			KE-kiboko		hybrid population
+charpentier-2012-amboseli		Kibwezi				none	text			KE-kibwezi		hybrid population (mostly yellow)
+charpentier-2012-amboseli		Magadi				none	text			KE-magadi		
+charpentier-2012-amboseli		Maasai Mara				none	text			KE-masai-mara		anubis reference
+charpentier-2012-amboseli		Nairobi				none	text			KE-nairobi		
+charpentier-2012-amboseli		Nakuru				none	text			KE-nakuru		
+charpentier-2012-amboseli		Namanga				none	text			KE-namanga		hybrid population (mostly anubis)
+charpentier-2012-amboseli		Oloitoktok				none	text			KE-oloitoktok		hybrid population (mostly yellow)
+charpentier-2012-amboseli		Olorgesailie				none	text			KE-olorgesailie		
+charpentier-2012-amboseli		Sultan Hamud				none	text			KE-sultan-hamud		
+charpentier-2012-amboseli		Taveta				none	text			KE-taveta		yellow
+charpentier-2012-amboseli		Mikumi				none	text			TZ-mikumi		n = 20, yellow reference (Tung et al. 2009)
 chiou-2018-fecal-enrichment		SNPRC				none	text			US-snprc		6 animals with paired blood and faeces
 chiou-2018-fecal-enrichment		Choma				none	text			ZM-choma		
 chiou-2018-fecal-enrichment		Kafue NP				none	text			ZM-kafue		
@@ -22,7 +44,34 @@ chiou-2021-kafue		Ngoma Airstrip	Zambia	-15.9695	25.9376	point	Table 1	phenotype
 chiou-2021-kafue		North Nkala Road	Zambia	-15.9029	25.8895	point	Table 1	phenotype: Mixed	6	ZM-kafue.north-nkala-road	0.0	years 2007
 chiou-2021-kafue		Top Musa	Zambia	-15.9013	25.8133	point	Table 1	phenotype: Mixed	5	ZM-kafue.top-musa	0.0	years 2014
 chiou-2021-kafue		Lower Zambezi National Park	Zambia	-15.9234	28.9466	point	Table 1	phenotype: Chacma	5	ZM-lower-zambezi.lower-zambezi	0.0	years 2006
+cox-2006-linkage		SNPRC pedigreed breeding colony, San Antonio				none	text			US-snprc		n = 984 genotyped
 eichel-2016-nasal		SNPRC colony skull collection				none	text			US-snprc		
+elton-2020-biogeography		museum skull, P. hamadryas (9.6N 41.9E)	Ethiopia	9.6	41.9	approx	Table 4	P. hamadryas	5	ET.museum-skull-p-hamadryas-9-6n-41-9e	0.0	skull linked to diet data from Erer-Gota
+elton-2020-biogeography		museum skull, P. anubis (9.7N 1.8W)	Ghana	9.7	-1.8	approx	Table 4	P. anubis	1	GH.museum-skull-p-anubis-9-7n-1-8w	0.0	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (0.2S 36.8E)	Kenya	-0.2	36.8	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-0-2s-36-8e	0.0	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.2S 37.0E)	Kenya	-0.2	37.0	approx	Table 4	P. anubis	2	KE.museum-skull-p-anubis-0-2s-37-0e	0.0	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.2S 37.3E)	Kenya	-0.2	37.3	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-0-2s-37-3e	0.0	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (0.4S 37.0E)	Kenya	-0.4	37.0	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-0-4s-37-0e	0.0	skull linked to diet data from Gilgil
+elton-2020-biogeography		museum skull, P. anubis (1.0S 36.3E)	Kenya	-1.0	36.3	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-1-0s-36-3e	0.0	skull linked to diet data from Chololo
+elton-2020-biogeography		museum skull, P. anubis (1.2S 36.4E)	Kenya	-1.2	36.4	approx	Table 4	P. anubis	3	KE.museum-skull-p-anubis-1-2s-36-4e	0.0	skull linked to diet data from Chololo
+elton-2020-biogeography		museum skull, P. anubis (1.3S 35.6E)	Kenya	-1.3	35.6	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-1-3s-35-6e	0.0	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (1.8S 34.5E)	Kenya	-1.8	34.5	approx	Table 4	P. anubis	2	KE.museum-skull-p-anubis-1-8s-34-5e	0.0	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (2.1S 34.6E)	Kenya	-2.1	34.6	approx	Table 4	P. anubis	1	KE.museum-skull-p-anubis-2-1s-34-6e	0.0	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. cynocephalus (2.4S 37.9E)	Kenya	-2.4	37.9	approx	Table 4	P. cynocephalus	3	KE.museum-skull-p-cynocephalus-2-4s-37-9e	0.0	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. cynocephalus (2.6S 38.1E)	Kenya	-2.6	38.1	approx	Table 4	P. cynocephalus	1	KE.museum-skull-p-cynocephalus-2-6s-38-1e	0.0	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. papio (13.3N 12.9W)	Senegal	13.3	-12.9	approx	Table 4	P. papio	6	SN.museum-skull-p-papio-13-3n-12-9w	0.0	skull linked to diet data from Mount Assirik
+elton-2020-biogeography		museum skull, P. anubis (9.3N 0.8E)	Togo	9.3	0.8	approx	Table 4	P. anubis	1	TG.museum-skull-p-anubis-9-3n-0-8e	0.0	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (9.4N 0.6E)	Togo	9.4	0.6	approx	Table 4	P. anubis	1	TG.museum-skull-p-anubis-9-4n-0-6e	0.0	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (9.4N 1.5E)	Togo	9.4	1.5	approx	Table 4	P. anubis	1	TG.museum-skull-p-anubis-9-4n-1-5e	0.0	skull linked to diet data from Comoe
+elton-2020-biogeography		museum skull, P. anubis (2.3S 34.8E)	Tanzania	-2.3	34.8	approx	Table 4	P. anubis	1	TZ.museum-skull-p-anubis-2-3s-34-8e	0.0	skull linked to diet data from Masai Mara
+elton-2020-biogeography		museum skull, P. anubis (4.0S 29.6E)	Tanzania	-4.0	29.6	approx	Table 4	P. anubis	1	TZ.museum-skull-p-anubis-4-0s-29-6e	0.0	skull linked to diet data from Gombe
+elton-2020-biogeography		museum skull, P. anubis (5.2S 30.3E)	Tanzania	-5.2	30.3	approx	Table 4	P. anubis	1	TZ.museum-skull-p-anubis-5-2s-30-3e	0.0	skull linked to diet data from Gombe
+elton-2020-biogeography		museum skull, P. cynocephalus (3.4S 37.3E)	Tanzania	-3.4	37.3	approx	Table 4	P. cynocephalus	1	TZ.museum-skull-p-cynocephalus-3-4s-37-3e	0.0	skull linked to diet data from Amboseli
+elton-2020-biogeography		museum skull, P. cynocephalus (6.8S 37.0E)	Tanzania	-6.8	37.0	approx	Table 4	P. cynocephalus	4	TZ.museum-skull-p-cynocephalus-6-8s-37-0e	0.0	skull linked to diet data from Mikumi
+elton-2020-biogeography		museum skull, P. cynocephalus (7.3S 37.0E)	Tanzania	-7.3	37.0	approx	Table 4	P. cynocephalus	1	TZ.museum-skull-p-cynocephalus-7-3s-37-0e	0.0	skull linked to diet data from Mikumi
+elton-2020-biogeography		museum skull, P. ursinus (31.0S 23.8E)	South Africa	-31.0	23.8	approx	Table 4	P. ursinus	1	ZA.museum-skull-p-ursinus-31-0s-23-8e	0.0	skull linked to diet data from Giant's Castle
+elton-2020-biogeography		museum skull, P. ursinus (31.8S 22.8E)	South Africa	-31.8	22.8	approx	Table 4	P. ursinus	1	ZA.museum-skull-p-ursinus-31-8s-22-8e	0.0	skull linked to diet data from Giant's Castle
+elton-2020-biogeography		museum skull, P. ursinus (32.3S 24.5E)	South Africa	-32.3	24.5	approx	Table 4	P. ursinus	2	ZA.museum-skull-p-ursinus-32-3s-24-5e	0.0	skull linked to diet data from Giant's Castle
 ferreira-da-silva-2018-guinea		Boé Natural Park	Guinea-Bissau	12.016327	-13.934427	approx	text (Methods)	P. papio		GW-boe	0.0	midpoint of study-area limits N 12.206995,-14.005278 / S 11.825659,-13.863576
 ferreira-da-silva-2018-guinea		Cantanhez Woodlands National Park	Guinea-Bissau	11.200111	-15.02234	approx	text (Methods)	P. papio		GW-cantanhez	7.2	midpoint of study-area limits N 11.389835,-14.810265 / S 11.010386,-15.234415
 ferreira-da-silva-2018-guinea		Cufada Lagoons Natural Park	Guinea-Bissau	11.690603	-15.044428	approx	text (Methods)	P. papio		GW-cufada	0.0	midpoint of study-area limits N 11.753801,-15.185281 / S 11.627405,-14.903575
@@ -32,6 +81,9 @@ ferreira-da-silva-2018-guinea		Gue Damantan				none	text			SN-niokolo-koba.gue-d
 ferreira-da-silva-2018-guinea		Lingue Kountou				none	text			SN-niokolo-koba.lingue-kountou		
 ferreira-da-silva-2018-guinea		Niokolo				none	text			SN-niokolo-koba.niokolo-koba-nk		
 ferreira-da-silva-2018-guinea		Simenti				none	text			SN-niokolo-koba.simenti		
+ferreira-da-silva-2026-mozambique		Catapu Forest Reserve (CFR)	Mozambique	-16.848364	34.18665	approx	text (Methods)	P. ursinus griseipes	64	MZ-catapu	0.0	reference point for a 250 km2 reserve
+ferreira-da-silva-2026-mozambique		Gorongosa National Park (GNP)	Mozambique	-18.732372	34.275439	approx	text (Methods)	P. ursinus griseipes	198	MZ-gorongosa	28.4	reference point for a 3,770 km2 park; sample GPS points not given
+ferreira-da-silva-2026-mozambique		near Johannesburg, South Africa				none	text			ZA-johannesburg		n = 20 faecal samples
 fischer-2019-review		Okavango (Moremi)				none	text			BW-moremi		
 fischer-2019-review		Amboseli				none	text			KE-amboseli		
 fischer-2019-review		Niokolo-Koba				none	text			SN-niokolo-koba		
@@ -41,6 +93,10 @@ fogel-2021-affiliation		Amboseli basin				none	text			KE-amboseli
 fogel-2023-fetalloss		Amboseli				none	text			KE-amboseli		
 galezo-2022-inbreeding		Amboseli				none	text			KE-amboseli		
 grathwol-2023-mummies		Gabbanat el-Qurud, Thebes				none	text			EG-thebes		mummy assemblage
+hammond-2006-dispersal		Abha				none	text			SA-abha		n = 244 (16 adult males, 52 adult females)
+hammond-2006-dispersal		Al-Akhal				none	text			SA-al-akhal		no adult females
+hammond-2006-dispersal		Baha				none	text			SA-baha		
+hammond-2006-dispersal		Taif				none	text			SA-taif		
 jolly-1997-intergeneric		Bihere Tsige Park, Addis Ababa				none	text			ET-addis		captive group
 jolly-2003-testis		Awash National Park region				none	text			ET-awash		
 jolly-2011-kafue		Choma				none	text			ZM-choma		
@@ -340,16 +396,27 @@ kopp-2015-guinea-dispersal		Lingue Kountou				none	text			SN-niokolo-koba.lingue
 kopp-2015-guinea-dispersal		Niokolo				none	text			SN-niokolo-koba.niokolo-koba-nk		62 km from Simenti
 kopp-2015-guinea-dispersal		Simenti				none	text			SN-niokolo-koba.simenti		CRP Simenti study community
 kos-2021-seizure		SNPRC				none	text			US-snprc		
+lawson-handley-2006-ychrom		Filwoha, Ethiopia (comparison data from Woolley-Barker 1999)				none	text			ET-filoha		allelic-richness comparison only
+lawson-handley-2006-ychrom		Abha				none	text			SA-abha		n = 69 males
+lawson-handley-2006-ychrom		Al-Akhal				none	text			SA-al-akhal		n = 3 males
+lawson-handley-2006-ychrom		Baha				none	text			SA-baha		n = 12 males
+lawson-handley-2006-ychrom		Taif				none	text			SA-taif		n = 13 males
+martinez-2019-gorongosa		Gorongosa National Park (field observations, 8 skulls)				none	text			MZ-gorongosa		2016-2017 fieldwork
 mathieson-2020-ancient		Ha Makotoko rock shelter				none	text			LS-ha-makotoko		
 mercuri-2025-colony-ancestry		SNPRC (formerly SFRE/SFBR)				none	text			US-snprc		
 mutti-2023-ystr		Amboseli and nearby				none	text			KE-amboseli		225 low-coverage males
 mutti-2023-ystr		SNPRC				none	text			US-snprc		
+newman-2004-mtdna		Gilgil, Kenya (wild-caught olive)				none	text			KE-gilgil		n = 4
+newman-2004-mtdna		Mikumi NP, Tanzania (wild yellow)				none	text			TZ-mikumi		n = 5
+newman-2004-mtdna		SFBR colony, San Antonio				none	text			US-snprc		captive chacma, Guinea, hamadryas, olive and yellow
 phillips-conroy-1986-awash		Awash National Park (troops A–K; group A at Lake Basaka)				none	text			ET-awash		
 roberts-2010-kipunji	UAM 103004-103010	Ndundulu Forest Reserve	Tanzania	-7.7973	36.51195	point	Table 1	Rungwecebus kipunji	6	TZ-ndundulu.ndundulu-forest-reserve	0.0	
 roberts-2010-kipunji	SHCP 2458	Livingstone Forest, ~2.5 km E of Kiguru village	Tanzania	-9.20483	33.89046	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.livingstone-forest-2-5-km-e-of-kiguru-vi	0.0	
 roberts-2010-kipunji	FMNH 187122	Mt Rungwe	Tanzania	-9.16412	33.632	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.mt-rungwe	0.0	
 roberts-2010-kipunji	WTS 9308	Mt Rungwe, Syukula village	Tanzania	-9.16651	33.63304	point	Table 1	Rungwecebus kipunji	1	TZ-rungwe.mt-rungwe	0.3	
 robinson-2019-colony		SNPRC				none	text			US-snprc		
+rogers-1996-mikumi		Mikumi National Park, central study groups	Tanzania	-7.25	37.166667	minute	text (Methods)	P. cynocephalus	27	TZ-mikumi.mikumi-central-study-groups	0.0	four social groups
+rogers-2000-linkage		SFBR pedigreed breeding colony, San Antonio				none	text			US-snprc		n = 694 genotyped
 rogers-2019-genomes		Aberdare region				none	text			KE-aberdares		two P. anubis
 rogers-2019-genomes		SNPRC (reference animal 1X1155)				none	text			US-snprc		
 roos-2018-gombe		Gombe National Park	Tanzania	-4.666667	29.616667	minute	text			TZ-gombe.gombe	0.0	
@@ -361,6 +428,28 @@ roos-2021-mitolineages		Udzungwa Mountains NP				none	text			TZ-udzungwa
 santander-2022-gorongosa		Gorongosa National Park				none	text			MZ-gorongosa		
 santander-2022-gorongosa		~8 km N of Chitengo, Gorongosa NP	Mozambique	-18.905164	34.376074	point	text			MZ-gorongosa.8-km-n-of-chitengo-gorongosa	0.0	sample GNP
 santander-2022-gorongosa		Chitengo Safari Camp, Gorongosa NP	Mozambique	-18.97727	34.3514	point	text			MZ-gorongosa.chitengo-safari-camp-gorongosa	0.0	infanticide sample site
+sithaldeen-2009-chacma	35	Moremi (map 35)	Botswana	-19.46472	23.10333	point	Table 1	P. ursinus	1	BW-moremi.moremi	0.0	
+sithaldeen-2009-chacma	11	Namibia (map 11)	Namibia	-28.17111	18.50972	point	Table 1	P. ursinus	1	NA.namibia-map-11	0.0	
+sithaldeen-2009-chacma	12	Namibia (map 12)	Namibia	-26.5975	16.01139	point	Table 1	P. ursinus	1	NA.namibia-map-12	0.0	
+sithaldeen-2009-chacma	7-10	Namibia (map 7/8/9/10)	Namibia	-22.57528	17.08056	point	Table 1	P. ursinus	4	NA.namibia-map-7-8-9-10	0.0	
+sithaldeen-2009-chacma	5-6	Richtersveld (map 5/6)	Namibia	-28.07111	16.96639	point	Table 1	P. ursinus	2	NA.richtersveld-map-5-6	0.0	
+sithaldeen-2009-chacma	33-34	Caprivi (map 33/34)	Namibia	-18.1525	21.60417	point	Table 1	P. ursinus	2	NA.rundu	0.0	
+sithaldeen-2009-chacma	27-29	Mpumalanga (map 27/28/29)	South Africa	-24.86111	30.84639	point	Table 1	P. ursinus	3	ZA-blyde.blyde-river-canyon	0.0	
+sithaldeen-2009-chacma	13	Western Cape (map 13)	South Africa	-34.1575	18.40694	point	Table 1	P. ursinus	1	ZA-cape-peninsula.table-mountain	0.0	
+sithaldeen-2009-chacma	20	KwaZulu-Natal (map 20)	South Africa	-28.00861	32.26917	point	Table 1	P. ursinus	1	ZA-imfolozi.hluhluwe-imfolozi	0.0	
+sithaldeen-2009-chacma	16-18	Eastern Cape (map 16/17/18)	South Africa	-33.34389	21.71556	point	Table 1	P. ursinus	3	ZA.die-hel	0.0	
+sithaldeen-2009-chacma	22	Free State (map 22)	South Africa	-28.56361	28.59639	point	Table 1	P. ursinus	1	ZA.free-state-map-22	0.0	
+sithaldeen-2009-chacma	21	KwaZulu-Natal (map 21)	South Africa	-29.82778	31.02139	point	Table 1	P. ursinus	1	ZA.kwazulu-natal-map-21	0.0	
+sithaldeen-2009-chacma	31-32	Limpopo (map 31/32)	South Africa	-24.29806	28.11	point	Table 1	P. ursinus	2	ZA.limpopo-map-31-32	0.0	
+sithaldeen-2009-chacma	30	Mpumalanga (map 30)	South Africa	-24.76028	30.7725	point	Table 1	P. ursinus	1	ZA.mpumalanga-map-30	0.0	
+sithaldeen-2009-chacma	23-24	Limpopo (map 23/24)	South Africa	-22.34889	30.03972	point	Table 1	P. ursinus	2	ZA.musina	0.1	
+sithaldeen-2009-chacma	25-26	Limpopo (map 25/26)	South Africa	-22.34944	30.03972	point	Table 1	P. ursinus	2	ZA.musina	0.0	
+sithaldeen-2009-chacma	19	Eastern Cape (map 19)	South Africa	-31.86639	24.55472	point	Table 1	P. ursinus	1	ZA.nieu-bethesda	0.0	
+sithaldeen-2009-chacma	1	Northern Cape (map 1)	South Africa	-28.60056	20.32556	point	Table 1	P. ursinus	1	ZA.northern-cape-map-1	0.0	
+sithaldeen-2009-chacma	2	Northern Cape (map 2)	South Africa	-27.075	22.5875	point	Table 1	P. ursinus	1	ZA.northern-cape-map-2	0.0	
+sithaldeen-2009-chacma	3-4	Northern Cape (map 3/4)	South Africa	-28.72917	24.75361	point	Table 1	P. ursinus	2	ZA.northern-cape-map-3-4	0.0	
+sithaldeen-2009-chacma	14	Western Cape (map 14)	South Africa	-32.5525	18.34306	point	Table 1	P. ursinus	1	ZA.western-cape-map-14	0.0	
+sithaldeen-2009-chacma	36-37	Choma District (map 36/37)	Zambia	-17.85333	25.855	point	Table 1	P. ursinus	2	ZM.choma	0.0	
 sithaldeen-2015-aridification	29	Moremi Game Reserve	Botswana	-19.4648	23.1035	point	S2 Table	P. ursinus griseipes	10	BW-moremi.moremi	0.0	vegetation: Savannah Wetland Mosaic
 sithaldeen-2015-aridification	4	Kheetmanshoop	Namibia	-26.5762	18.1466	point	S2 Table	P. ursinus ursinus	1	NA.kheetmanshoop	0.0	vegetation: Nama-Karoo
 sithaldeen-2015-aridification	2	Okahandja	Namibia	-21.9833	16.9166	point	S2 Table	P. ursinus ursinus	2	NA.okahandja	0.0	vegetation: Thornbush Savannah
@@ -409,12 +498,21 @@ sorensen-2023-coancestry		Serengeti				none	text			TZ-serengeti		olive
 sorensen-2023-coancestry		Tarangire				none	text			TZ-tarangire		olive
 sorensen-2023-coancestry		Udzungwa				none	text			TZ-udzungwa		yellow (eastern)
 sorensen-2023-coancestry		Kinda, Zambia				none	text			ZM-kafue		Kinda samples; locality inferred from the Kafue sampling of the same consortium
+stadele-2015-hamadryas-dispersal		Filoha, Awash National Park (five bands)				none	text			ET-filoha		n = 244 individuals
+stadele-2016-hamadryas-kin		Filoha, Awash National Park (Band 1)				none	text			ET-filoha		n = 156 individuals
 steely-2017-alu-structure		Amboseli National Park (SNPRC founder origin)	Kenya	-2.6	37.0	approx	text			KE-amboseli	28.3	SNPRC yellow founders captured nearby
 steely-2017-alu-structure		Mikumi National Park	Tanzania	-7.3	37.0	approx	text			TZ-mikumi	17.5	
 steely-2017-alu-structure		SFBR/SNPRC colony				none	text			US-snprc		"12 ""yellow"" animals"
 steely-2017-alu-structure		Chunga, Kafue National Park HQ	Zambia	-15.05	26.0	approx	text			ZM-kafue	41.1	
+storz-2001-inheritance		Amboseli basin (vital rates; census N = 480)				none	text			KE-amboseli		demographic model, no samples
+storz-2002-decline		Amboseli basin (blood samples; described as East Africa)				none	text			KE-amboseli		n = 100
+storz-2002-ne		Amboseli basin				none	text			KE-amboseli		n = 136 genotyped; census N = 480
+szmulewicz-1999-awash-alu		Awash National Park (hamadryas, anubis and hybrid groups)				none	text			ET-awash		n = 179, sampled 1973, 1995, 1997
 tung-2008-amboseli		Amboseli Baboon Research Project				none	text			KE-amboseli		
 tung-2008-amboseli		Masai Mara				none	text			KE-masai-mara		10 anubis reference animals
+tung-2009-darc		Amboseli				none	text			KE-amboseli		n = 190 screened, 174 sequenced
+tung-2009-darc		Masai Mara Reserve				none	text			KE-masai-mara		n = 10 (Sapolsky samples)
+tung-2009-darc		Mikumi National Park				none	text			TZ-mikumi		n = 20 (Rogers samples)
 tung-2012-mating		Amboseli Baboon Research Project				none	text			KE-amboseli		
 vilgalys-2022-selection		Aberdares				none	text			KE-aberdares		anubis reference
 vilgalys-2022-selection		Amboseli				none	text			KE-amboseli		

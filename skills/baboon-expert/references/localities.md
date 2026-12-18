@@ -52,10 +52,12 @@ python3 scripts/geo.py within -15.9 25.9 25                 # around a point
    - [Kopp et al., 2014](https://doi.org/10.1016/j.jhevol.2014.08.003): Table 1.
    - [Zinner et al., 2015](https://doi.org/10.2982/028.104.0111): Appendix 2.
    - [Sithaldeen et al., 2015](https://doi.org/10.1371/journal.pone.0123207): S2 Table.
+   - [Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038): Table 1 (degrees, minutes, seconds; samples sharing a coordinate are one row, coded by their map numbers).
+   - [Elton and Dunn, 2020](https://doi.org/10.1016/j.jhevol.2020.102799): Table 4, provenances of museum skulls to 0.1°, stored as `approx`.
    - [Chiou et al., 2021](https://doi.org/10.1111/mec.15858): Table 1.
    - [Roberts et al., 2010](https://doi.org/10.1098/rsbl.2009.0741): Table 1.
    - [Wildman et al., 2004](https://doi.org/10.1016/j.ympev.2003.12.014): Table 1.
-   - A few coordinates given in running text.
+   - A few coordinates given in running text, e.g. Mikumi in [Rogers and Kidd, 1996](https://doi.org/10.1002/(SICI)1098-2345(1996)38:2<157::AID-AJP4>3.0.CO;2-Y), Awash in [Bergey et al., 2016](https://doi.org/10.1073/pnas.1525530113), and Gorongosa and Catapú in [Ferreira da Silva et al., 2026](https://doi.org/10.1007/s10329-026-01309-5).
 
    Values are as published, except for fixing PDF-extraction artefacts such as minus signs.
 2. **Areas.** Coordinates come from Wikidata, with the item id in `coord_source`. A few come from OpenStreetMap or from hand-checked overrides. Any area point more than 40 km from all of its sites is flagged. If it is more than 80 km from all of them, the centroid of the sites is used instead.
@@ -83,6 +85,9 @@ The build scripts and their inputs are in `curation/baboon-expert/` and are not 
   - Awash Station (ASt) and Awash Falls (AFa) are separate sites, linked to `ET-awash`.
   - Filoha, the hamadryas site, is in the north of the park but has no published coordinates. Use `ET-awash` as a proxy and say so.
 - **Ndundulu vs Udzungwa.** The Ndundulu kipunji population ([Roberts et al., 2010](https://doi.org/10.1098/rsbl.2009.0741)) is in the Udzungwa Mountains but outside the national park. The Udzungwa NP yellow baboons with kipunji-like mtDNA are in [Zinner et al., 2018](https://doi.org/10.1098/rsbl.2017.0729). The two are 19 km apart.
+- **Elton and Dunn 2020 diet sites are not skull sites.** Each skull is linked to the diet data of a field site, but the skull itself can be far from it. The "Giant's Castle" chacma skulls come from the Karoo (31–32°S, 23–24.5°E), not KwaZulu-Natal. The "Comoé" olive skulls come from Togo and Ghana, not Comoé NP in Côte d'Ivoire. They are stored under their own coordinates as `museum skull, <taxon> (<lat> <lon>)`, with the diet site in the note.
+- **Catapú–Gorongosa distance.** Papers give about 120–150 km (Martinez 2019, Caldon 2025, Ferreira da Silva 2026), probably measured from the park's northern edge. The Catapú reference point is about 210 km from Ferreira da Silva's Gorongosa point and 237 km from Chitengo (`MZ-gorongosa`).
+- **Charpentier 2012 transect.** Its 15 southern-Kenya localities (Bissil, Emali, Kiboko, Kibwezi, Magadi, Namanga, Oloitoktok, Sultan Hamud, Taveta and others) are linked by name to town-level areas. Their sample coordinates are only in Supplementary Table S1, which has not been seen.
 - **Colony names.** SNPRC = SFBR = SFRE (Southwest Foundation) = Texas Biomedical Research Institute, all `US-snprc`. WaNPRC = WNPRC, `US-wanprc`.
 
 ## Coordinate problems found (handled in `corrections.tsv`)
@@ -94,6 +99,7 @@ The build scripts and their inputs are in `curation/baboon-expert/` and are not 
   - "Choma" lies about 150 km SW of Choma town, near Livingstone.
   - "Loskop Dam" lies about 150 km NW of the reserve.
   - Both are kept as unparented sites.
+  - [Sithaldeen et al., 2009](https://doi.org/10.1016/j.ympev.2009.07.038) Table 1 gives the same "Choma District" point (map 36/37), so the two papers agree; the point is still about 150 km from Choma town.
   - Their "Dwarsrivier" (29.75°E, 23.45°S, Limpopo) is labelled Mountain Fynbos, a Western Cape vegetation type; this is unresolved.
 - **[Keller et al., 2010](https://doi.org/10.1002/ajpa.21209) Table 1:**
   - "Otjiwarongo" (no. 49) repeats the coordinates of "North of Okahandja" (no. 2); Otjiwarongo no. 26 has its own.
@@ -110,8 +116,8 @@ The build scripts and their inputs are in `curation/baboon-expert/` and are not 
 - **No coordinates:**
   - Issa Valley (`TZ-issa`).
   - Filoha (`ET-filoha`).
-  - Catapù Forest Reserve (`MZ-catapu`; about 150 km N of Gorongosa NP, [Caldon et al., 2025](https://doi.org/10.1002/ajpa.70082)).
   - WaNPRC.
+  - The Johannesburg-area samples in [Ferreira da Silva et al., 2026](https://doi.org/10.1007/s10329-026-01309-5) (`ZA-johannesburg`; Table S4 not seen).
 - **[Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153):** linked by locality name only. Its Kinda samples are mapped to `ZM-kafue` by inference, and its chacma (griseipes) site is not resolved. Sample-level coordinates are in its supplement, which has not been extracted.
 - **[Pizzigalli et al., 2026](https://doi.org/10.1038/s41437-026-00880-3):** its ten Guinea-baboon demes are 70-km aggregates of earlier sampling (largely Kopp 2014 and Ferreira da Silva 2018 sites). The demes themselves have no coordinates here.
 - **Not in the gazetteer:**

@@ -49,7 +49,7 @@ for name in "${names[@]}"; do
         zip -qr "$out" "$name" \
             -x '*/.DS_Store' '*/.gitkeep' '*/__pycache__/*' '*.pyc' '*/.*.swp'
     )
-    size=$(du -k "$out" | cut -f1)
+    size=$(( ($(wc -c < "$out") + 1023) / 1024 ))
     echo "→ dist/$name.zip (${size} KB)"
 done
 exit $status

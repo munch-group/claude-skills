@@ -575,5 +575,94 @@
   "description": "Medical research institute in San Antonio",
   "lat": 29.4367,
   "lon": -98.6372
- }
+ },
+ "Bissil|Kenya": null,
+ "Emali|Kenya": {
+  "qid": "Q5368848",
+  "label": "Emali",
+  "description": "town in Kenya",
+  "lat": -2.08,
+  "lon": 37.47
+ },
+ "Kiboko, Kenya|Kenya": null,
+ "Magadi, Kenya|Kenya": null,
+ "Nairobi National Park|Kenya": {
+  "qid": "Q739993",
+  "label": "Nairobi National Park",
+  "description": "first national park in Kenya, Africa",
+  "lat": -1.37333,
+  "lon": 36.85889
+ },
+ "Lake Nakuru National Park|Kenya": {
+  "qid": "Q313071",
+  "label": "Lake Nakuru National Park",
+  "description": "national park in Kenya",
+  "lat": -0.36667,
+  "lon": 36.08333
+ },
+ "Namanga|Kenya": {
+  "qid": "Q3235662",
+  "label": "Namanga",
+  "description": "town in Longido District, Kenya/Tanzania",
+  "lat": -2.55,
+  "lon": 36.78333
+ },
+ "Olorgesailie|Kenya": {
+  "qid": "Q3881916",
+  "label": "Olorgesailie",
+  "description": "archaeological site in Kenya",
+  "lat": -1.58,
+  "lon": 36.45
+ },
+ "Loitokitok|Kenya": {
+  "qid": "Q6668441",
+  "label": "Loitokitok",
+  "description": "place in Kajiado County, Kenya",
+  "lat": -2.925,
+  "lon": 37.51
+ },
+ "Sultan Hamud|Kenya": {
+  "qid": "Q7636659",
+  "label": "Sultan Hamud",
+  "description": "",
+  "lat": -2.01667,
+  "lon": 37.3667
+ },
+ "Taveta|Kenya": {
+  "qid": "Q2096406",
+  "label": "Taveta",
+  "description": "place in Taita-Taveta County, Kenya",
+  "lat": -3.39556,
+  "lon": 37.67611
+ },
+ "Ntchisi Forest Reserve|Malawi": {
+  "qid": "Q14227673",
+  "label": "Ntchisi Forest Reserve",
+  "description": "",
+  "lat": -13.32611,
+  "lon": 34.04028
+ },
+ "Marondera|Zimbabwe": {
+  "qid": "Q1019991",
+  "label": "Marondera",
+  "description": "city in Zimbabwe, provincial capital of Mashonaland East",
+  "lat": -18.18333,
+  "lon": 31.55
+ },
+ "Johannesburg|South Africa": {
+  "qid": "Q34647",
+  "label": "Johannesburg",
+  "description": "largest city in South Africa",
+  "lat": -26.20436,
+  "lon": 28.04164
+ },
+ "Bisil|Kenya": null,
+ "Kiboko|Kenya": {
+  "qid": "Q35483652",
+  "label": "Kiboko",
+  "description": "river in Kenya",
+  "lat": -2.15132,
+  "lon": 37.91375
+ },
+ "Magadi|Kenya": null
 }

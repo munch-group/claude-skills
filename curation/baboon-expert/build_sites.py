@@ -300,6 +300,34 @@ def wildman2004():
         "P. ursinus", 1, "same coordinates as Limpopo (Lim) in zinner-2011-voyagers")
 
 
+# 12. Sithaldeen et al. 2009 (Mol Phylogenet Evol), Table 1 ------------------
+def sithaldeen2009():
+    """DMS coordinates; the PDF renders the prime as "0" and the double prime as "00".
+    Samples sharing a coordinate are merged into one row; codes are the map IDs."""
+    flat = " ".join(text("sithaldeen-2009-chacma").split())
+    seg = flat[flat.find("Collection details and GenBank"):][:4000]
+    pat = re.compile(r"P\. ursinus ((?:[A-Z][A-Za-z]+(?: District)?, (?:SA|Namibia|Botswana|"
+                     r"Zambia))|Namibia) (\d+)/C176(\d{2})0(\d{2})00S, (\d+)/C176(\d{2})0(\d{2})00E "
+                     r"(U\d+) (FJ\d+|Burrell et al\.) (\d+)")
+    groups = {}
+    for m in pat.finditer(seg):
+        reg, d1, m1, s1, d2, m2, s2, hap, acc, mid = m.groups()
+        lat = -(int(d1) + int(m1) / 60 + int(s1) / 3600)
+        lon = int(d2) + int(m2) / 60 + int(s2) / 3600
+        groups.setdefault((reg, round(lat, 5), round(lon, 5)), []).append(mid)
+    assert sum(len(v) for v in groups.values()) == 36, groups
+    for (reg, lat, lon), ids in groups.items():
+        place, _, c = reg.rpartition(", ")
+        if not place:
+            place, c = "", reg
+        c = {"SA": "South Africa"}.get(c, c)
+        label = (place.replace("Cape", " Cape").replace("KwaZuluNatal", "KwaZulu-Natal")
+                 .replace("FreeState", "Free State").strip() or c)
+        add("sithaldeen-2009-chacma", ids[0] if len(ids) == 1 else f"{ids[0]}-{ids[-1]}",
+            f"{label} (map {'/'.join(ids)})", c, lat, lon, "point", "Table 1",
+            "P. ursinus", len(ids), "")
+
+
 # 11. Coordinates given in running text --------------------------------------
 def text_mentions():
     T = [("steely-2017-alu-structure", "Amboseli National Park (SNPRC founder origin)",
@@ -335,10 +363,61 @@ def text_mentions():
             (a[0] + b[0]) / 2, (a[1] + b[1]) / 2, "approx", "text (Methods)",
             "P. papio", "",
             f"midpoint of study-area limits N {a[0]},{a[1]} / S {b[0]},{b[1]}")
+    # Rogers et al. 1996: Mikumi study groups at 7 deg 15' S, 37 deg 10' E
+    add("rogers-1996-mikumi", "", "Mikumi National Park, central study groups",
+        "Tanzania", -(7 + 15 / 60), 37 + 10 / 60, "minute", "text (Methods)",
+        "P. cynocephalus", "27", "four social groups")
+    # Bergey et al. 2016: one coordinate given for the Awash trapping area
+    add("bergey-2016-dopamine", "", "Awash National Park (trapping area)",
+        "Ethiopia", 8.86, 40.06, "approx", "text (Methods)", "P. anubis x P. hamadryas",
+        "", "single coordinate for the study area; animals trapped 1984-1998")
+    # Ferreira da Silva et al. 2026: site reference points given to the second
+    add("ferreira-da-silva-2026-mozambique", "", "Gorongosa National Park (GNP)",
+        "Mozambique", -(18 + 43 / 60 + 56.54 / 3600), 34 + 16 / 60 + 31.58 / 3600,
+        "approx", "text (Methods)", "P. ursinus griseipes", "198",
+        "reference point for a 3,770 km2 park; sample GPS points not given")
+    add("ferreira-da-silva-2026-mozambique", "", "Catapu Forest Reserve (CFR)",
+        "Mozambique", -(16 + 50 / 60 + 54.11 / 3600), 34 + 11 / 60 + 11.94 / 3600,
+        "approx", "text (Methods)", "P. ursinus griseipes", "64",
+        "reference point for a 250 km2 reserve")
+    # Elton and Dunn 2020 Table 4: museum-skull provenances (0.1 degree),
+    # each linked to the diet data of a field site named in the note
+    elton = [("P. papio", "Senegal", 13.3, -12.9, 6, "Mount Assirik"),
+             ("P. hamadryas", "Ethiopia", 9.6, 41.9, 5, "Erer-Gota"),
+             ("P. anubis", "Togo", 9.3, 0.8, 1, "Comoe"),
+             ("P. anubis", "Togo", 9.4, 1.5, 1, "Comoe"),
+             ("P. anubis", "Ghana", 9.7, -1.8, 1, "Comoe"),
+             ("P. anubis", "Togo", 9.4, 0.6, 1, "Comoe"),
+             ("P. anubis", "Tanzania", -5.2, 30.3, 1, "Gombe"),
+             ("P. anubis", "Tanzania", -4.0, 29.6, 1, "Gombe"),
+             ("P. anubis", "Kenya", -2.1, 34.6, 1, "Masai Mara"),
+             ("P. anubis", "Kenya", -1.8, 34.5, 2, "Masai Mara"),
+             ("P. anubis", "Tanzania", -2.3, 34.8, 1, "Masai Mara"),
+             ("P. anubis", "Kenya", -1.3, 35.6, 1, "Masai Mara"),
+             ("P. anubis", "Kenya", -1.0, 36.3, 1, "Chololo"),
+             ("P. anubis", "Kenya", -1.2, 36.4, 3, "Chololo"),
+             ("P. anubis", "Kenya", -0.2, 37.3, 1, "Gilgil"),
+             ("P. anubis", "Kenya", -0.4, 37.0, 1, "Gilgil"),
+             ("P. anubis", "Kenya", -0.2, 36.8, 1, "Gilgil"),
+             ("P. anubis", "Kenya", -0.2, 37.0, 2, "Gilgil"),
+             ("P. cynocephalus", "Kenya", -2.6, 38.1, 1, "Amboseli"),
+             ("P. cynocephalus", "Kenya", -2.4, 37.9, 3, "Amboseli"),
+             ("P. cynocephalus", "Tanzania", -3.4, 37.3, 1, "Amboseli"),
+             ("P. cynocephalus", "Tanzania", -6.8, 37.0, 4, "Mikumi"),
+             ("P. cynocephalus", "Tanzania", -7.3, 37.0, 1, "Mikumi"),
+             ("P. ursinus", "South Africa", -31.8, 22.8, 1, "Giant's Castle"),
+             ("P. ursinus", "South Africa", -32.3, 24.5, 2, "Giant's Castle"),
+             ("P. ursinus", "South Africa", -31.0, 23.8, 1, "Giant's Castle")]
+    for taxon, ctry, lat, lon, n, site in elton:
+        ns, ew = ("S" if lat < 0 else "N"), ("W" if lon < 0 else "E")
+        add("elton-2020-biogeography", "",
+            f"museum skull, {taxon} ({abs(lat)}{ns} {abs(lon)}{ew})",
+            ctry, lat, lon, "approx", "Table 4", taxon, str(n),
+            f"skull linked to diet data from {site}")
 
 
 for f in (zinner2009, zinner2011, kopp2014ooa, kopp2014social, keller2010,
-          zinner2015, sithaldeen2015, chiou2021, roberts2010, wildman2004,
+          zinner2015, sithaldeen2015, sithaldeen2009, chiou2021, roberts2010, wildman2004,
           text_mentions):
     before = len(rows)
     f()

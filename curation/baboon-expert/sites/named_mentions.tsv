@@ -98,3 +98,49 @@ winney-2004-redsea	Al-Akhal	SA-al-akhal	n = 6
 wu-2020-mutation	SNPRC	US-snprc
 zinner-2018-kipunji	Udzungwa Mountains National Park	TZ-udzungwa	17 yellow baboons
 kopp-2015-guinea-dispersal	Simenti	=Simenti	CRP Simenti study community
+stadele-2015-hamadryas-dispersal	Filoha, Awash National Park (five bands)	ET-filoha	n = 244 individuals
+stadele-2016-hamadryas-kin	Filoha, Awash National Park (Band 1)	ET-filoha	n = 156 individuals
+hammond-2006-dispersal	Abha	SA-abha	n = 244 (16 adult males, 52 adult females)
+hammond-2006-dispersal	Baha	SA-baha	
+hammond-2006-dispersal	Taif	SA-taif	
+hammond-2006-dispersal	Al-Akhal	SA-al-akhal	no adult females
+lawson-handley-2006-ychrom	Abha	SA-abha	n = 69 males
+lawson-handley-2006-ychrom	Baha	SA-baha	n = 12 males
+lawson-handley-2006-ychrom	Taif	SA-taif	n = 13 males
+lawson-handley-2006-ychrom	Al-Akhal	SA-al-akhal	n = 3 males
+lawson-handley-2006-ychrom	Filwoha, Ethiopia (comparison data from Woolley-Barker 1999)	ET-filoha	allelic-richness comparison only
+alberts-2001-amboseli	Amboseli basin (five study groups, SW basin)	KE-amboseli	180 animals scored in July 2000
+charpentier-2008-maturity	Amboseli basin (wild-feeding study groups; Lodge Group excluded)	KE-amboseli	n = 242 (152 females, 90 males)
+charpentier-2012-amboseli	Amboseli	KE-amboseli	n = 446 (earlier genotypes)
+charpentier-2012-amboseli	Maasai Mara	KE-masai-mara	anubis reference
+charpentier-2012-amboseli	Mikumi	TZ-mikumi	n = 20, yellow reference (Tung et al. 2009)
+charpentier-2012-amboseli	Bissil	KE-bissil	
+charpentier-2012-amboseli	Emali	KE-emali	hybrid population
+charpentier-2012-amboseli	Kiboko	KE-kiboko	hybrid population
+charpentier-2012-amboseli	Kibwezi	KE-kibwezi	hybrid population (mostly yellow)
+charpentier-2012-amboseli	Magadi	KE-magadi	
+charpentier-2012-amboseli	Nairobi	KE-nairobi	
+charpentier-2012-amboseli	Nakuru	KE-nakuru	
+charpentier-2012-amboseli	Namanga	KE-namanga	hybrid population (mostly anubis)
+charpentier-2012-amboseli	Olorgesailie	KE-olorgesailie	
+charpentier-2012-amboseli	Oloitoktok	KE-oloitoktok	hybrid population (mostly yellow)
+charpentier-2012-amboseli	Sultan Hamud	KE-sultan-hamud	
+charpentier-2012-amboseli	Taveta	KE-taveta	yellow
+szmulewicz-1999-awash-alu	Awash National Park (hamadryas, anubis and hybrid groups)	ET-awash	n = 179, sampled 1973, 1995, 1997
+newman-2004-mtdna	Gilgil, Kenya (wild-caught olive)	KE-gilgil	n = 4
+newman-2004-mtdna	Mikumi NP, Tanzania (wild yellow)	TZ-mikumi	n = 5
+newman-2004-mtdna	SFBR colony, San Antonio	US-snprc	captive chacma, Guinea, hamadryas, olive and yellow
+tung-2009-darc	Amboseli	KE-amboseli	n = 190 screened, 174 sequenced
+tung-2009-darc	Masai Mara Reserve	KE-masai-mara	n = 10 (Sapolsky samples)
+tung-2009-darc	Mikumi National Park	TZ-mikumi	n = 20 (Rogers samples)
+storz-2001-inheritance	Amboseli basin (vital rates; census N = 480)	KE-amboseli	demographic model, no samples
+storz-2002-ne	Amboseli basin	KE-amboseli	n = 136 genotyped; census N = 480
+storz-2002-decline	Amboseli basin (blood samples; described as East Africa)	KE-amboseli	n = 100
+rogers-2000-linkage	SFBR pedigreed breeding colony, San Antonio	US-snprc	n = 694 genotyped
+cox-2006-linkage	SNPRC pedigreed breeding colony, San Antonio	US-snprc	n = 984 genotyped
+martinez-2019-gorongosa	Gorongosa National Park (field observations, 8 skulls)	MZ-gorongosa	2016-2017 fieldwork
+ackermann-2006-morphology	SFBR pedigreed colony, San Antonio	US-snprc	169 crania (purebred and hybrid)
+ackermann-2006-morphology	Likabula, Mulanje Mountains, Malawi	MW-mulanje	museum hybrid KM 11541 (1946)
+ackermann-2006-morphology	Ntchisi Mountain, Malawi	MW-ntchisi	museum hybrid KM 11542 (1946)
+ackermann-2006-morphology	Marandellas, Zimbabwe	ZW-marondera	museum hybrids TM 757, TM 4078
+ferreira-da-silva-2026-mozambique	near Johannesburg, South Africa	ZA-johannesburg	n = 20 faecal samples

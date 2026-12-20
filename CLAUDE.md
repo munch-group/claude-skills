@@ -65,8 +65,9 @@ immunology, no Vero cells, no methylation.
   question doesn't ask). Two bad DOI links (Q03, Q07) led to a stricter
   citation rule in both SKILL.md files and a citation check in
   `run-knowledge-evals.py` (9a65da9); Q03/Q07 reruns ×3: links all correct.
-  Expected-answer keys for Q03 (two different 17% figures) and Q07
-  (SNP panels, not asked) could be tightened.
+  Q03 and Q07 expected answers fixed (both 17% figures; SNP panels
+  optional); reruns ×2: Q07 2/2 correct, Q03 1 correct, 1 partial (left
+  out the Nevis figure).
 
 ## Next steps
 

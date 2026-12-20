@@ -35,7 +35,7 @@ Formats are as in `evals/baboon-expert/questions.md`.
 ## Q03: Caribbean founding
 - Kind: knowledge
 - Prompt: Were the vervets of Barbados and St Kitts founded from the same source population?
-- Expected answer: Both are West African C. sabaeus, but Barbados is nearly as distinct from St Kitts/Nevis as from Gambian sabaeus, suggesting two independent founding events and bottlenecks; Nevis was likely founded from St Kitts (17% lower diversity). St Kitts mtDNA groups with Senegal/Mauritania (Haus et al. 2013a).
+- Expected answer: Probably not. Both are West African C. sabaeus, but Barbados is nearly as distinct from St Kitts/Nevis as from Gambian sabaeus, suggesting two independent founding events and bottlenecks (Svardal et al. 2017). Two different 17% figures are both correct: diversity is reduced by 28% and 17% relative to Gambia (by order of mention Barbados and St Kitts/Nevis, a reading the paper leaves implicit), and Nevis has 17% lower diversity than St Kitts and is a genetic subset of it, so was likely founded from St Kitts. St Kitts mtDNA groups with Senegal/Mauritania (Haus et al. 2013a); a useful extra, not essential.
 - Should load: vervet-expert
 - Source: svardal-2017-hybridization (https://doi.org/10.1038/ng.3980); haus-2013-mtdna (https://doi.org/10.1002/ajp.22113)
 
@@ -63,7 +63,7 @@ Formats are as in `evals/baboon-expert/questions.md`.
 ## Q07: Vervet Research Colony founders
 - Kind: knowledge
 - Prompt: How many founders did the Vervet Research Colony have, where did they come from, and how many colony members were sequenced?
-- Expected answer: 57 wild-caught founders from St Kitts and Nevis (founded 1970s–80s); 725 sequenced, 721 after QC; ~500K SNP association and ~150K linkage panels.
+- Expected answer: 57 wild-caught founders from St Kitts and Nevis (Caribbean C. sabaeus; colony founded at UCLA in the 1970s–80s); 725 colony members sequenced, 721 after QC (Huang et al. 2015). The ~500K association and ~150K linkage SNP panels are a useful extra, not essential.
 - Should load: vervet-expert
 - Source: huang-2015-721genomes (https://doi.org/10.1186/s12915-015-0152-2)
 

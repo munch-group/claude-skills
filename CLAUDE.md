@@ -57,16 +57,15 @@ immunology, no Vero cells, no methylation.
 - Evals in `evals/vervet-expert/questions.md`: Q01–Q14 knowledge,
   T13–T22 triggers, B50 and B52 boundary; B49 is in the baboon file and
   B51 in admixture-introgression; all indexed in `evals/BOUNDARIES.md`.
-- Routing run: 17/26 passed, 0 failed. B49–B52, T13 and all baboon
-  triggers T01–T12 passed. **T14–T22 errored** ("result error: success",
-  apparently the usage limit), not failed.
+- Routing: all 26 pass. B49–B52, T13 and baboon triggers T01–T12 on
+  2026-12-18; T14–T22 (errored then at the usage limit) rerun
+  2026-12-20, 9/9.
 - Knowledge evals: **not run** (stopped at the usage limit).
 
 ## Next steps
 
 1. Done: c95ee8d and the private folders are in this folder.
-2. Rerun the errored routing tests:
-   `python3 scripts/run-boundary-evals.py T14 T15 T16 T17 T18 T19 T20 T21 T22`
+2. Done 2026-12-20: errored routing tests T14–T22 rerun, 9/9 passed.
 3. Run `python3 scripts/run-knowledge-evals.py vervet-expert --jobs 4`;
    read the with-skill answers yourself (the grader makes mistakes).
 4. Kasper: `walls push main`, then upload `dist/vervet-expert.zip`.

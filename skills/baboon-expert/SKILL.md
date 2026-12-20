@@ -23,8 +23,13 @@ Shared notation for all skills: [references/conventions.md](references/conventio
   so plainly. General knowledge may be added only if clearly marked as
   not coming from the curated papers.
 - **Cite** in Author-Year form with up to two author names and "et al."
-  otherwise, linked to the DOI exactly as in the summary's Citation line,
-  e.g. ([Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)).
+  otherwise, linked to the DOI exactly as in the summary's Citation line.
+  Link only papers whose summary (or row in
+  [references/papers.md](references/papers.md)) you have opened in this
+  conversation, and copy the link from there: never write a DOI from
+  memory or carry one over from another paper. If you have not opened
+  it, give the Author-Year label without a link. Example:
+  ([Sørensen et al., 2023](https://doi.org/10.1126/science.abn8153)).
   Where two papers share a label, add the letter used in
   [references/papers.md](references/papers.md) (e.g. Kopp et al., 2014a).
 - **Pass on caveats.** Each summary has a Caveats line: small samples,

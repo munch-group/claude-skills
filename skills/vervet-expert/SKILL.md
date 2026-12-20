@@ -26,8 +26,13 @@ Shared notation for all skills: [references/conventions.md](references/conventio
   General knowledge may be added only if clearly marked as not coming
   from the curated papers.
 - **Cite** in Author-Year form with up to two author names and "et al."
-  otherwise, linked to the DOI exactly as in the summary's Citation line,
-  e.g. ([Svardal et al., 2017](https://doi.org/10.1038/ng.3980)).
+  otherwise, linked to the DOI exactly as in the summary's Citation line.
+  Link only papers whose summary (or row in
+  [references/papers.md](references/papers.md)) you have opened in this
+  conversation, and copy the link from there: never write a DOI from
+  memory or carry one over from another paper. If you have not opened
+  it, give the Author-Year label without a link. Example:
+  ([Svardal et al., 2017](https://doi.org/10.1038/ng.3980)).
   Where two papers share a label, add the letter used in
   [references/papers.md](references/papers.md) (Haus et al., 2013a/b;
   Turner et al., 2016a/b).

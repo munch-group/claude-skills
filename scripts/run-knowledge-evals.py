@@ -28,6 +28,13 @@ Results go to evals/results/knowledge-<skill>-<time>.json (git-ignored).
 Sessions run on whatever Claude Code is signed in with; the printed dollar
 figure is Claude Code's API-equivalent estimate, not a charge. The grader is
 a model too: read the answers in the JSON before trusting a verdict.
+
+Citation check (no model): every [Label](https://doi.org/DOI) link in an
+answer is compared with the DOIs in the skills' summaries (Citation lines)
+and reference files. A link fails if its DOI is in none of them, or if the
+label has a year and its first author or year differs from the paper the DOI belongs
+to. Failures are listed per answer as "citations" in the JSON and marked
+"!cite" in the table; they do not change the grade.
 """
 from __future__ import annotations
 
@@ -98,6 +105,7 @@ class Run:
     verdict: str = ""
     missing: list[str] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
+    citations: list[str] = field(default_factory=list)
 
 
 def parse(skill: str) -> list[Question]:
@@ -120,6 +128,38 @@ def parse(skill: str) -> list[Question]:
         except KeyError as e:
             sys.exit(f"{m.group(1)}: missing field {e}")
     return qs
+
+
+LINK = re.compile(r"\[([^\]]+)\]\(https?://(?:dx\.)?doi\.org/([^)\s]+)\)")
+
+
+def doi_labels() -> dict[str, set[str]]:
+    """DOI (lower case) -> labels such as "Svardal et al., 2017" used for it
+    in the skills' summaries and reference files."""
+    known: dict[str, set[str]] = {}
+    for f in [*SKILLS_DIR.glob("*/summaries/*.md"), *SKILLS_DIR.glob("*/references/*.md")]:
+        for label, doi in LINK.findall(f.read_text(encoding="utf-8")):
+            known.setdefault(doi.lower(), set()).add(label)
+    return known
+
+
+def label_key(label: str) -> tuple[str, str]:
+    """(first author's last name, year) from an Author-Year label."""
+    m = re.search(r"(\d{4})", label)
+    author = re.split(r"\s+(?:et al\.?|and|&)\s*|,", label.strip())[0].strip().lower()
+    return author, m.group(1) if m else ""
+
+
+def check_citations(answer: str, known: dict[str, set[str]]) -> list[str]:
+    bad = []
+    for label, doi in LINK.findall(answer):
+        labels = known.get(doi.lower())
+        if not labels:
+            bad.append(f"{label} -> {doi}: DOI not in any skill file")
+        elif label_key(label)[1] and label_key(label) not in {label_key(k) for k in labels}:
+            # labels without a year (e.g. "doi", a bare DOI) are only checked for the DOI
+            bad.append(f"{label} -> {doi}: DOI belongs to {sorted(labels)[0]}")
+    return bad
 
 
 def make_workspace(with_skills: bool) -> Path:
@@ -220,6 +260,7 @@ def main() -> int:
         sys.exit("claude (Claude Code CLI) is not on PATH")
 
     conds = [args.only] if args.only else ["with", "without"]
+    known = doi_labels()
     wss = {c: make_workspace(c == "with") for c in conds}
     grader_ws = make_workspace(False)
     repo_skills = {d.name for d in SKILLS_DIR.iterdir() if (d / "SKILL.md").is_file()}
@@ -237,6 +278,7 @@ def main() -> int:
         run.answer, run.loaded, run.cost, run.error = claude(
             q.prompt, wss[c], args.model, args.timeout, TOOLS, ANSWER_HINT, iso[c])
         if not run.error:
+            run.citations = check_citations(run.answer, known)
             grade(q, run, args.grader_model, args.timeout, grader_ws)
         return run
 
@@ -249,7 +291,8 @@ def main() -> int:
                 q, run = futs[fut], fut.result()
                 runs[q.qid].append(run)
                 print(f"[{n}/{len(jobs)}] {q.qid} {run.condition:7} "
-                      f"{run.error or run.verdict}  loaded={run.loaded or '-'}", flush=True)
+                      f"{run.error or run.verdict}  loaded={run.loaded or '-'}"
+                      + "".join(f"\n    citation: {b}" for b in run.citations), flush=True)
     finally:
         for ws in [*wss.values(), grader_ws]:
             shutil.rmtree(ws, ignore_errors=True)
@@ -262,7 +305,8 @@ def main() -> int:
         cells = []
         for c in conds:
             rs = [r for r in runs[q.qid] if r.condition == c]
-            cells.append(", ".join(r.error and "error" or r.verdict for r in rs))
+            cells.append(", ".join((r.error and "error" or r.verdict)
+                                   + (" !cite" if r.citations else "") for r in rs))
             for r in rs:
                 cost += r.cost
                 totals[c][0] += score.get(r.verdict, 0.0)
@@ -271,7 +315,9 @@ def main() -> int:
     print()
     for c in conds:
         s, n = totals[c]
-        print(f"{c}: {s:g}/{n} (correct = 1, partial = 0.5)")
+        nbad = sum(bool(r.citations) for rs in runs.values() for r in rs if r.condition == c)
+        print(f"{c}: {s:g}/{n} (correct = 1, partial = 0.5); "
+              f"{nbad} answer(s) with a bad citation link")
     print(f"API-equivalent ${cost:.2f}; {time.time() - started:.0f}s")
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)

@@ -60,15 +60,21 @@ immunology, no Vero cells, no methylation.
 - Routing: all 26 pass. B49–B52, T13 and baboon triggers T01–T12 on
   2026-12-18; T14–T22 (errored then at the usage limit) rerun
   2026-12-20, 9/9.
-- Knowledge evals: **not run** (stopped at the usage limit).
+- Knowledge evals (2026-12-20): grader 10/14 with skill, 5/14 without;
+  on reading about 13–14/14 on facts (the partials are mostly key items the
+  question doesn't ask). Two bad DOI links (Q03, Q07) led to a stricter
+  citation rule in both SKILL.md files and a citation check in
+  `run-knowledge-evals.py` (9a65da9); Q03/Q07 reruns ×3: links all correct.
+  Expected-answer keys for Q03 (two different 17% figures) and Q07
+  (SNP panels, not asked) could be tightened.
 
 ## Next steps
 
 1. Done: c95ee8d and the private folders are in this folder.
 2. Done 2026-12-20: errored routing tests T14–T22 rerun, 9/9 passed.
-3. Run `python3 scripts/run-knowledge-evals.py vervet-expert --jobs 4`;
-   read the with-skill answers yourself (the grader makes mistakes).
-4. Kasper: `walls push main`, then upload `dist/vervet-expert.zip`.
+3. Done 2026-12-20: vervet knowledge evals (see above).
+4. Kasper: `walls push main`, then upload `dist/vervet-expert.zip` and
+   re-upload `dist/baboon-expert.zip` (citation rule changed).
 5. More vervet summaries need PDFs: `curation/vervet-expert/needed-pdfs.md`
    (paywalled list plus six free-to-read PMC papers and three OA papers the
    publishers block for scripts). Kasper puts PDFs in `vervet-pdfs/`;

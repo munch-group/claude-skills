@@ -18,14 +18,15 @@ and the eval runners.
 - Do not commit `claude.sh` (not ours).
 - Tell Kasper before using sub-agents (he usually says yes).
 
-## Status (2026-12-19)
+## Status (2026-12-20)
 
 ### Where the latest work is
 
 This folder (`/home/kmt/claude-skills`) has everything: c95ee8d was merged
 from the old folder `/home/kmt/_claude-skils` on 2026-12-19, and the
-git-ignored `curation/*/private/` folders were copied over. c95ee8d is not
-pushed yet.
+git-ignored `curation/*/private/` folders were copied over. Nothing from
+c95ee8d onwards is pushed yet. Git in the box has no identity: the repo's
+own `git config` now sets user.name/email to Kasper's (not --global).
 
 ### baboon-expert: done
 
@@ -34,7 +35,7 @@ gazetteer, evals (knowledge with skill 14/18 by grader, about 16/18 on
 reading; routing 15/15 boundary tests, trigger tests all pass after the
 description change). Tested on claude.ai by Kasper: works.
 
-### vervet-expert: built, partly tested (commit c95ee8d, not pushed)
+### vervet-expert: built and tested (not pushed, not uploaded)
 
 Mirrors baboon-expert for genus *Chlorocebus*. Scope chosen: population
 genomics, phylogeny, hybridisation, colony and Caribbean/island
@@ -69,21 +70,40 @@ immunology, no Vero cells, no methylation.
   optional); reruns ×2: Q07 2/2 correct, Q03 1 correct, 1 partial (left
   out the Nevis figure).
 
+### Other work 2026-12-20
+
+- `curation/RECIPE.md`: how to build a taxon expert skill (steps, Kasper's
+  decisions, lessons), and a comparison of the baboon and vervet scripts
+  (config vs logic differences). Plan: shared `curation/lib/` + per-skill
+  config only when a third expert skill is planned; then a thin local
+  skill `.claude/skills/expert-builder/` pointing at the recipe.
+- `tool-skill-prompt.md` (Kasper moved it to the parent folder): asks the
+  session working on the GWF analysis-module template to write the
+  how-to-build-a-module guidance into the template repo, and to draft a
+  module-catalogue skill in `claude-skills-draft/<name>/` for this repo.
+- Two-skill boundary tests rerun with `--repeat 3`: 15/30, details and
+  options in `evals/BOUNDARIES.md`, Pending.
+
 ## Next steps
 
-1. Done: c95ee8d and the private folders are in this folder.
-2. Done 2026-12-20: errored routing tests T14–T22 rerun, 9/9 passed.
-3. Done 2026-12-20: vervet knowledge evals (see above).
-4. Kasper: `walls push main`, then upload `dist/vervet-expert.zip` and
-   re-upload `dist/baboon-expert.zip` (citation rule changed).
-5. More vervet summaries need PDFs: `curation/vervet-expert/needed-pdfs.md`
+1. Kasper: `walls push main` (c95ee8d onwards), then upload
+   `dist/vervet-expert.zip` and re-upload `dist/baboon-expert.zip`
+   (citation rule changed). Test vervet-expert on claude.ai.
+2. More vervet summaries need PDFs: `curation/vervet-expert/needed-pdfs.md`
    (paywalled list plus six free-to-read PMC papers and three OA papers the
    publishers block for scripts). Kasper puts PDFs in `vervet-pdfs/`;
-   summarise, check, add to gazetteer, rerun `build_papers_md.py`,
-   `render_overview.py`, and update the overview's Gaps section.
-6. Gazetteer gaps: Svardal 2017 Supplementary Data 1 and Warren 2015
+   follow `curation/RECIPE.md`, "Later: adding papers".
+3. Gazetteer gaps: Svardal 2017 Supplementary Data 1 and Warren 2015
    Table S14 (sampling localities) were not available.
+4. When the GWF session's draft arrives (`claude-skills-draft/<name>/`):
+   add the skill here, renumber its Qxx/Txx/Bxx, add boundary rows to
+   `evals/BOUNDARIES.md`, run its routing and knowledge evals, add it to
+   the README table and "Not for" lines in the method skills.
+5. The nine method and biology skills are still scaffolds (8–12 TODOs
+   each). Once written, revisit the failing two-skill tests B06, B19,
+   B25, B30, B40, B43 (rerun, mark "any", or add "use together with"
+   lines; see `evals/BOUNDARIES.md`, Pending).
+6. Optional: the baboon knowledge evals predate the citation check; a
+   rerun would show whether baboon answers have bad DOI links too.
 7. A macaque skill was mentioned once by Kasper and then dropped; not
-   pending unless he asks.
-8. Pending from before: rerun the two-skill boundary tests with
-   `--repeat 3` (see `evals/BOUNDARIES.md`, end).
+   pending unless he asks. If it comes back, start from `curation/RECIPE.md`.

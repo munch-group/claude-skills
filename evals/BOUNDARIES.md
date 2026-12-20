@@ -71,3 +71,14 @@ least one, for 'any') and none under Should not load did.
   because skill bodies were still stubs. Rerun the nine two-skill tests
   with `--repeat 3` once skills have content:
   `scripts/run-boundary-evals.py B06 B09 B16 B19 B25 B30 B40 B43 B45 --repeat 3`
+- Rerun 2026-12-20 (`--repeat 3`, plus B52): 15/30. Pass 3/3: B09, B16,
+  B45, B52 (baboon + vervet, the only pair with two finished skills).
+  B25 2/3, B06 1/3. Fail 0/3, always only the first skill: B19
+  (phase-type-coalescent, not demographic-inference), B30 (arg-inference,
+  not coalescent-theory), B40 (sperm-chromatin, not
+  meiosis-spermatogenesis), B43 (sex-chromosome-evolution, not
+  meiosis-spermatogenesis). The method and biology skills are still
+  scaffolds (8–12 TODOs each), so the condition above is not met yet.
+  Once they have content, either rerun, or decide per test whether one
+  skill is enough (then mark it "any") or add a "use together with"
+  line to the descriptions.

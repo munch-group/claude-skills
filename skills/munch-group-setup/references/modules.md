@@ -1,76 +1,61 @@
 # Module catalogue
 
-gwf analysis modules made from munch-group-tool. Pin the version given
-(`git checkout vX.Y.Z` in `modules/<name>`). Each module's full settings
-are in its `docs/configuration.qmd` and `SCHEMA`; its outputs in
-`docs/outputs.qmd`; docs are published at
+gwf analysis modules made from munch-group-tool, generated from each
+module's `module.yml` by `scripts/build_catalogue.py` (do not edit by hand).
+Pin the version given (`git checkout vX.Y.Z` in `modules/<name>`). Each
+module's full settings are in its `docs/configuration.qmd` and `SCHEMA`, its
+outputs in `docs/outputs.qmd`; docs are published at
 `https://munch-group.github.io/<name>/`.
 
-TODO: generated from module metadata by scripts/build_catalogue.py once
-munch-group-tool has the metadata format; written by hand until then.
+## itrails — TRAILS coalescent HMM with iTRAILS (incomplete lineage sorting, gene-tree topologies along the genome)
 
-## rfmix — local ancestry inference
+- Repo: https://github.com/munch-group/itrails · v1.0.0 · stable
+- Tasks: incomplete lineage sorting, ILS, TRAILS, iTRAILS, coalescent HMM, gene-tree topologies, speciation times, ancestral population sizes
+- Inputs:
+  - four-genome MAF alignment (species A, B, C, outgroup), or phased VCFs plus a reference FASTA (vcf2maf writes one haplotype per sample)
+  - iTRAILS config (parameter ranges, species_list)
+- Outputs:
+  - optimize/{name}.best_model.yaml (fitted sizes and split times)
+  - viterbi/{name}.viterbi.csv and posterior/{name}.posterior.csv, concatenated across windows
+- Main settings: `window_size`, `block_size`, `regions`, `haplotype`, `config`
+- Notes: The example is slow, so the smoke run uses test/smoke/ (about 15 minutes).
 
-- Repo: https://github.com/munch-group/rfmix · version v1.0.0 · stable
-- Does: per analysis and set of chromosomes, extracts the reference panel
-  and query samples into BCFs (bcftools) and runs RFMix per chromosome.
-- Inputs: phased VCF(s) per set, `sample_map` (reference sample, tab,
-  population), `query_samples` (file or list), a genetic map per set.
-- Outputs: `steps/rfmix/` (RFMix `.msp.tsv`, `.fb.tsv`, `.Q`, `.sis.tsv`
-  per chromosome).
-- Main settings: `min_maf`, `em_iterations`, `generations`,
-  `reanalyze_reference`; resources per step (`prep`, `rfmix`).
-- Notes: `rfmix_workflow()` keeps the pre-template Python interface for old
-  parents. Smoke run: about 2 minutes.
+## recalling — read mapping, sex-aware variant calling and joint genotyping with GATK
 
-## itrails — TRAILS coalescent HMM (incomplete lineage sorting along the genome)
+- Repo: https://github.com/munch-group/recalling · v0.1.0 · new
+- Tasks: read mapping, variant calling, genotyping, joint genotyping, GATK, HaplotypeCaller, bwa, sex check, gVCF
+- Inputs:
+  - reference FASTA (path or URL, with checksums)
+  - sample table (sample, sex, r1, r2, checksums; local FASTQs or URLs such as ENA)
+  - regions table, committed after the sex check
+- Outputs:
+  - per-sample BAMs and gVCFs; sex/samples.tsv (sex check)
+  - cohort VCFs per batch and region class (autosomes, X, Y, PAR, mitochondria)
+- Main settings: `gigabytes_per_shard`, `chunk_size`, `segments_per_group`, `keep_intermediate`, `scratch`
+- Notes: The primate diversity panel's pipeline with the paper's tool versions (gatk4 4.4.0.0, bwa 0.7.17; linux-64 only). Two stages by design - without regions, or with a sample lacking sex, an analysis stops after the sex check. Tested on simulated data only (URL downloads, Slurm scratch and a real genome untested). Smoke run about 20 minutes.
 
-- Repo: https://github.com/munch-group/itrails · version v1.0.0 · stable
-- Does: fits the TRAILS model with iTRAILS to a four-genome alignment
-  (species A, B, C, outgroup) and decodes gene-tree topologies.
-  Steps: vcf2maf (optional), split, optimize, viterbi, posterior, concat.
-- Inputs: a MAF alignment, or phased VCFs plus a reference FASTA (vcf2maf
-  writes the first haplotype of each sample onto the reference); an
-  iTRAILS config (parameter ranges, `species_list`).
-- Outputs: `optimize/{name}.best_model.yaml`, `viterbi/{name}.viterbi.csv`,
-  `posterior/{name}.posterior.csv`, concatenated across windows.
-- Main settings: `window_size`, `block_size`, `regions`, `haplotype`,
-  `config`.
-- Notes: slow example, so the smoke run uses `test/smoke/` (~15 min).
-  Used by baboon-itrails.
+## relate — genealogies, population sizes and selection with Relate (ARG inference)
 
-## relate — genealogies, population sizes, selection (ARG inference)
+- Repo: https://github.com/munch-group/relate · v1.0.0 · stable
+- Tasks: ARG inference, genealogies, tree sequence, Relate, population size history, coalescence rates, selection scan
+- Inputs:
+  - per-chromosome ({chrom}) phased VCF, ancestral genome, mask and genetic map
+  - poplabels; populations to run; haploid_chromosomes (X in males)
+- Outputs:
+  - steps/relate/: .anc/.mut, coalescence rates, selection p-values and a tskit .trees per chromosome and population
+- Main settings: `mutation_rate`, `years_per_generation`, `effective_size`, `relate_memory`
+- Notes: Relate is not on conda and its download needs a licence accepted (academic use), so save the archive as downloads/relate_v1.2.4_x86_64_static.tgz; the smoke run is local only (smoke_in_ci false).
 
-- Repo: https://github.com/munch-group/relate · version v1.0.0 · stable
-- Does: per analysis, chromosome and population: PrepareInputFiles.sh,
-  Relate, EstimatePopulationSize.sh, DetectSelection.sh, and a tskit tree
-  sequence.
-- Inputs: per-chromosome `{chrom}` paths: VCF, ancestral genome, mask,
-  genetic map; poplabels; populations; `haploid_chromosomes` (X in males).
-- Outputs: `steps/relate/` (.anc/.mut, coalescence rates, selection
-  p-values, .trees).
-- Main settings: `mutation_rate`, `years_per_generation`, `effective_size`,
-  `relate_memory`.
-- Notes: Relate is not on conda and its download needs a licence box
-  ticked: the archive must be saved as
-  `downloads/relate_v1.2.4_x86_64_static.tgz`; `smoke_in_ci: false`.
-  Used by relate1Kgenomes.
+## rfmix — local ancestry inference with RFMix
 
-## recalling — read mapping, sex-aware variant calling, joint genotyping (GATK)
-
-- Repo: https://github.com/munch-group/recalling · version v0.1.0 · new
-  (tested on simulated data only; URL downloads, Slurm scratch and a real
-  genome untested)
-- Does: the primate diversity panel's pipeline with the paper's tool
-  versions: reference, reads, bwa mem mapping, duplicate removal,
-  coverage, sex check, HaplotypeCaller with per-region ploidy by sex (X, Y,
-  PAR, mitochondria), GenomicsDB joint genotyping, concat.
-- Inputs: a reference (path or URL, with checksums), a sample table
-  (sample, sex, r1, r2, checksums; local paths or URLs, e.g. ENA), a
-  regions table (committed after the sex check).
-- Outputs: per-sample BAMs and gVCFs, `sex/samples.tsv`, cohort VCFs per
-  batch and region class.
-- Two stages by design: without `regions` (or with a sample lacking `sex`)
-  an analysis stops after the sex check; commit regions and sexes, then
-  call.
-- Notes: linux-64 only (gatk4 4.4.0.0, bwa 0.7.17); smoke run ~20 minutes.
+- Repo: https://github.com/munch-group/rfmix · v1.0.0 · stable
+- Tasks: local ancestry, local ancestry inference, admixture tracts, RFMix
+- Inputs:
+  - phased VCF(s) per set of chromosomes
+  - {'sample_map': 'reference sample <tab> population'}
+  - {'query_samples': 'file with one sample per line, or a list'}
+  - genetic map per set of chromosomes
+- Outputs:
+  - steps/rfmix/: RFMix .msp.tsv, .fb.tsv, .Q and .sis.tsv per chromosome
+- Main settings: `min_maf`, `em_iterations`, `generations`, `reanalyze_reference`
+- Notes: rfmix_workflow() keeps the pre-template Python interface for old parent workflows. Smoke run about 2 minutes.

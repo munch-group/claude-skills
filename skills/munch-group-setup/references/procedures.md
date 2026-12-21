@@ -102,18 +102,23 @@ the module, replace the project's `workflow.py`, `_gwfmodule.py` and
 
 ## Releasing
 
-Same in modules and templates (TODO: munch-group-library and
-munch-group-project are moving to it).
+The same in every repository made from a munch-group template (modules,
+libraries, projects) and in the templates themselves; the scripts
+(`tools/release.sh`, `release-check.sh`, `publish-release.sh`) are
+identical copies.
 
 1. On `main`, everything committed: `pixi run release <major|minor|patch|X.Y.Z> [--pre]`
-   (in a template: `tools/release.sh ...`). In a module it runs
-   `pixi run release-check` (unit tests and the smoke run in a fresh clone)
-   and commits the new version in `pixi.toml` ("Release vX.Y.Z"); in a
-   template it commits `VERSION`. Claude may run it when Kasper asks.
+   (in a template: `tools/release.sh ...`). It runs `pixi run
+   release-check` in a fresh clone (module: unit tests and the smoke run;
+   library: lint and tests) and commits the new version as "Release
+   vX.Y.Z": in `pyproject.toml` in a library (rc written `X.Y.Z.rcN`), in
+   `pixi.toml` otherwise; a template commits `VERSION`. Claude may run it
+   when Kasper asks.
 2. **(Kasper)** `walls push main`. The release job after the tests runs
    `tools/publish-release.sh`: if the version is newer than every tag it
    creates the tag and the GitHub release on the pushed commit, otherwise
-   it does nothing.
+   it does nothing. In a library the job uses TEMPLATE_UPDATE_TOKEN, so
+   that the tag starts the PyPI and conda workflows.
 
 Never edit the version line or `VERSION` by hand; never make release tags
 locally. Major: a configuration that worked no longer does or gives
@@ -129,11 +134,33 @@ for the box), resolve conflicts keeping the repository's own text and
 settings and taking the template's for template-owned files, then
 `pixi install --locked --all`, `pixi run test`, commit.
 
+## Shared pixi tasks
+
+Same name, same meaning in modules, libraries and projects: `test`, `lint`
+(ruff), `format`, `docs` (render the site, plus the API reference in a
+library), `notebooks` (re-run the doc notebooks), `commit` (commit staged
+changes with a Claude-written message; in a walls box it prints the
+`walls push` command), `release-check`, `release`. Modules add `smoke` and
+`install-envs`. Module CI does not run lint, so existing modules have lint
+warnings (mostly `zip()` without `strict=`); fix them only with care.
+
 ## Docs
 
-Each repository's Quarto site is published by its "Render and Publish"
-workflow on pushes to main. TODO: moving from the gh-pages branch to GitHub
-Pages deployed from Actions artifacts.
+Each repository's Quarto site is built by its "Render and Publish" workflow
+on pushes to main and deployed to GitHub Pages as a workflow artifact (no
+`gh-pages` branch). Once per repository the Pages source must be "GitHub
+Actions": `gh api -X POST repos/munch-group/NAME/pages -f build_type=workflow`
+(or `-X PUT` if Pages already exists). Sites are at
+`https://munch-group.github.io/NAME/`. A module with its own docs layout
+(itrails: a book at the root, output `_book`) keeps its own workflow.
+
+## Module catalogue
+
+`references/modules.md` is generated from each module's `module.yml`
+(summary, tasks, status, inputs, outputs, settings, notes) and the version
+in its `pixi.toml`: `pixi exec --spec pyyaml --spec python python
+scripts/build_catalogue.py <module checkouts...>`. Rebuild it after a module
+release or a new module.
 
 ## project-guide
 

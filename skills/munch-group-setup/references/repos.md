@@ -27,9 +27,11 @@ square brackets (`[[ name ]]`, `[% if %]`) because project files use
   tests on Python 3.11–3.14, releases to PyPI (Trusted Publishing) and the
   munch-group conda channel, quartodoc API docs, a review kit, a
   devcontainer. `tools/adopt.py` moves an old repository onto the template.
-- **munch-group-project**: analysis projects. TODO: being turned into a
-  Copier template in the parent-project shape (see "Analysis projects").
-  Until then, the two parent projects below are the model.
+- **munch-group-project**: analysis projects (a student's or postdoc's
+  repository), a Copier template in the parent-project shape: analyses.yml
+  of modules as submodules, notebooks, a Quarto book, optional slides and
+  thesis. Shares workflow.py, _gwfmodule.py, the release scripts and
+  template-update.yml with munch-group-tool (its CI checks they match).
 
 ## Modules (from munch-group-tool)
 

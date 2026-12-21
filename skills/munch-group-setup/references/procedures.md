@@ -60,23 +60,47 @@ module to modules.md.
 
 ## Create an analysis project
 
-TODO (munch-group-project is becoming a Copier template). Until then, copy
-the shape of relate1Kgenomes or baboon-itrails: `analyses.yml`,
-`modules/`, `workflow.py` and `_gwfmodule.py` from munch-group-tool,
-`.gwfconf.json` with `use_spec_hashes: true`, pixi.toml with gwf and
-pyyaml, tests that the workflow defines.
+From munch-group-project (a Copier template; questions: project_name,
+description, author_name, author_email, slides, thesis — both default no):
+
+```bash
+pixi exec copier copy gh:munch-group/munch-group-project my-project
+cd my-project && git init -b main && pixi install && pixi run test
+git add -A && git commit -m "Create my-project from template"
+```
+
+**(Kasper/student)** `gh repo create munch-group/my-project --private`
+outside the box, then `git remote add origin ...`, `walls push --setup URL`,
+`walls push main`. In a box, copier needs the template from a local
+checkout (see "Walls", with munch-group-project's URL).
+
+A project has: `analyses.yml` (modules to run), `modules/` (submodules),
+munch-group-tool's `workflow.py`/`_gwfmodule.py`/`.gwfconf.json`, one pixi
+environment (gwf, notebooks, quarto, ruff), `notebooks/`, `data/` (small
+committed inputs), a Quarto book rendered into `_book` (`pixi run docs`),
+tasks `add-module`, `install-envs`, `notebooks` and the shared ones;
+`release-check` runs lint and test (submodules come from the local
+checkout, no network). Project-specific steps: a `<name>_workflow.py` at
+the root listed with `path: .` and a `tool` environment in pixi.toml (see
+relate1Kgenomes); anything reusable becomes a module.
+
+Moving an existing project (old munch-group-project copies, relate1Kgenomes,
+baboon-itrails) onto it: munch-group-project's README, "Moving an existing
+project onto the template" (`copier copy` into the repository on a branch,
+keep the project's own files, take the template's infrastructure, merge
+pixi.toml and _quarto.yml by hand, remove rename.py/global_params/etc.).
 
 ## Add a module to a project
 
 ```bash
-git submodule add https://github.com/munch-group/<module>.git modules/<module>
-cd modules/<module> && git checkout vX.Y.Z && cd ../..
+pixi run add-module <module> [vX.Y.Z]            # default: newest release
+pixi run add-module <module> --from ../<module>  # in a box: from a local checkout
 ```
 
-In a box, clone from the sibling checkout instead and keep the GitHub URL
-for others: `git -c protocol.file.allow=always submodule update` after
-setting `submodule.modules/<module>.url` to the sibling path, then set it
-back to the GitHub URL and `git submodule sync`. Then add the module to
+`tools/add-module.sh` adds the submodule (recording the GitHub URL even
+with `--from`), checks out the release and stages it. In projects not made
+from the template: `git submodule add https://github.com/munch-group/<module>.git
+modules/<module>` and `git checkout vX.Y.Z` inside it. Then add the module to
 `analyses.yml` (`path: modules/<module>`, `output_dir:`, its keys: see the
 module's `docs/configuration.qmd`), `pixi run install-envs`,
 `pixi run gwf status`, commit. Kasper runs

@@ -54,8 +54,8 @@ copies of the template's.
   its old notebooks fail lint, Kasper to decide).
 - **baboon-itrails** (private): iTRAILS on phased baboon genomes; open
   issues before a real run are listed in its README. Moved onto
-  munch-group-project v1.0.0 on branch `project-template` (2026-12-21);
-  not yet on GitHub. Pages stays off (private).
+  munch-group-project v1.0.0 on branch `project-template` (2026-12-21).
+  Pages stays off (private).
 
 ## Other
 

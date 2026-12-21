@@ -49,13 +49,20 @@ copies of the template's.
 
 - **relate1Kgenomes** (public): Relate on 1000 Genomes; own module `onekg`
   (downloads, poplabels, deCODE map) feeding the relate module by file
-  paths. Keeps notebooks and earlier results.
+  paths. Keeps notebooks and earlier results. Moved onto
+  munch-group-project v1.0.0 on branch `project-template` (2026-12-21;
+  its old notebooks fail lint, Kasper to decide).
 - **baboon-itrails** (private): iTRAILS on phased baboon genomes; open
-  issues before a real run are listed in its README.
+  issues before a real run are listed in its README. Moved onto
+  munch-group-project v1.0.0 on branch `project-template` (2026-12-21);
+  not yet on GitHub. Pages stays off (private).
 
 ## Other
 
-- **project-guide**: Quarto book for newcomers (setup on GenomeDK, the
-  project template, git, gwf, notebooks, writing). TODO: being rebuilt.
+- **project-guide**: Quarto book for newcomers: getting started (laptop,
+  cluster, GenomeDK facts, starting a project from munch-group-project),
+  daily work (shared tasks, workflows of modules, notebooks in VS Code,
+  Quarto, git, Claude Code), background. When to update it: procedures.md,
+  "project-guide".
 - **claude-skills**: Claude skills, including this one; worked on in its
   own session (see its CLAUDE.md).

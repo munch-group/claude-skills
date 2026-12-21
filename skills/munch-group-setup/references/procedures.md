@@ -36,8 +36,23 @@ repository folder, with `--repo munch-group/<name>`.
   pixi exec --spec "copier>=9.4,<10" copier update --defaults --trust --vcs-ref <tag or commit>
   ```
 
-  An untagged commit is recorded as e.g. `v1.0.0-2-ge4e5897`; when it is a
-  release commit CI will tag, set `_commit: vX.Y.Z` by hand.
+  An untagged commit is recorded as e.g. `v1.0.0-2-ge4e5897`, or as a bare
+  hash when the checkout has no tags; when it is a release commit CI will
+  tag, set `_commit: vX.Y.Z` by hand (despite the file's "do not edit"
+  header). The same variables make **copier copy** work: give the template
+  as `gh:munch-group/<template>` (so `_src_path` comes out right) and map
+  `https://github.com/munch-group/<template>.git` to the local checkout.
+  Copier asks before overwriting files only when it has a terminal; Claude
+  has none: pass every answer with `-d key=value` and `--overwrite` (or
+  `--defaults`).
+- **Submodules from local checkouts:** `git -c protocol.file.allow=always
+  -c submodule.modules/<name>.url=<folder>/<name> submodule update --init
+  modules/<name>`. Use `-c`, not `git config`: in a worktree `git config`
+  writes the main checkout's config. In a worktree the submodule's git
+  directory lands in the main checkout's `.git/worktrees/`; that is normal.
+- **Slow commands:** a first `pixi install` of a project with many packages,
+  and `pixi run release-check` (a fresh install), take 10–15 minutes on
+  faststorage: run them in the background.
 
 ## Create a module (munch-group-tool)
 
@@ -45,8 +60,8 @@ repository folder, with `--repo munch-group/<name>`.
 pixi exec --spec "copier>=9.4,<10" copier copy --trust gh:munch-group/munch-group-tool <name>
 ```
 
-(in a box: from the sibling checkout, `copier copy --vcs-ref <tag> <folder>/munch-group-tool <name>`,
-then set `_src_path: gh:munch-group/munch-group-tool` in `.copier-answers.yml`).
+(in a box: the same command with the `GIT_CONFIG_*` mapping from "Walls",
+and `-d` answers).
 Then `git init -b main`, `pixi install --all`, `pixi run test`,
 `pixi run smoke`, commit, and replace the example analysis (`SCHEMA` and
 `build()`, `scripts/`, `[feature.tool.dependencies]`, `analyses.yml`,
@@ -64,15 +79,18 @@ From munch-group-project (a Copier template; questions: project_name,
 description, author_name, author_email, slides, thesis — both default no):
 
 ```bash
-pixi exec copier copy gh:munch-group/munch-group-project my-project
+pixi exec --spec "copier>=9.4,<10" copier copy --trust gh:munch-group/munch-group-project my-project
 cd my-project && git init -b main && pixi install && pixi run test
 git add -A && git commit -m "Create my-project from template"
 ```
 
 **(Kasper/student)** `gh repo create munch-group/my-project --private`
 outside the box, then `git remote add origin ...`, `walls push --setup URL`,
-`walls push main`. In a box, copier needs the template from a local
-checkout (see "Walls", with munch-group-project's URL).
+`walls push main`. In a box: the `GIT_CONFIG_*` mapping from "Walls" with
+munch-group-project's URL, and `-d project_name=... -d description=...
+-d author_name=... -d author_email=... -d slides=false -d thesis=false`.
+Names may have capitals (relate1Kgenomes). A private repository's
+"Render and Publish" jobs skip: its site would be public.
 
 A project has: `analyses.yml` (modules to run), `modules/` (submodules),
 munch-group-tool's `workflow.py`/`_gwfmodule.py`/`.gwfconf.json`, one pixi
@@ -84,11 +102,38 @@ checkout, no network). Project-specific steps: a `<name>_workflow.py` at
 the root listed with `path: .` and a `tool` environment in pixi.toml (see
 relate1Kgenomes); anything reusable becomes a module.
 
-Moving an existing project (old munch-group-project copies, relate1Kgenomes,
-baboon-itrails) onto it: munch-group-project's README, "Moving an existing
-project onto the template" (`copier copy` into the repository on a branch,
-keep the project's own files, take the template's infrastructure, merge
-pixi.toml and _quarto.yml by hand, remove rename.py/global_params/etc.).
+### Moving an existing project onto the template
+
+Follow munch-group-project's README, "Moving an existing project onto the
+template"; it has the full file list. In short, on a branch (a worktree if
+the main checkout has uncommitted work):
+
+1. `copier copy --trust --overwrite --vcs-ref vX.Y.Z -d ... gh:munch-group/munch-group-project .`
+   (in a box with the `GIT_CONFIG_*` mapping; `--vcs-ref HEAD` and a hand
+   edit of `_commit` if the tag is not local).
+2. `git checkout HEAD -- analyses.yml README.md` at once: copier replaces
+   analyses.yml with an empty one. Take the template's infrastructure;
+   merge `pixi.toml` (keep the project's packages, channels, `tool`
+   environment and Python if they need it; `version = "0.0.0"`; drop
+   `osx-arm64` if R/bioconda packages fail there), `_quarto.yml` (list the
+   project's notebooks as chapters: only chapters render), `.gitignore`
+   (keep the project's large-data lines), `.gitattributes` (git-lfs),
+   `CLAUDE.md` (the project's facts plus the template's rules). Delete or
+   adapt `notebooks/example.ipynb`, `data/README.md`, `index.qmd`, and
+   `LICENSE` in a private repository.
+3. Remove the old template's leftovers (rename.py, global_params,
+   requirements.txt, binder/, old example reports). Parent projects that
+   already had munch-group-tool's gwf files have little to remove.
+4. Initialise submodules from local checkouts (see "Walls"), then
+   `pixi install`, `pixi run lint`, `pixi run test`, `pixi run docs`.
+   Lint is in project CI and release-check: fix safe findings (imports,
+   unused names, `zip(strict=False)`), and leave old notebooks to Kasper:
+   he may exclude them in the project's own `lint` task
+   (`ruff check . --extend-exclude notebooks/old`; ruff.toml is the
+   template's). If the workflow needs git-ignored files to be defined,
+   make `test/test_workflow.py` skip without them.
+5. Ignore copier's after-copy message (`git init`, `gh repo create`): it is
+   for new projects. Kasper merges the branch and pushes main.
 
 ## Add a module to a project
 
@@ -149,6 +194,18 @@ locally. Major: a configuration that worked no longer does or gives
 different results; minor: new features; patch: fixes. After a release
 candidate of V, a bump V already makes gives V.
 
+## Shared files
+
+`tools/release.sh`, `release-check.sh`, `publish-release.sh`,
+`git-commit.sh` and `.github/workflows/template-update.yml` are identical
+in all three templates' `project/`; the project template also shares
+`workflow.py`, `_gwfmodule.py`, `.gwfconf.json` and `ruff.toml` with
+munch-group-tool. Change them in munch-group-tool, copy them to
+munch-group-library and munch-group-project in the same piece of work (the
+latter two's Template CI `shared-files` job compares them with
+munch-group-tool's main, so push munch-group-tool first), release the
+templates, and let the derived repositories update.
+
 ## Template updates
 
 Every derived repository has a "Template update" workflow that opens a
@@ -161,12 +218,17 @@ settings and taking the template's for template-owned files, then
 ## Shared pixi tasks
 
 Same name, same meaning in modules, libraries and projects: `test`, `lint`
-(ruff), `format`, `docs` (render the site, plus the API reference in a
-library), `notebooks` (re-run the doc notebooks), `commit` (commit staged
+(ruff), `format`, `docs` (render the site: a module's `docs/` into
+`docs/_build`, a library's API reference and site into `docs/_build`, a
+project's Quarto book into `_book`; all deploy to GitHub Pages from Actions,
+no gh-pages branch), `notebooks` (rerun notebooks in place: a library's doc
+notebooks, a project's `notebooks/`), `commit` (commit staged
 changes with a Claude-written message; in a walls box it prints the
 `walls push` command), `release-check`, `release`. Modules add `smoke` and
-`install-envs`. Module CI does not run lint, so existing modules have lint
-warnings (mostly `zip()` without `strict=`); fix them only with care.
+`install-envs`; projects add `add-module`, `install-envs`. Module CI does
+not run lint, so existing modules have lint warnings (mostly `zip()`
+without `strict=`); fix them only with care. Project CI and project
+release-check do run lint.
 
 ## Docs
 
@@ -177,6 +239,8 @@ Actions": `gh api -X POST repos/munch-group/NAME/pages -f build_type=workflow`
 (or `-X PUT` if Pages already exists). Sites are at
 `https://munch-group.github.io/NAME/`. A module with its own docs layout
 (itrails: a book at the root, output `_book`) keeps its own workflow.
+Projects deploy only when public (the jobs check
+`github.event.repository.private`).
 
 ## Module catalogue
 
@@ -188,7 +252,33 @@ release or a new module.
 
 ## project-guide
 
-TODO: the list of changes that require a project-guide update is being
-written. So far: changes to the project template's layout, tasks or
-creation steps; changes to the release or template-update procedure;
-changes to how Claude Code and walls are used.
+The guide for newcomers (munch-group/project-guide, a Quarto book). Its
+README ("Keeping it current") is the authority; in short:
+
+**Update it in the same piece of work** when you change any of these (along
+with the template's README and this skill, which describe the same
+things), and say which page you updated (or that none needed it) when you
+report:
+
+| Change | Pages (`guides/`) |
+|---|---|
+| a template's layout, copier questions, pixi tasks or creation commands | start_project, daily_routines, workflows, notebooks, quarto, templates |
+| the release or template-update procedure | daily_routines |
+| a new, renamed or retired module, or a module's purpose | templates |
+| how Claude Code, walls boxes or this skill are used | claude_code |
+| GenomeDK: partitions, login, storage, backup | genomedk, cluster_setup |
+| laptop software: VS Code extensions, pixi install, VPN | laptop_setup, cluster_access |
+
+Not a trigger: changes inside one module or project, bug fixes that keep
+commands the same, template internals the guide does not describe.
+
+- Link to a template's README instead of repeating it.
+- Each page has `verified: YYYY-MM-DD` in its front matter, shown at the
+  top: set it only after checking the whole page against the current setup.
+  The weekly "Check the guide" workflow flags pages older than six months,
+  checks links, and creates a repository from each template with the
+  guide's commands.
+- GenomeDK facts go on genomedk.qmd; check what you can on the cluster
+  (`sinfo`), mark the rest *(to confirm)*.
+- Render with `pixi exec --spec "quarto>=1.7" quarto render --to html`
+  and fix warnings.

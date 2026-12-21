@@ -23,6 +23,7 @@ results, the user's own methods), not textbook material.
 | `sperm-chromatin` | Histone-to-protamine transition, protamines, retained histones, sperm nuclear organisation, protamine evolution. |
 | `baboon-expert` | Literature base on wild baboons (Papio): overview, glossary, one structured summary per paper. |
 | `vervet-expert` | Literature base on vervets and African green monkeys (Chlorocebus): same structure as baboon-expert. |
+| `munch-group-setup` | Kasper's repository setup: the three Copier templates, the gwf module catalogue (generated from module.yml), projects, releases, template updates, Pages, project-guide, walls boxes. |
 
 The `description` in each `SKILL.md` decides when Claude loads the skill.
 Each ends with "Not for X (use other-skill)" lines where skills border on

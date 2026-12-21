@@ -21,7 +21,8 @@ HEADER = """\
 
 gwf analysis modules made from munch-group-tool, generated from each
 module's `module.yml` by `scripts/build_catalogue.py` (do not edit by hand).
-Pin the version given (`git checkout vX.Y.Z` in `modules/<name>`). Each
+Add a module to a project with `pixi run add-module <name>` (the newest
+release; `--from ../<name>` in a walls box) and use released versions. Each
 module's full settings are in its `docs/configuration.qmd` and `SCHEMA`, its
 outputs in `docs/outputs.qmd`; docs are published at
 `https://munch-group.github.io/<name>/`.

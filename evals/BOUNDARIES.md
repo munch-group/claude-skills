@@ -63,6 +63,9 @@ least one, for 'any') and none under Should not load did.
 | B50 | admixture-introgression ↔ vervet-expert | vervet-expert | none | admixture-introgression | `vervet-expert` |
 | B51 | admixture-introgression ↔ vervet-expert | admixture-introgression | vervet-expert | none | `admixture-introgression` |
 | B52 | baboon-expert ↔ vervet-expert | baboon-expert, vervet-expert | admixture-introgression | none | `vervet-expert` |
+| B53 | munch-group-setup ↔ arg-inference | munch-group-setup | arg-inference, baboon-expert | none | `munch-group-setup` |
+| B54 | munch-group-setup ↔ arg-inference | arg-inference | baboon-expert | munch-group-setup | `munch-group-setup` |
+| B55 | munch-group-setup ↔ admixture-introgression | admixture-introgression | baboon-expert | munch-group-setup | `munch-group-setup` |
 
 ## Pending
 

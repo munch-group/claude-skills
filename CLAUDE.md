@@ -70,6 +70,17 @@ immunology, no Vero cells, no methylation.
   optional); reruns ×2: Q07 2/2 correct, Q03 1 correct, 1 partial (left
   out the Nevis figure).
 
+### munch-group-setup: built (2026-12-21, from the analysis-submodules session)
+
+Skill for the template/module/project setup. `references/modules.md` is
+generated (`scripts/build_catalogue.py <module checkouts>`). Tested by
+two sub-agents that moved relate1Kgenomes and baboon-itrails onto
+munch-group-project using only the skill; their findings were fixed.
+Evals in `evals/munch-group-setup/` (Q01–Q12, T23–T30, B53–B55): routing
+11/11; knowledge 8/12 with skill on the first run, gaps fixed, reruns of
+the four gap questions 3/4 (remaining partials are grader nitpicks).
+Not uploaded to claude.ai yet.
+
 ### Other work 2026-12-20
 
 - `curation/RECIPE.md`: how to build a taxon expert skill (steps, Kasper's

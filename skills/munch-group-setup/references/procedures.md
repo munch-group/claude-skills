@@ -4,6 +4,14 @@ Commands marked **(Kasper)** run on the host, not in the walls box: give
 them to Kasper instead of running them. Run every `gh` command outside the
 repository folder, with `--repo munch-group/<name>`.
 
+`walls` and `gh` work only in a host shell without a box's proxy settings.
+"Failed to connect to proxy-default port 3128" (from `walls push`) or
+"proxyconnect tcp ... :3128" (from `gh`) means the shell is in a box or
+inherited a box's `HTTPS_PROXY` (e.g. a tmux session started in one): use
+a fresh host shell, or `unset HTTPS_PROXY https_proxy HTTP_PROXY
+http_proxy`. A `!` command in Claude Code runs in the box, where `gh` has
+no login and no GitHub access.
+
 ## Walls
 
 - Commit in the box with the repository's own identity
@@ -189,6 +197,19 @@ identical copies.
    it does nothing. In a library the job uses TEMPLATE_UPDATE_TOKEN, so
    that the tag starts the PyPI and conda workflows.
 
+Then check that the tag exists (**Kasper**: `gh release list --repo
+munch-group/<name> --limit 3`). If the CI run of a release push failed, the
+version is never tagged: a later release is newer, and CI does not go back.
+A missing template tag breaks every derived repository's template update
+("fatal: invalid reference: vX.Y.Z", the version in its
+`.copier-answers.yml`). Fix (**Kasper**): `gh release create vX.Y.Z --repo
+munch-group/<name> --target <full sha of the "Release vX.Y.Z" commit>
+--title vX.Y.Z --notes "Release vX.Y.Z"`.
+
+`tools/release.sh` (and `pixi run release`) need no network; run them once.
+A second run makes a second version: undo it before pushing with
+`git reset --hard HEAD~1`.
+
 Never edit the version line or `VERSION` by hand; never make release tags
 locally. Major: a configuration that worked no longer does or gives
 different results; minor: new features; patch: fixes. After a release
@@ -209,8 +230,15 @@ templates, and let the derived repositories update.
 ## Template updates
 
 Every derived repository has a "Template update" workflow that opens a
-pull request each Monday when its template has a new release (needs the
-org secret TEMPLATE_UPDATE_TOKEN). By hand: `copier update` (see "Walls"
+pull request each Monday at 05:17 UTC when its template has a new release
+(needs the org secret TEMPLATE_UPDATE_TOKEN). To not wait (**Kasper**):
+`gh workflow run template-update.yml --repo munch-group/<name>`; a run
+takes a few minutes. GitHub disables schedules in repositories without
+activity for 60 days. A run that fails: `gh run view --repo
+munch-group/<name> --log-failed <run id>` (the log first prints the
+step's script; the error is at the end). After merging, Kasper runs
+`walls fetch --folder <name> main` for each local checkout and the bundle
+is merged in the box (see "Walls"). By hand: `copier update` (see "Walls"
 for the box), resolve conflicts keeping the repository's own text and
 settings and taking the template's for template-owned files, then
 `pixi install --locked --all`, `pixi run test`, commit.

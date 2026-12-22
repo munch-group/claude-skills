@@ -60,3 +60,15 @@ outputs in `docs/outputs.qmd`; docs are published at
   - steps/rfmix/: RFMix .msp.tsv, .fb.tsv, .Q and .sis.tsv per chromosome
 - Main settings: `min_maf`, `em_iterations`, `generations`, `reanalyze_reference`
 - Notes: rfmix_workflow() keeps the pre-template Python interface for old parent workflows. Smoke run about 2 minutes.
+
+## tsinfer — tree sequences (ARGs) inferred with tsinfer and dated with tsdate
+
+- Repo: https://github.com/munch-group/tsinfer · v0.1.0 · new
+- Tasks: ARG inference, tree sequence, genealogies, tsinfer, tsdate, dating mutations, allele ages, node times
+- Inputs:
+  - per-chromosome ({chrom}) phased VCF, ancestral genome (FASTA), optional mask and genetic map
+  - poplabels (population per individual); populations to include; haploid_chromosomes (X in males)
+- Outputs:
+  - steps/tsinfer/: per analysis and chromosome a VCF Zarr, tsinfer's tree sequence (inferred.trees) and the dated one (dated.trees, generations); round2/ with iterations: 2
+- Main settings: `mutation_rate`, `iterations`, `recombination_rate`, `mismatch_ratio`, `lowercase_ancestral`, `site_filter`
+- Notes: Same inputs as the relate module. tsdate and bio2zarr come from PyPI; bio2zarr is pinned to 0.1.7, the last release on zarr 2, which tsinfer 0.5 needs. Matching is the slow step; the batch API for very large samples is not used.

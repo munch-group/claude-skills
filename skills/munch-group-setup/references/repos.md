@@ -36,7 +36,7 @@ square brackets (`[[ name ]]`, `[% if %]`) because project files use
 ## Modules (from munch-group-tool)
 
 See modules.md for what each does. rfmix, itrails and relate are at
-v1.0.0, recalling at v0.1.0.
+v1.0.0, recalling and tsinfer at v0.1.0.
 
 ## Analysis projects (parents)
 

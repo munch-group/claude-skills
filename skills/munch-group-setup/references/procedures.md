@@ -33,21 +33,28 @@ no login and no GitHub access.
   `walls-fetch.bundle`; then, in the box:
   `git fetch walls-fetch.bundle +refs/remotes/origin/main:refs/remotes/origin/main && git merge origin/main && rm walls-fetch.bundle`.
   Or fetch from a sibling checkout: `git fetch ../<repo> main`.
-- **copier update** cannot reach GitHub either. Point the template URL at
-  the sibling checkout with git configuration in the environment (the URL
-  must include `.git`):
+- **copier update** cannot reach GitHub either. Run
+  `scripts/copier-update-offline.sh` (this skill's) in the repository's top
+  folder, everything committed (`--to vX.Y.Z`, default the newest release;
+  `--dry-run`). It reads the template and current version from
+  `.copier-answers.yml`, finds a copy of the template (`--template DIR`, or
+  `$MUNCH_TEMPLATES/<name>`, `../<name>`, `../../<name>`, `../../../<name>`),
+  clones it to a temporary folder, tags its "Release vX.Y.Z" commits (local
+  checkouts have no tags: walls fetch brings none), and runs copier update
+  against it, so `_commit` comes out as the tag. Without a copy it prints
+  commands for Kasper to run on the host (`gh api .../tarball/vX.Y.Z` for
+  the current and the target release, committed and tagged in a new folder)
+  and exits 2; run it again with `--template` that folder. By hand, the
+  core of it is:
 
   ```bash
   export GIT_CONFIG_COUNT=1 \
-    GIT_CONFIG_KEY_0=url.<folder>/munch-group-tool/.git.insteadOf \
+    GIT_CONFIG_KEY_0=url.<tagged copy>/.git.insteadOf \
     GIT_CONFIG_VALUE_0=https://github.com/munch-group/munch-group-tool.git
-  pixi exec --spec "copier>=9.4,<10" copier update --defaults --trust --vcs-ref <tag or commit>
+  pixi exec --spec "copier>=9.4,<10" copier update --defaults --trust --vcs-ref <tag>
   ```
 
-  An untagged commit is recorded as e.g. `v1.0.0-2-ge4e5897`, or as a bare
-  hash when the checkout has no tags; when it is a release commit CI will
-  tag, set `_commit: vX.Y.Z` by hand (despite the file's "do not edit"
-  header). The same variables make **copier copy** work: give the template
+  The same variables make **copier copy** work: give the template
   as `gh:munch-group/<template>` (so `_src_path` comes out right) and map
   `https://github.com/munch-group/<template>.git` to the local checkout.
   Copier asks before overwriting files only when it has a terminal; Claude

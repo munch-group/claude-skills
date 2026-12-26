@@ -28,7 +28,7 @@ update the expected answers when the setup changes.
 ## Q03: Which module for local ancestry
 - Kind: knowledge
 - Prompt: Which of our gwf modules should I use for local ancestry inference, and which version should I pin?
-- Expected answer: rfmix (munch-group/rfmix), at its latest release (v1.0.0 as of 2026-12-21); add it with `pixi run add-module rfmix` in a project.
+- Expected answer: rfmix (munch-group/rfmix), at its latest release (v1.0.0 as of 2026-12-21); add it with `pixi run add-module rfmix` in a project. May also name ghostcatcher (v0.1.0 as of 2026-12-26) for ancestry from unsampled (ghost) sources or from Relate genealogies.
 - Should load: munch-group-setup
 - Source: user
 

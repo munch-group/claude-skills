@@ -81,7 +81,8 @@ Evals in `evals/munch-group-setup/` (Q01–Q12, T23–T30, B53–B55): routing
 the four gap questions 3/4 (remaining partials are grader nitpicks).
 2026-12-22: tsinfer added to the catalogue (fea8ae3), lessons on proxy
 errors, missing release tags and template-update runs (73b9749); pushed
-and uploaded to claude.ai by Kasper. Rebuild `modules.md` with
+and uploaded to claude.ai by Kasper. 2026-12-26: ghostcatcher added to the
+catalogue; not yet pushed or uploaded. Rebuild `modules.md` with
 `build_catalogue.py` after any module release, then re-package and
 re-upload.
 

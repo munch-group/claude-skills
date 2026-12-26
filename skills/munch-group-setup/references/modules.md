@@ -8,6 +8,19 @@ module's full settings are in its `docs/configuration.qmd` and `SCHEMA`, its
 outputs in `docs/outputs.qmd`; docs are published at
 `https://munch-group.github.io/<name>/`.
 
+## ghostcatcher — ghost admixture and local ancestry from Relate genealogies with GhostCatcher
+
+- Repo: https://github.com/munch-group/ghostcatcher · v0.1.0 · new
+- Tasks: ghost admixture, ghost introgression, archaic introgression, local ancestry, admixture dating, admixture proportions, coalescence rates, GhostCatcher, GhostBuster
+- Inputs:
+  - per-chromosome ({chrom}) .anc and .mut files of Relate (the relate module's popsize step; its .trees files do not work) and genetic maps (Relate's or HapMap's format)
+  - poplabels; target populations or samples; optional reference populations and BED file of regions to leave out
+- Outputs:
+  - steps/ghostcatcher/<analysis>/k<K>/: local_ancestry.tsv.gz (posterior per haplotype and window), summary.tsv (proportions, expected R2, admixture time), coal.txt (coalescence rates per component), dating_<model>.tsv
+  - steps/ghostcatcher/<analysis>/cv/cross_validation.tsv: held-out likelihood per number of components (optional)
+- Main settings: `targets`, `references`, `mode`, `sources`, `num_clusters`, `hmm`, `cross_validation`, `years_per_generation`, `start_time`, `end_time`, `masking_threshold`, `mask_regions`, `dating`
+- Notes: Relate trees only (GhostCatcher reads Relate's edge metadata), and the genetic map must vary along the chromosome. The time range defaults suit humans. Unsupervised (ghost sources), supervised (sampled sources) and fixed-proportion modes. No ghost reference genome is needed. Tested on simulated data and GhostCatcher's human example, not yet on a real non-human data set.
+
 ## itrails — TRAILS coalescent HMM with iTRAILS (incomplete lineage sorting, gene-tree topologies along the genome)
 
 - Repo: https://github.com/munch-group/itrails · v1.0.0 · stable
